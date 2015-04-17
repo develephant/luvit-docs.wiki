@@ -35,7 +35,7 @@ p( myInstance:getName() ) -->'myobject'
 --> Extend Emitter
 local MyEmitter = require('core').Emitter:extend()
 
---> Add an 'init' method
+--> Add 'init' method
 function MyEmitter:initialize( ... )
   self.name = "emitter"
 end
