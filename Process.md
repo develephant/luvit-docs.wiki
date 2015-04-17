@@ -1,4 +1,4 @@
-**_Process allows access to the running process meta._**
+**_Load the Process module._**
 
 `local process = require('process')`
 
