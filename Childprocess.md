@@ -7,5 +7,5 @@
 > Create a new child process.
 
 ``` lua
-local ch_process = cp:new(command, args, options )
+local ch_process = cp:spawn(command, args, options )
 ```
