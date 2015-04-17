@@ -14,6 +14,20 @@ local sock = net.Socket:new()
 
 ---
 
+## :connect(options_tbl, callback)
+
+> Connect the socket instance to the peer. ??
+
+``` lua
+local options = {
+  host="192.168.0.1",
+  port = 23
+}
+sock:connect(options, callback )
+```
+
+---
+
 ## :bind(ip, port)
 
 > Bind the socket instance to an IP and/or port.
@@ -44,6 +58,16 @@ sock:setTimeout(10000, p('timed out'))
 
 ---
 
+## :pause()
+
+> Pause the message transmission for the socket instance. ??
+
+``` lua
+sock:pause()
+```
+
+---
+
 ## :shutdown(callback)
 
 > Clean up the socket instance.
@@ -70,16 +94,6 @@ sock:nodelay(true)
 
 ``` lua
 sock:keepalive(true,10000)
-```
-
----
-
-## :pause()
-
-> Pause the message transmission for the socket instance. ??
-
-``` lua
-sock:pause()
 ```
 
 ---
