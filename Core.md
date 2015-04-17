@@ -1,4 +1,4 @@
-**_Some core functionality_**
+**_The core class offers some global tools like Emitters, Objects, and others._**
 
 ## core.Emitter
 
