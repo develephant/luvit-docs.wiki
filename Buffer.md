@@ -1,6 +1,6 @@
 **_Creates a new Buffer of specified length._**
 
-## Buffer:new(length)</a>
+## :new(length)
 
 > Create a new Buffer instance of length(??)
 
@@ -10,7 +10,7 @@ local buffer = require('buffer'):new(1024)
 
 ---
 
-## Buffer:inspect()</a>
+## :inspect()
 
 > Inspect the Buffer instance
 
@@ -21,7 +21,7 @@ p( buff )
 
 ---
 
-## Buffer:toString(i, j)</a>
+## :toString(i, j)
 
 > Output the buffer, with optional offset.
 
