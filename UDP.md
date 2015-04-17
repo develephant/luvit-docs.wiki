@@ -7,7 +7,7 @@
 > Create a new UDP socket.
 
 ``` lua
-local sock = udp.createSocket('fast', function() 
+local sock = udp.createSocket(nil, function() 
   --do work
 end)
 ```
