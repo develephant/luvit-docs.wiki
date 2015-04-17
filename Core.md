@@ -7,4 +7,9 @@
 ``` lua
 local Emitter = require('core').Emitter
 local MyEmitter = Emitter:extend()
+function MyEmitter:initialize( ... )
+  self.name = "emitter"
+end
+
+local myInstance = MyEmitter:new()
 ```
