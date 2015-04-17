@@ -20,6 +20,12 @@ process.kill(pid)
 Prop/Method | Description
 ----- | -----------
 **.argv** | get `args`
+**.env** | The current environment
+**.pid** | Get the running process PID
+**.on** | Process `on` listener
+**.removeListener(name)** | Remove Process listener
 **.exitCode** | get or set exit code
+**.exit(code)** | Exit the main process with status code
+**.kill(pid, signal)** | Kill the process by PID
 **.nextTick(...)** | ??
 
