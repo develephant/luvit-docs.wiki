@@ -36,14 +36,17 @@ p( buffer_str )
 
 Method | Description
 ----- | -----------
-**:readUInt8** | ??
-**:readInt8** | ??
-**:readUInt16LE** | ??
-**:readUInt16BE** | ??
-**:readInt16LE** | ??
-**:readInt16BE** | ??
+**:readUInt8(offset)** | ??
+**:readInt8(offset)** | ??
+**:readUInt16LE(offset)** | ??
+**:readUInt16BE(offset)** | ??
+**:readInt16LE(offset)** | ??
+**:readInt16BE(offset)** | ??
 **:readUInt32LE(offset)** | ??
 **:readUInt32BE(offset)** | ??
 **:readInt32LE(offset)** | ??
 **:readInt32BE(offset)** | ??
 
+``` lua
+local b = buffer:readInt16LE()
+```
