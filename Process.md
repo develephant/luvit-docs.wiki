@@ -1,28 +1,18 @@
-**_The core class offers some global tools like Emitters, Objects, and others._**
+**_Process allows access to the running process meta._**
 
-## core.Object</a>
+## process</a>
 
-> The base Object Class.  Extend to create new Objects.
+> The running process meta. Global.
 
 ``` lua
---> Extend Object
-local MyObject = require('core').Object:extend()
+--> Get process ID
+local pid = process.pid
 
---> Add 'init' method
-function MyObject:initialize( ... )
-  self.name = "myobject"
-end
+--> Get a reference to stdout
+local stdout = process.stdout
 
---> Add methods
-function MyObject:getName()
-  return self.name
-end
-
---> Create instance
-local myInstance = MyObject:new()
-
---> Call instance method
-p( myInstance:getName() ) -->'myobject'
+--> Kill the running process
+process.kill(pid)
 ```
 
 ---
