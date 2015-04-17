@@ -5,7 +5,8 @@
 > Create a new child process.
 
 ``` lua
-
+local cp = require('childprocess')
+local process = cp:new(command, args, options )
 ```
 
 ---
