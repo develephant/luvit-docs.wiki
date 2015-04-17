@@ -1,33 +1,27 @@
-**_Process allows access to the running process meta._**
+**_Buffer._**
 
-## process</a>
+## Buffer:new(length)</a>
 
-> The running process meta. Global.
+> Create a new Buffer instance of length(??)
 
 ``` lua
---> Get process ID
-local pid = process.pid
-
---> Get a reference to stdout
-local stdout = process.stdout
-
---> Kill the running process
-process.kill(pid)
+local buffer = require('buffer'):new(1024)
 ```
 
-####Process Properties and Methods
+---
 
-Prop/Method | Description
+## Buffer:inspect()</a>
+
+> Inspect the Buffer instance
+
+``` lua
+local buffer_str = buffer:inspect()
+p( buffer_str )
+```
+
+####Buffer Read Methods
+
+Method | Description
 ----- | -----------
 **.argv** | get `args`
-**.env** | The current environment
-**.pid** | Get the running process PID
-**.stdin** | Reference to `stdin`
-**.stdout** | Reference to `stdout`
-**.stderr** | Reference to `stderr`
-**.on** | Process `on` listener
-**.removeListener(name)** | Remove Process listener
-**.exitCode** | get or set exit code
-**.exit(code)** | Exit the main process with status code
-**.kill(pid, signal)** | Kill the process by PID
-**.nextTick(...)** | ??
+
