@@ -28,7 +28,7 @@ dns.setTimeout(60000)
 
 ## .setDefaultServers()
 
-> Set/reset servers to the default lookup servers.
+> Set/reset servers to the default lookup servers (Goggle DNS).
 
 ``` lua
 dns.setDefaultServers()
