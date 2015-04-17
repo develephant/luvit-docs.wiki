@@ -64,7 +64,7 @@ myInstance:emit("get-name")
 --> 'emitter'
 ```
 
-###Emitter Instance Methods
+####Emitter Instance Methods
 
 Method | Description
 ----- | -----------
