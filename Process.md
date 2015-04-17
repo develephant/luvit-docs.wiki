@@ -22,6 +22,9 @@ Prop/Method | Description
 **.argv** | get `args`
 **.env** | The current environment
 **.pid** | Get the running process PID
+**.stdin** | Reference to `stdin`
+**.stdout** | Reference to `stdout`
+**.stderr** | Reference to `stderr`
 **.on** | Process `on` listener
 **.removeListener(name)** | Remove Process listener
 **.exitCode** | get or set exit code
