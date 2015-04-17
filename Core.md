@@ -58,3 +58,16 @@ myInstance:emit("get-name")
 
 ---
 
+## core.instanceof(Object, Class)
+
+> Returns whether obj is instance of class or not.
+
+``` lua
+local object = Object:new()
+local emitter = Emitter:new()
+
+assert(instanceof(object, Object))
+assert(not instanceof(object, Emitter))
+```
+
+---
