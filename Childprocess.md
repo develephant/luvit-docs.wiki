@@ -2,7 +2,7 @@
 
 `local childprocess = require('childprocess')`
 
-## :spawn(command, args, options )
+## .spawn(command, args, options )
 
 > Create a new child process.
 
