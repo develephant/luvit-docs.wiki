@@ -11,3 +11,12 @@ local sock = udp.createSocket(nil, function()
   --do work
 end)
 ```
+
+---
+
+#### UDP Socket Instance Methods
+
+Method | Description
+----- | -----------
+**.argv** | get `args`
+
