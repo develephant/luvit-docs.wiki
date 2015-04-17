@@ -2,13 +2,11 @@
 
 `local utils = require('utils')`
 
-## utils.bind(func, self, ...)</a>
+## .bind(func, self, ...)</a>
 
 > ??
 
 ``` lua
-local bind = require('utils').bind
-
 function MyEmitter:initialize(device)
   local onOpen = bind(onOpen, self)
   FS.open(device, onOpen)
@@ -21,12 +19,12 @@ end
 
 ---
 
-## utils.noop(err)</a>
+## .noop(err)</a>
 
 > ??
 
 ``` lua
-local noop = require('utils').noop
+local noop = utils.noop
 function doSomething()
   return noop()
 end
