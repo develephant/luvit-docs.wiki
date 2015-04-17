@@ -2,14 +2,34 @@
 
 `local net = require('net')`
 
-## .createSocket(type, callback)
+### Client
 
-> Create a new UDP socket.
+## :new(options)
+
+> Create a new TCP socket object.
 
 ``` lua
-local sock = udp.createSocket(nil, function() 
-  --do work
-end)
+local sock = net.Socket:new()
+```
+
+---
+
+## :bind(ip, port)
+
+> Bind the socket to an IP and/or port.
+
+``` lua
+sock:bind('192.168.0.1', 333)
+```
+
+---
+
+## :bind(ip, port)
+
+> Bind the socket to an IP and/or port.
+
+``` lua
+sock:bind('192.168.0.1', 333)
 ```
 
 ---
