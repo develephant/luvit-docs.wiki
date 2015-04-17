@@ -66,6 +66,20 @@ myInstance:emit("get-name")
 
 ---
 
+## core.Error( err_message )
+
+> Creates structured error message type.
+
+``` lua
+--> Require Error class
+local Error = require('core').Error
+
+--> Create new Error instance
+local err = Error:new("This is an error message.")
+```
+
+---
+
 ## core.instanceof(object, Class)
 
 > Returns whether obj is instance of class or not.
