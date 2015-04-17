@@ -17,6 +17,9 @@ process.kill(pid)
 
 ####Process Properties and Methods
 
-Item | Description
+Process | Description
 ----- | -----------
-**:on(name, callback)** | Listens for an event
+**.argv** | get `args`
+**.exitCode** | get or set exit code
+**.nextTick(...)** | ??
+
