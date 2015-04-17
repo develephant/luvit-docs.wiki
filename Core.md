@@ -64,6 +64,10 @@ myInstance:emit("get-name")
 --> 'emitter'
 ```
 
+Event | Description
+----- | -----------
+on | Listens for and event
+
 ---
 
 ## core.Error( err_message )</a>
