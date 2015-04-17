@@ -14,7 +14,14 @@ function MyEmitter:getName()
 end
 --> Create instance
 local myInstance = MyEmitter:new()
-p( myInstance:getName() ) -->'emitter'
+--> Add listener
+myInstance:on("get-name", function()
+  p( self:getName() )
+end)
+--> Emit message
+myInstance:emit("get-name")
+
+--> 'emitter'
 ```
 
 ---
