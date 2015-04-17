@@ -70,8 +70,8 @@ Method | Description
 ----- | -----------
 **:on(name, callback)** | Listens for an event
 **:once(name, callback)** | Runs event one time
-**:emit(name, ...)** | Broadcast an event
-**:wrap** | Binds the named method `self[name]` for use as a callback
+**:emit(name, ...)** | Broadcast an event, with optional arguments
+**:wrap(name)** | Binds the named method `self[name]` for use as a callback
 **:removeListener(name, callback)** | Remove a listener
 **:removeAllListeners(name)** | Remove all listeners for 'name' event
 **:listeners(name)** | Get listeners for 'name' event
