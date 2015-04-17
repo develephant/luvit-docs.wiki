@@ -1,6 +1,6 @@
 **_The utils class offers a couple of tools._**
 
-## utils.bind(fn, self, ...)</a>
+## utils.bind(func, self, ...)</a>
 
 > ??
 
