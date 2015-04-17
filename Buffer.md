@@ -1,4 +1,4 @@
-**_Buffer._**
+**_Creates a new Buffer of specified length._**
 
 ## Buffer:new(length)</a>
 
