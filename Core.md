@@ -1,4 +1,4 @@
-# Core
+**_Some core functionality_**
 
 ## core.Emitter
 
