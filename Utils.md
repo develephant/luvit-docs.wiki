@@ -7,3 +7,16 @@
 ``` lua
 local bind_fn = require('utils').bind(fn,self,...)
 ```
+
+---
+
+## utils.noop(err)</a>
+
+> ??
+
+``` lua
+local noop = require('utils').noop
+function doSomething()
+  return noop()
+end
+```
