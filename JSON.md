@@ -4,18 +4,18 @@
 
 ## .encode(value, state)
 
-> Encode a Lua table to a JSON string.
+> Serialize a Lua table into a JSON string.
 
 ``` lua
 local tbl = { username = "Groucho" }
-local json_encoded = json.encode( tbl )
+local json_str = json.encode( tbl )
 ```
 
 ---
 
 ## .decode(str, pos, nullval, ...)
 
-> Decode a JSON string to a Lua table.
+> Deserialize a JSON string into a Lua table.
 
 ``` lua
 local json_str = '{ "username": "Groucho" }'
