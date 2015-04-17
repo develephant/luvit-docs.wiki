@@ -1,4 +1,4 @@
-**_Creates a new Buffer of specified length._**
+**_Load the Buffer module._**
 
 `local Buffer = require('buffer')`
 
