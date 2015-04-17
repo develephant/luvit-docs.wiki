@@ -7,7 +7,7 @@
 > Parse the URL path into a table with it's different parts.
 
 ``` lua
-local parts = url.parse( url_str )
+local url_parts = url.parse( url_str )
 ```
 
 ---
