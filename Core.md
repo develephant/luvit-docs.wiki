@@ -5,12 +5,15 @@
 > The Emitter Class.  Extend to create new Emitters.
 
 ``` lua
+--> Extend Emitter
 local MyEmitter = require('core').Emitter:extend()
 
+--> Add an 'init' method
 function MyEmitter:initialize( ... )
   self.name = "emitter"
 end
 
+--> Add methods
 function MyEmitter:getName()
   return self.name
 end
