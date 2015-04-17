@@ -69,7 +69,7 @@ myInstance:emit("get-name")
 
 ---
 
-## core.Error( err_message )
+## core.Error( err_message ) <a id="core-error"></a>
 
 > Creates structured error message type.
 
@@ -83,7 +83,7 @@ local err = Error:new("This is an error message.")
 
 ---
 
-## core.instanceof(object, Class)
+## core.instanceof(object, Class) <a id="core-instanceof"></a>
 
 > Returns whether obj is instance of class or not.
 
