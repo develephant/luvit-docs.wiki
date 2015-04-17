@@ -20,7 +20,7 @@ process.kill(pid)
 ####Process Properties and Methods
 
 Prop/Method | Description
------ | -----------
+-----: | -----------
 **.argv** | get `args`
 **.env** | The current environment
 **.pid** | Get the running process PID
