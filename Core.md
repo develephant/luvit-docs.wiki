@@ -69,7 +69,7 @@ myInstance:emit("get-name")
 ####Emitter Instance Methods
 
 Method | Description
------ | -----------
+-----: | -----------
 **:on(name, callback)** | Listens for an event
 **:once(name, callback)** | Runs event one time
 **:emit(name, ...)** | Broadcast an event, with optional arguments
