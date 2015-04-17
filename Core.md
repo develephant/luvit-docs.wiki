@@ -2,6 +2,8 @@
 
 + [Object](#core-object)
 + [Emitter](#core-emitter)
++ [Error](#core-error)
++ [instanceof](#core-instanceof)
 
 ## core.Object <a id="core-object"></a>
 
