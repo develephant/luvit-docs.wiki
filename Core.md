@@ -2,7 +2,7 @@
 
 `local core = require('core')`
 
-## core.Object</a>
+## .Object</a>
 
 > The base Object Class.  Extend to create new Objects.
 
@@ -29,7 +29,7 @@ p( myInstance:getName() ) -->'myobject'
 
 ---
 
-## core.Emitter</a>
+## .Emitter</a>
 
 > The Emitter Class.  Extend to create new Emitters.
 
@@ -81,7 +81,7 @@ Method | Description
 **:missingHandlerType(name, ...)** | Handle defaults
 ---
 
-## core.Error( err_message )</a>
+## .Error( err_message )</a>
 
 > Creates structured error message type.
 
