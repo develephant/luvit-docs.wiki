@@ -1,5 +1,7 @@
 **_Creates a new Buffer of specified length._**
 
+`local buffer = require('buffer')`
+
 ## :new(length)
 
 > Create a new Buffer instance of length(??)
