@@ -5,7 +5,7 @@
 + [Error](#core-error)
 + [instanceof](#core-instanceof)
 
-## core.Object <a id="core-object"></a>
+# core.Object <a id="core-object"></a>
 
 > The base Object Class.  Extend to create new Objects.
 
