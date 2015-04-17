@@ -11,3 +11,17 @@ local url_parts_tbl = url.parse( url_str )
 ```
 
 ---
+
+#### URL Parts
+
+Key | Description
+----- | -----------
+**.href** | The full URL path (http://www.google.com/search?color=blue)
+**.protocol** | HTTP, HTTPS, etc. (http)
+**.host** | The host address (www.google.com)
+**.hostname** | The hostname (www.google.com) 
+**.port** | The port number
+**.path** | The path (/search?color=blue)
+**.pathname** | The pathname (/search)
+**.search** | The search query (?color=blue)
+**.query** | The query string (color=blue)
