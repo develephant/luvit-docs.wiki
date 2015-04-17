@@ -1,5 +1,7 @@
 **_The utils class offers a couple of tools._**
 
+`local utils = require('utils')`
+
 ## utils.bind(func, self, ...)</a>
 
 > ??
