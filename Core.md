@@ -44,6 +44,11 @@ local myInstance = MyEmitter:new()
 myInstance:on("get-name", function()
   p( self:getName() )
 end)
+
+--> Add 'run-once' listener
+myInstance:once("get-name", function()
+  p( self:getName() )
+end)
 --> Emit message
 myInstance:emit("get-name")
 
