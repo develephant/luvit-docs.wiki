@@ -1,4 +1,4 @@
-**_Working with the UDP Class._**
+**_Load the UDP module._**
 
 `local udp = require('dgram')`
 
