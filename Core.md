@@ -49,6 +49,7 @@ end)
 myInstance:once("get-name", function()
   p( self:getName() )
 end)
+
 --> Emit message
 myInstance:emit("get-name")
 
