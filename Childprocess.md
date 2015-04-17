@@ -1,11 +1,11 @@
 **_Load the Childprocess module._**
 
-`local cp = require('childprocess')`
+`local childprocess = require('childprocess')`
 
 ## :spawn(command, args, options )
 
 > Create a new child process.
 
 ``` lua
-local ch_process = cp:spawn(command, args, options )
+local ch_process = childprocess:spawn(command, args, options )
 ```
