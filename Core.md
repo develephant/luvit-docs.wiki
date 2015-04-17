@@ -6,14 +6,18 @@
 
 ``` lua
 local MyEmitter = require('core').Emitter:extend()
+
 function MyEmitter:initialize( ... )
   self.name = "emitter"
 end
+
 function MyEmitter:getName()
   return self.name
 end
+
 --> Create instance
 local myInstance = MyEmitter:new()
+
 --> Add listener
 myInstance:on("get-name", function()
   p( self:getName() )
