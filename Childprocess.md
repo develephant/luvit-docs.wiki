@@ -1,11 +1,11 @@
-**_Creates a new Buffer of specified length._**
+**_A Childprocess allows you to start work in a spawned process._**
 
-## Buffer:new(length)</a>
+## Childprocess:spawn(command, args, options )
 
-> Create a new Buffer instance of length(??)
+> Create a new child process.
 
 ``` lua
-local buffer = require('buffer'):new(1024)
+
 ```
 
 ---
