@@ -1,23 +1,21 @@
-**_Load the JSON module._**
+**_Load the Querystring module._**
 
-`local json = require('json')`
+`local querystring = require('querystring')`
 
-## .encode(value, state)
+## .urlencode(str)
 
-> Serialize a Lua table into a JSON string.
+> URL encode a string value.
 
 ``` lua
-local tbl = { username = "Groucho" }
-local json_str = json.encode( tbl )
+local urlencoded = querystring.urlencode( str )
 ```
 
 ---
 
-## .decode(str, pos, nullval, ...)
+## .urldecode(str)
 
-> Deserialize a JSON string into a Lua table.
+> URL decode a string value.
 
 ``` lua
-local json_str = '{ "username": "Groucho" }'
-local tbl = json.decode( json_str )
+local urldecoded = querystring.urldecode( str )
 ```
