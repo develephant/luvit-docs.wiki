@@ -64,6 +64,8 @@ myInstance:emit("get-name")
 --> 'emitter'
 ```
 
+###Emitter Instance Methods
+
 Method | Description
 ----- | -----------
 :on(name,callback) | Listens for and event
