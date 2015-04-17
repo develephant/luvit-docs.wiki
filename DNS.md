@@ -4,10 +4,14 @@
 
 ## .setServers(servers)
 
-> Set the DNS servers. ??
+> Set the DNS servers.
 
 ``` lua
-dns.setServers('8.8.8.8','4.4.4.4')
+local servers = {
+  { host = '1.2.3.4', port = 53, tcp = false },
+  { host = '192.168.0.1' port = 80, tcp = false }
+}
+dns.setServers( servers )
 ```
 
 ---
@@ -24,7 +28,7 @@ dns.setTimeout(60000)
 
 ## .setDefaultServers()
 
-> Set/reset the default lookup servers. ??
+> Set/reset servers to the default lookup servers.
 
 ``` lua
 dns.setDefaultServers()
@@ -34,7 +38,7 @@ dns.setDefaultServers()
 
 ## .setDefaultTimeout()
 
-> Set/reset timeout to the defualt. ??
+> Set/reset timeout to the default setting.
 
 ``` lua
 dns.setDefaultTimeout()
