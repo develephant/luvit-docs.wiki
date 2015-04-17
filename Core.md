@@ -4,7 +4,7 @@
 
 > The Emitter Class.  Extend to create new Emitters.
 
-''' lua
+``` lua
 local Emitter = require('core').Emitter
 local MyEmitter = Emitter:extend()
-'''
+```
