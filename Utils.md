@@ -5,7 +5,14 @@
 > ??
 
 ``` lua
-local bind_fn = require('utils').bind(fn,self,...)
+function MyEmitter:initialize(device)
+  local onOpen = bind(onOpen, self)
+  FS.open(device, onOpen)
+end
+
+function MyEmitter:onOpen(fd)
+  --do work
+end
 ```
 
 ---
