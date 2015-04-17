@@ -50,5 +50,5 @@ Method | Description
 **:readInt32BE(offset)** | ??
 
 ``` lua
-local b = buffer:readInt16LE()
+local b = myBuff:readInt16LE(0)
 ```
