@@ -23,7 +23,7 @@ local options = {
   host="192.168.0.1",
   port = 23
 }
-sock:connect(options, callback )
+sock:connect(options, p('connected!')
 ```
 
 ---
