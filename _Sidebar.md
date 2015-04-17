@@ -1,5 +1,4 @@
 #####Core
-**
-+[Object](#core-object)
-+[Emitter](#core-emitter)
-**
+
++ [Object](#core-object)
++ [Emitter](#core-emitter)
