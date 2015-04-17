@@ -64,10 +64,17 @@ myInstance:emit("get-name")
 --> 'emitter'
 ```
 
-Event | Description
+Method | Description
 ----- | -----------
-on | Listens for and event
-
+on(name,callback) | Listens for and event
+once(name,callback) | Runs event one time
+emit(name,...) | Broadcast an event
+removeListener(name,callback) | Remove a listener
+removeAllListeners(name) | Remove all listeners for 'name' event
+listeners(name) | Get listeners for 'name' event
+listenerCount(name) | How many listening for 'name' event
+missingHandlerType(name,...) | Handle defaults
+wrap | Binds the named method `self[name]` for use as a callback
 ---
 
 ## core.Error( err_message )</a>
