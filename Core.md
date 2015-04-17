@@ -58,11 +58,13 @@ myInstance:emit("get-name")
 
 ---
 
-## core.instanceof(Object, Class)
+## core.instanceof(object, Class)
 
 > Returns whether obj is instance of class or not.
 
 ``` lua
+local instanceof = require('core').instanceof
+
 local object = Object:new()
 local emitter = Emitter:new()
 
