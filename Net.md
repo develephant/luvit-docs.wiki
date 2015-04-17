@@ -2,11 +2,11 @@
 
 `local net = require('net')`
 
-### Client
+### TCP Client
 
 ## :new(options)
 
-> Create a new TCP socket object.
+> Create a new TCP socket object instance.
 
 ``` lua
 local sock = net.Socket:new()
@@ -16,7 +16,7 @@ local sock = net.Socket:new()
 
 ## :bind(ip, port)
 
-> Bind the socket to an IP and/or port.
+> Bind the socket instance to an IP and/or port.
 
 ``` lua
 sock:bind('192.168.0.1', 333)
@@ -24,12 +24,22 @@ sock:bind('192.168.0.1', 333)
 
 ---
 
-## :bind(ip, port)
+## :address()
 
-> Bind the socket to an IP and/or port.
+> Get the peer address of the socket instance.
 
 ``` lua
-sock:bind('192.168.0.1', 333)
+local addr = sock:address()
+```
+
+---
+
+## :address()
+
+> Get the peer address of the socket instance.
+
+``` lua
+local addr = sock:address()
 ```
 
 ---
