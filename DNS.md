@@ -52,14 +52,14 @@ local servers = dns.loadResolver(options)
 
 ---
 
-#### UDP Socket Instance Methods
+#### DNS Resolve Methods
 
 Method | Description
 ----- | -----------
-**:send(data, port, host, callback)** | Sends a packet
-**:bind(port, host, options)** | Bind the the port
-**:close(callback)** | Close the socket instance
-**:address()** | Get the socket address
-**:setBroadcast(status)** | Set the broadcast status
-**:setTTL(ttl)** | Set the TTL of the socket
-**:setTimeout(msecs, callback)** | Set the connection timeout
+**.resolve4(name, callback)** | Resolve IP4 ??
+**.resolve6(name, callback)** | Resolve IP6 ??
+**.resolveSrv(name, callback)** | Resolve SR
+**.resolveMx(name, callback)** | Resolve MX
+**.resolveNs(name, callback)** | Resolve NS
+**.resolveCname(name, callback)** | Resolve CNAME
+**.resolveTxt(name, callback)** | Resolve TXT
