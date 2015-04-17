@@ -5,6 +5,8 @@
 > ??
 
 ``` lua
+local bind = require('utils').bind
+
 function MyEmitter:initialize(device)
   local onOpen = bind(onOpen, self)
   FS.open(device, onOpen)
