@@ -1,7 +1,5 @@
 **_The core class offers some global tools like Emitters, Objects, and others._**
 
-#####Core
-
 + [Object](#core-object)
 + [Emitter](#core-emitter)
 
