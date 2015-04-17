@@ -1,4 +1,4 @@
-**_The core class offers some global tools like Emitters, Objects, and others._**
+**_Load the Core module._**
 
 `local core = require('core')`
 
