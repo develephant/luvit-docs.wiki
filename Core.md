@@ -68,7 +68,7 @@ myInstance:emit("get-name")
 
 Method | Description
 ----- | -----------
-:on(name,callback) | Listens for and event
+**:on(name,callback)** | Listens for and event
 :once(name,callback) | Runs event one time
 :emit(name,...) | Broadcast an event
 :removeListener(name,callback) | Remove a listener
