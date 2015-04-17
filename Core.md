@@ -1,12 +1,14 @@
 **_The core class offers some global tools like Emitters, Objects, and others._**
 
+`local core = require('core')`
+
 ## core.Object</a>
 
 > The base Object Class.  Extend to create new Objects.
 
 ``` lua
 --> Extend Object
-local MyObject = require('core').Object:extend()
+local MyObject = core.Object:extend()
 
 --> Add 'init' method
 function MyObject:initialize( ... )
@@ -33,7 +35,7 @@ p( myInstance:getName() ) -->'myobject'
 
 ``` lua
 --> Extend Emitter
-local MyEmitter = require('core').Emitter:extend()
+local MyEmitter = core.Emitter:extend()
 
 --> Add 'init' method
 function MyEmitter:initialize( ... )
@@ -85,7 +87,7 @@ Method | Description
 
 ``` lua
 --> Require Error class
-local Error = require('core').Error
+local Error = core.Error
 
 --> Create new Error instance
 local err = Error:new("This is an error message.")
@@ -93,18 +95,14 @@ local err = Error:new("This is an error message.")
 
 ---
 
-## core.instanceof(object, Class)
+## .instanceof(object, Class)
 
 > Returns whether obj is instance of class or not.
 
 ``` lua
-local core = require('core')
-
 local object = core.Object:new()
 local emitter = core.Emitter:new()
 
 assert(core.instanceof(object, Object))
 assert(not core.instanceof(object, Emitter))
 ```
-
----
