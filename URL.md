@@ -16,7 +16,7 @@ p( url_parts_tbl.path )
 #### URL Parts
 
 Key | Description
------ | -----------
+-----: | -----------
 **.href** | The full URL path `http://www.google.com/search?color=blue`
 **.protocol** | HTTP, HTTPS, etc. `http`
 **.host** | The host address `www.google.com`
