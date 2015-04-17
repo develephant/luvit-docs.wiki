@@ -37,7 +37,7 @@ p( buffer_str )
 ####Buffer Read Methods
 
 Method | Description
------ | -----------
+-----: | -----------
 **:readUInt8(offset)** | ??
 **:readInt8(offset)** | ??
 **:readUInt16LE(offset)** | ??
