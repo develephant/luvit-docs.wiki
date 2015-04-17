@@ -17,7 +17,7 @@ end)
 #### UDP Socket Instance Methods
 
 Method | Description
------ | -----------
+-----: | -----------
 **:send(data, port, host, callback)** | Sends a packet
 **:bind(port, host, options)** | Bind the the port
 **:close(callback)** | Close the socket instance
