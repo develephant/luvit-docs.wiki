@@ -14,5 +14,10 @@ local stdout = process.stdout
 --> Kill the running process
 process.kill(pid)
 ```
-
 ---
+
+####Process Properties and Methods
+
+Item | Description
+----- | -----------
+**:on(name, callback)** | Listens for an event
