@@ -34,12 +34,12 @@ local addr = sock:address()
 
 ---
 
-## :address()
+## :setTimeout(msecs, callback)
 
-> Get the peer address of the socket instance.
+> Set the socket instance timeout value and callback.
 
 ``` lua
-local addr = sock:address()
+sock:setTimeout(10000, p('timedout'))
 ```
 
 ---
