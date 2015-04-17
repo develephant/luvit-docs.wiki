@@ -11,5 +11,10 @@ function MyEmitter:initialize( ... )
   self.name = "emitter"
 end
 
+function MyEmitter:getName()
+  return self.name
+end
+
 local myInstance = MyEmitter:new()
+p( myInstance:getName() ) -->'emitter'
 ```
