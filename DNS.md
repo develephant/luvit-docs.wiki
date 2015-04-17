@@ -59,7 +59,7 @@ local servers = dns.loadResolver(options)
 #### DNS Resolve Methods
 
 Method | Description
------ | -----------
+-----: | -----------
 **.resolve4(name, callback)** | Resolve IP4
 **.resolve6(name, callback)** | Resolve IP6
 **.resolveSrv(name, callback)** | Resolve SR
