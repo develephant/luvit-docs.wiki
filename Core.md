@@ -1,10 +1,5 @@
 **_The core class offers some global tools like Emitters, Objects, and others._**
 
-+ [Object](#coreobject)
-+ [Emitter](#coreemitter)
-+ [Error](#coreerror)
-+ [instanceof](#coreinstanceof)
-
 ## core.Object</a>
 
 > The base Object Class.  Extend to create new Objects.
