@@ -1,6 +1,6 @@
 **_The core class offers some global tools like Emitters, Objects, and others._**
 
-## core.Object
+## core.Object <a id="core-object"></a>
 
 > The base Object Class.  Extend to create new Objects.
 
@@ -27,7 +27,7 @@ p( myInstance:getName() ) -->'myobject'
 
 ---
 
-## core.Emitter
+## core.Emitter <a id="core-emitter"></a>
 
 > The Emitter Class.  Extend to create new Emitters.
 
