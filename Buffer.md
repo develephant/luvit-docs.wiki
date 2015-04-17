@@ -1,13 +1,13 @@
 **_Creates a new Buffer of specified length._**
 
-`local buffer = require('buffer')`
+`local Buffer = require('buffer')`
 
 ## :new(length)
 
 > Create a new Buffer instance of length(??)
 
 ``` lua
-local buffer = require('buffer'):new(1024)
+local myBuff = Buffer:new(1024)
 ```
 
 ---
