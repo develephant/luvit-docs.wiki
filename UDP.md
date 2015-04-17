@@ -1,10 +1,13 @@
-**_A Childprocess allows you to start work in a spawned process._**
+**_Working with the UDP Class._**
 
-## :spawn(command, args, options )
+`local udp = require('dgram')`
 
-> Create a new child process.
+## .createSocket(type, callback)
+
+> Create a new UDP socket.
 
 ``` lua
-local cp = require('childprocess')
-local process = cp:new(command, args, options )
+local sock = udp.createSocket('fast', function() 
+  --do work
+end)
 ```
