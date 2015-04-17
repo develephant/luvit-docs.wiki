@@ -42,6 +42,16 @@ dns.setDefaultTimeout()
 
 ---
 
+## .loadResolver(options)
+
+> Load the resolvers. ??
+
+``` lua
+local servers = dns.loadResolver(options)
+```
+
+---
+
 #### UDP Socket Instance Methods
 
 Method | Description
