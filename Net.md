@@ -39,7 +39,47 @@ local addr = sock:address()
 > Set the socket instance timeout value and callback.
 
 ``` lua
-sock:setTimeout(10000, p('timedout'))
+sock:setTimeout(10000, p('timed out'))
+```
+
+---
+
+## :shutdown(callback)
+
+> Clean up the socket instance.
+
+``` lua
+sock:shutdown(p('shut down done!'))
+```
+
+---
+
+## :nodelay(enable)
+
+> Set the `nodelay` flag.  Boolean. ??
+
+``` lua
+sock:nodelay(true)
+```
+
+---
+
+## :keepalive(enable, delay)
+
+> Set `keepalive` flag the socket instance.  Delay ??
+
+``` lua
+sock:keepalive(true,10000)
+```
+
+---
+
+## :pause()
+
+> Pause the message transmission for the socket instance. ??
+
+``` lua
+sock:pause()
 ```
 
 ---
