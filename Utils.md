@@ -1,4 +1,4 @@
-**_The utils class offers a couple of tools._**
+**_Load the Utils module._**
 
 `local utils = require('utils')`
 
