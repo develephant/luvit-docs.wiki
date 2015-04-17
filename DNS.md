@@ -21,7 +21,7 @@ dns.setServers( servers )
 > Set the lookup timeout.
 
 ``` lua
-dns.setTimeout(60000)
+dns.setTimeout(10000)
 ```
 
 ---
@@ -38,7 +38,7 @@ dns.setDefaultServers()
 
 ## .setDefaultTimeout()
 
-> Set/reset timeout to the default setting.
+> Set/reset timeout to the default setting (2 secs).
 
 ``` lua
 dns.setDefaultTimeout()
