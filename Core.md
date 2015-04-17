@@ -5,7 +5,7 @@
 + [Error](#core-error)
 + [instanceof](#core-instanceof)
 
-# core.Object <a id="core-object"></a>
+## core.Object</a>
 
 > The base Object Class.  Extend to create new Objects.
 
@@ -32,7 +32,7 @@ p( myInstance:getName() ) -->'myobject'
 
 ---
 
-## core.Emitter <a id="core-emitter"></a>
+## core.Emitter</a>
 
 > The Emitter Class.  Extend to create new Emitters.
 
@@ -71,7 +71,7 @@ myInstance:emit("get-name")
 
 ---
 
-## core.Error( err_message ) <a id="core-error"></a>
+## core.Error( err_message )</a>
 
 > Creates structured error message type.
 
@@ -85,7 +85,7 @@ local err = Error:new("This is an error message.")
 
 ---
 
-<a id="core-instanceof"></a>## core.instanceof(object, Class)
+## core.instanceof(object, Class)
 
 > Returns whether obj is instance of class or not.
 
