@@ -1,4 +1,4 @@
-**_Loading the DNS module._**
+**_Load the DNS module._**
 
 `local dns = require('dns')`
 
