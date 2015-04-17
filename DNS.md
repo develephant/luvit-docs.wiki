@@ -4,12 +4,12 @@
 
 ## .setServers(servers)
 
-> Set the DNS servers.
+> Set the DNS lookup servers.
 
 ``` lua
 local servers = {
-  { host = '1.2.3.4', port = 53, tcp = false },
-  { host = '192.168.0.1' port = 80, tcp = false }
+  { host = '8.8.8.8', port = 53, tcp = false },
+  { host = '8.8.4.4' port = 53, tcp = false }
 }
 dns.setServers( servers )
 ```
@@ -18,7 +18,7 @@ dns.setServers( servers )
 
 ## .setTimeout(timeout)
 
-> Set the lookup timeout. ??
+> Set the lookup timeout.
 
 ``` lua
 dns.setTimeout(60000)
@@ -60,8 +60,8 @@ local servers = dns.loadResolver(options)
 
 Method | Description
 ----- | -----------
-**.resolve4(name, callback)** | Resolve IP4 ??
-**.resolve6(name, callback)** | Resolve IP6 ??
+**.resolve4(name, callback)** | Resolve IP4
+**.resolve6(name, callback)** | Resolve IP6
 **.resolveSrv(name, callback)** | Resolve SR
 **.resolveMx(name, callback)** | Resolve MX
 **.resolveNs(name, callback)** | Resolve NS
