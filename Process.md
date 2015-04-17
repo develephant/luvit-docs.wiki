@@ -17,7 +17,7 @@ process.kill(pid)
 
 ####Process Properties and Methods
 
-Process | Description
+Prop/Method | Description
 ----- | -----------
 **.argv** | get `args`
 **.exitCode** | get or set exit code
