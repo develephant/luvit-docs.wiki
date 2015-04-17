@@ -20,3 +20,13 @@ function doSomething()
   return noop()
 end
 ```
+
+---
+
+## utils.adapt(c, fn, ...)</a>
+
+> ??
+
+``` lua
+-- Need example
+```
