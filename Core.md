@@ -17,7 +17,7 @@ local myInstance = MyEmitter:new()
 p( myInstance:getName() ) -->'emitter'
 ```
 
-**_The core class offers some global tools like Emitters, Objects, and others._**
+---
 
 ## core.Object
 
