@@ -1,9 +1,9 @@
 **_The core class offers some global tools like Emitters, Objects, and others._**
 
-+ [Object](#core-object)
-+ [Emitter](#core-emitter)
-+ [Error](#core-error)
-+ [instanceof](#core-instanceof)
++ [Object](#coreobject)
++ [Emitter](#coreemitter)
++ [Error](#coreerror)
++ [instanceof](#coreinstanceof)
 
 ## core.Object</a>
 
