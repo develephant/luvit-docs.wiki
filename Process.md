@@ -1,8 +1,10 @@
 **_Process allows access to the running process meta._**
 
+`local process = require('process')`
+
 ## process</a>
 
-> The running process meta. Global.
+> The running process meta.
 
 ``` lua
 --> Get process ID
