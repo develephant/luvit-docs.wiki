@@ -14,7 +14,6 @@ local stdout = process.stdout
 --> Kill the running process
 process.kill(pid)
 ```
----
 
 ####Process Properties and Methods
 
