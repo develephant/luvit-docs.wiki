@@ -17,7 +17,7 @@ local myBuff = Buffer:new(1024)
 > Inspect the Buffer instance
 
 ``` lua
-local buff = buffer:inspect()
+local buff = myBuff:inspect()
 p( buff )
 ```
 
@@ -28,7 +28,7 @@ p( buff )
 > Output the buffer, with optional offset.
 
 ``` lua
-local buffer_str = buffer:toString()
+local buffer_str = myBuff:toString()
 p( buffer_str )
 ```
 
