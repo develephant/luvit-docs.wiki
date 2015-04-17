@@ -85,7 +85,7 @@ local err = Error:new("This is an error message.")
 
 ---
 
-## core.instanceof(object, Class) <a id="core-instanceof"></a>
+<a id="core-instanceof"></a>## core.instanceof(object, Class)
 
 > Returns whether obj is instance of class or not.
 
