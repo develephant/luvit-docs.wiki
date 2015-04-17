@@ -16,3 +16,4 @@ end
 local myInstance = MyEmitter:new()
 p( myInstance:getName() ) -->'emitter'
 ```
+
