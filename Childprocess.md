@@ -1,6 +1,6 @@
 **_A Childprocess allows you to start work in a spawned process._**
 
-## Childprocess:spawn(command, args, options )
+## :spawn(command, args, options )
 
 > Create a new child process.
 
