@@ -15,7 +15,7 @@ Meta table will include the following keys:
 
 Key | Description
 ---: | ----------
-`type` | ['file'|'tree']
+`type` | 'file' or 'tree'
 `mtime` | file age in ms
 `size` | file size in bytes
 
