@@ -88,13 +88,10 @@ Event | Description
 To process a `POST` request body, study the following:
 
 ``` lua
-local req = request
-local method = req.method
-
 local post_body = ''
 local buffer = ''
 
-if method == 'POST' then
+if request.method == 'POST' then
   --Start data gathering with data event
   req:on('data', function(chunk)
     --Add to the buffer
