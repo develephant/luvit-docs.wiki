@@ -4,126 +4,126 @@
 
 # TCP Client
 
-## :new(options)
+## .createClient(port, host, callback)
 
-> Create a new TCP socket object instance.
+> Create a new TCP client instance.
 
 ``` lua
-local sock = net.Socket:new()
+local client = net.Socket.createClient(80, '192.168.0.1', p('created'))
 ```
 
 ---
 
 ## :connect(options_tbl, callback)
 
-> Connect the socket instance to the peer. ??
+> Connect the client instance to the peer. ??
 
 ``` lua
 local options = {
   host="192.168.0.1",
   port = 23
 }
-sock:connect(options, p('connected!')
+client:connect(options, p('connected!')
 ```
 
 ---
 
 ## :bind(ip, port)
 
-> Bind the socket instance to an IP and/or port.
+> Bind the client instance to an IP and/or port.
 
 ``` lua
-sock:bind('192.168.0.1', 333)
+client:bind('192.168.0.1', 333)
 ```
 
 ---
 
 ## :address()
 
-> Get the peer address of the socket instance.
+> Get the peer address of the client instance.
 
 ``` lua
-local addr = sock:address()
+local addr = client:address()
 ```
 
 ---
 
 ## :setTimeout(msecs, callback)
 
-> Set the socket instance timeout value and callback.
+> Set the client instance timeout value and callback.
 
 ``` lua
-sock:setTimeout(10000, p('timed out'))
+client:setTimeout(10000, p('timed out'))
 ```
 
 ---
 
 ## :pause()
 
-> Pause the message transmission for the socket instance. ??
+> Pause the message transmission for the client instance. ??
 
 ``` lua
-sock:pause()
+client:pause()
 ```
 
 ---
 
 ## :shutdown(callback)
 
-> Clean up the socket instance.
+> Clean up the client instance.
 
 ``` lua
-sock:shutdown(p('shut down done!'))
+client:shutdown(p('shut down done!'))
 ```
 
 ---
 
 ## :nodelay(enable)
 
-> Set the `nodelay` flag.  Boolean. ??
+> Set the `nodelay` flag for client instance.  Boolean. ??
 
 ``` lua
-sock:nodelay(true)
+client:nodelay(true)
 ```
 
 ---
 
 ## :keepalive(enable, delay)
 
-> Set `keepalive` flag the socket instance.  Delay ??
+> Set `keepalive` flag the client instance.  Delay ??
 
 ``` lua
-sock:keepalive(true,10000)
+client:keepalive(true,10000)
 ```
 
 ---
 
 ## :destroy(exception, callback)
 
-> Eradicate the socket instance.
+> Eradicate the client instance.
 
 ``` lua
-sock:destroy(nil, p('destruction!'))
+client:destroy(nil, p('bye client'))
 ```
 
 ---
 
 ## :listen(queueSize)
 
-> Start listening on the socket instance.
+> Start listening on the client instance.
 
 ``` lua
-sock:listen(128)
+client:listen(128)
 ```
 
 ---
 
 ## :getsockname()
 
-> Get the socket instance info.
+> Get the socket client info.
 
 ``` lua
-sock:shutdown(p('shut down done!'))
+client:getsockname()
 ```
 
 ---
@@ -135,7 +135,7 @@ sock:shutdown(p('shut down done!'))
 > Create a new TCP socket server instance.
 
 ``` lua
-local server = net.Server:new(options, connectionListener)
+local server = net.Server.createServer(options, connectionListener)
 ```
 
 ---
