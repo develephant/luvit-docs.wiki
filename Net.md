@@ -140,7 +140,7 @@ local sockname = client:getsockname()
 
 # TCP Server
 
-## :new(options)
+## .createServer(options)
 
 > Create a new TCP socket server instance.
 
