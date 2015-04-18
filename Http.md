@@ -24,3 +24,14 @@ local req:done(data, encoding, callback)
 
 ---
 
+# Server Response
+
+## :done(data, encoding, callback)
+
+> Send request data to the client and flush.
+
+``` lua
+local req:done(data, encoding, callback)
+```
+
+---
