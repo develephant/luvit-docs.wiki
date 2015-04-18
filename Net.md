@@ -68,6 +68,16 @@ client:pause()
 
 ---
 
+## :resume()
+
+> Resume the message transmission for the client instance if paused. ??
+
+``` lua
+client:resume()
+```
+
+---
+
 ## :shutdown(callback)
 
 > Clean up the client instance.
@@ -123,7 +133,7 @@ client:listen(128)
 > Get the socket client info.
 
 ``` lua
-client:getsockname()
+local sockname = client:getsockname()
 ```
 
 ---
