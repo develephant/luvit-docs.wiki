@@ -34,6 +34,16 @@ end):listen(8080, '192.168.0.1', p('Server listening...'))
 
 ---
 
+## :close()
+
+> Close the HTTP server instance.
+
+``` lua
+server:close()
+```
+
+---
+
 # Request Object
 
 ## :write(data, encoding, callback)
