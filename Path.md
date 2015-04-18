@@ -72,6 +72,16 @@ local resolved = path:resolve(...)
 
 ---
 
+## :relative(from, to)
+
+> Returns the relative path from 'from' to 'to'.
+
+``` lua
+local rel_path = path:relative(path_from, path_to)
+```
+
+---
+
 #### UDP Socket Instance Methods
 
 Method | Description
