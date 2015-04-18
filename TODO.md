@@ -1,7 +1,7 @@
 - [ ] miniz
 - [ ] uv
 - [ ] string
-- [ ] math
+- [x] math
 - [ ] env
 - [ ] os
 - [ ] luvi / bundle
