@@ -97,11 +97,12 @@ if request.method == 'POST' then
     --Add to the buffer
     buffer = buffer .. chunk
   end)
+  --We have all the data
   req:on('end', function()
     --Move and reset buffer content
     post_body = buffer
     p( post_body )
-
+    --Reset the buffer
     buffer = ''
   end)
 end
