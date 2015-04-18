@@ -1,8 +1,7 @@
-- [ ] miniz
 - [x] string
 - [x] math
-- [ ] env
+- [x] env
 - [x] os
-- [ ] luvi / bundle
+- [x] luvi / bundle
 - [ ] http / https
 - [ ] tls
