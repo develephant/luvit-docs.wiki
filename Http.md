@@ -151,12 +151,22 @@ res:removeHeader(name)
 
 ---
 
-## :finish(chunk)
+## :write(chunk)
+
+> Add some data to the response.
+
+``` lua
+res:write(chunk)
+```
+
+---
+
+## :finish(final_chunk)
 
 > Send the full response to the client.
 
 ``` lua
-res:finish(chunk)
+res:finish(final_chunk)
 ```
 
 ---
