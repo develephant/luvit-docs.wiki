@@ -8,6 +8,9 @@
 
 ``` lua
 local keys_arr = env.keys()
+for _, key in ipairs( keys_arr ) do
+  p( env.get(key) ) --prints key value
+end
 ```
 
 ---
@@ -37,7 +40,7 @@ local value = env.get('id')
 > Clear an `environment` key/value by name.
 
 ``` lua
-local value = env.get('id')
+env.unset('id')
 ```
 
 ---
