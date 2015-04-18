@@ -11,7 +11,7 @@ local meta = bundle.stat(path)
 
 ```
 
-Meta table will include the following keys:
+Meta table from `stat` will include the following keys:
 
 Key | Description
 ---: | ----------
