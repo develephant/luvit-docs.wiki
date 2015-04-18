@@ -66,6 +66,17 @@ for name, value in pairs( request.headers ) do
 end
 ```
 
+Get the method type used for the request:
+
+``` lua
+local method = request.method
+if method == 'GET' then
+  p('Do GET stuff')
+elseif method == 'POST then
+  p('Do POST stuff')
+end
+```
+
 # Response Object
 
 ## :setHeader(name, value)
