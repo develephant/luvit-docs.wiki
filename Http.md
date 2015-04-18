@@ -56,13 +56,13 @@ headers | A table of headers by key / value.
 
 You can retrieve headers like so:
 
-`local useragent = request.headers["user-agent"]`
+`local user_agent = request.headers["user-agent"]`
 
-Loop over all header keys:
+Loop over all header keys and print results:
 
 ``` lua
 for name, value in pairs( request.headers ) do
-  p( name, vale )
+  p( name, value )
 end
 ```
 
