@@ -23,7 +23,7 @@ end)
 server:listen(8080, '192.168.0.1', p('Server listening...'))
 ```
 
-**You can also combine the create and listen in on call:**
+**Or combine the `createServer` and `listen` in one call:**
 
 ``` lua
 server = http.createServer(function(request, response)
