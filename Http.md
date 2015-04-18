@@ -110,6 +110,17 @@ end
 
 # Response Object
 
+###Properties
+
+Key | Description
+---: | ----------
+**statusCode** | The response status code (default=200).
+**headers** | Any response headers you want to send.
+**headersSent** | Have the headers been sent?
+**encode** | ?? method?
+
+###Methods
+
 ## :setHeader(name, value)
 
 > Add to the response headers. Can be used multiple times.
