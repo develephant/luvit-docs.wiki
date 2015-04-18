@@ -2,13 +2,25 @@
 
 `local http = require('http')`
 
-## .parse(url, parseQueryString)
+# Client Request
 
-> Parse the URL path into a table with its different parts.
+## :write(data, encoding, callback)
+
+> Write data to the client request.
 
 ``` lua
-local url_parts_tbl = url.parse( url_str )
-p( url_parts_tbl.path )
+local req:write(data, encoding, callback)
 ```
 
 ---
+
+## :done(data, encoding, callback)
+
+> Send request data to the client and flush.
+
+``` lua
+local req:done(data, encoding, callback)
+```
+
+---
+
