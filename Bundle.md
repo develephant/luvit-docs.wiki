@@ -13,9 +13,9 @@ local meta = bundle.stat(path)
 
 Meta table will include the following keys:
 
-* `meta.type`
-* `meta.mtime`
-* `meta.size`
+* `type ['file'|'tree']`
+* `mtime` -file age in ms
+* `size` -file size in bytes
 
 ---
 
