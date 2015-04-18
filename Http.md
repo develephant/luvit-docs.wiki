@@ -58,6 +58,14 @@ You can retrieve headers like so:
 
 `local useragent = request.headers["user-agent"]`
 
+Loop over all header keys:
+
+``` lua
+for name, value in pairs( request.headers ) do
+  p( name, vale )
+end
+```
+
 # Response Object
 
 ## :setHeader(name, value)
