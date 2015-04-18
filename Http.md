@@ -35,3 +35,33 @@ res:setHeader('host','192.168.0.1')
 ```
 
 ---
+
+## :getHeader(name)
+
+> Get a response header value.
+
+``` lua
+local value = res:getHeader('host')
+```
+
+---
+
+## :removeHeader(name)
+
+> Remove a response header from the headers.
+
+``` lua
+res:removeHeader(name)
+```
+
+---
+
+## :finish(chunk)
+
+> Send the full response to the client.
+
+``` lua
+res:finish(chunk)
+```
+
+---
