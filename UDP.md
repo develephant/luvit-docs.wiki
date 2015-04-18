@@ -1,13 +1,13 @@
 **_Load the UDP module._**
 
-`local udp = require('dgram')`
+`local dgram = require('dgram')`
 
 ## .createSocket(type, callback)
 
 > Create a new UDP socket instance.
 
 ``` lua
-local sock = udp.createSocket(nil, p('created!'))
+local sock = dgram.createSocket(nil, p('created!'))
 ```
 
 ---
