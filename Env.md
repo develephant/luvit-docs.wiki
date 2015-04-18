@@ -4,7 +4,7 @@
 
 ## .keys()
 
-> Returns a list of `environment` keys.
+> Returns a list of `env` keys.
 
 ``` lua
 local keys_arr = env.keys()
@@ -17,7 +17,7 @@ end
 
 ## .set(name, value)
 
-> Set an `environment` key.
+> Set an `env` key.
 
 ``` lua
 env.set('id','1234')
@@ -27,7 +27,7 @@ env.set('id','1234')
 
 ## .get(name)
 
-> Get an `environment` key by name.
+> Get an `env` key by name.
 
 ``` lua
 local value = env.get('id')
@@ -37,7 +37,7 @@ local value = env.get('id')
 
 ## .unset(name)
 
-> Clear an `environment` key/value by name.
+> Clear an `env` key/value by name.
 
 ``` lua
 env.unset('id')
