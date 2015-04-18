@@ -52,6 +52,26 @@ local normalized = path:normalize(filepath)
 
 ---
 
+## :join(...)
+
+> Join the path from the path instance.
+
+``` lua
+local joined = path:join(...)
+```
+
+---
+
+## :resolve(...)
+
+> Resolve path from the path instance.
+
+``` lua
+local resolved = path:resolve(...)
+```
+
+---
+
 #### UDP Socket Instance Methods
 
 Method | Description
