@@ -4,13 +4,32 @@
 
 ## .createServer(onRequest)
 
-> Start up an HTTP server and start servicing requests.
+> Start up an HTTP server.
 
 ``` lua
 local server = http.createServer(function(request,response)
   p( request )
   p( response )
 end)
+```
+
+---
+
+## :listen(port, host, callback)
+
+> Start listening for connections.
+
+``` lua
+server:listen(8080, '192.168.0.1', p('Server listening...'))
+```
+
+**You can also combine the create and listen in on call:**
+
+``` lua
+server = http.createServer(function(request, response)
+  p( request )
+  p( response )
+end):listen(8080, '192.168.0.1', p('Server listening...'))
 ```
 
 ---
