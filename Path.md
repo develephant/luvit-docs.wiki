@@ -82,6 +82,35 @@ local rel_path = path:relative(path_from, path_to)
 
 ---
 
+## :dirname(filepath)
+
+> Returns the directory name from the filepath.
+
+``` lua
+local dir_name = path:dirname(filepath)
+```
+
+---
+
+## :basename(filepath, expected_ext)
+
+> Returns the basename from the filepath.
+
+``` lua
+local b_name = path:basename(filepath)
+```
+
+---
+
+## :extname(filepath)
+
+> Returns the extension from the filepath.
+
+``` lua
+local rel_path = path:relative(path_from, path_to)
+```
+
+---
 #### UDP Socket Instance Methods
 
 Method | Description
