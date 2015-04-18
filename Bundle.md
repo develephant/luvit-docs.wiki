@@ -8,8 +8,16 @@
 
 ``` lua
 local meta = bundle.stat(path)
+
+p( meta.type )
+p( meta.mtime )
+p( meta.size )
 ```
 
+Meta table will include the following keys:
+`meta.type`
+`meta.mtime`
+`meta.size`
 ---
 
 ## .readdir(path)
