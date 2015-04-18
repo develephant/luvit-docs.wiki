@@ -2,7 +2,7 @@
 
 `local http = require('http')`
 
-## .createServer(onRequest)
+## .createServer(handler)
 
 > Set up an HTTP server instance.
 
