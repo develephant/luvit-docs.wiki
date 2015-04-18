@@ -1,15 +1,23 @@
-**_Load the UDP module._**
+**_Load the Path module._**
 
-`local udp = require('dgram')`
+`local path = require('path')`
 
-## .createSocket(type, callback)
+## :new(root, sep)
 
-> Create a new UDP socket.
+> Create a new Path instance.
 
 ``` lua
-local sock = udp.createSocket(nil, function() 
-  --do work
-end)
+local my_path = path:new()
+```
+
+---
+
+## :getRoot(filepath)
+
+> Get root of the filepath from the path instance.
+
+``` lua
+local path_root = path:getRoot(filename)
 ```
 
 ---
