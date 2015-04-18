@@ -81,9 +81,34 @@ end
 
 Event | Description
 -----: | ----------
-**data** | A new chunk of data has arrived.
-**end** | All data has been received.
+**data** | A new chunk of data has arrived (POST).
+**end** | All data has been received (POST).
 **close** | The socket was closed.
+
+To process a `POST` request body, study the following:
+
+``` lua
+local req = request
+local method = req.method
+
+local post_body = ''
+local buffer = ''
+
+if method == 'POST' then
+  --Start data gathering with data event
+  req:on('data', function(chunk)
+    --Add to the buffer
+    buffer = buffer .. chunk
+  end)
+  req:on('end', function()
+    --Move and reset buffer content
+    post_body = buffer
+    p( post_body )
+
+    buffer = ''
+  end)
+end
+```
 
 # Response Object
 
