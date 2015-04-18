@@ -4,4 +4,5 @@
 - [x] os
 - [x] luvi / bundle
 - [ ] http / https
-- [ ] tls
+- [ ] tls / crypto
+- [ ] bit
