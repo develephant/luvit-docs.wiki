@@ -2,7 +2,7 @@
 
 `local bit = require('bit')`
 
-> Luvit uses the LuaJIT `bit` library.
+> Luvit uses the LuaJIT `bitop` library.
 
 **http://bitop.luajit.org/api.html**
 
