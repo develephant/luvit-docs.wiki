@@ -77,7 +77,7 @@ sock:setTTL(5000)
 > Set the timeout of the socket instance.
 
 ``` lua
-sock:setTimeout(2000)
+sock:setTimeout(2000, p('timeout'))
 ```
 
 ---
