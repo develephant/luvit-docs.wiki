@@ -2,7 +2,20 @@
 
 `local http = require('http')`
 
-# Client Request
+## .createServer(onRequest)
+
+> Start up an HTTP server and start servicing requests.
+
+``` lua
+local server = http.createServer(function(request,response)
+  p( request )
+  p( response )
+end)
+```
+
+---
+
+# Request Object
 
 ## :write(data, encoding, callback)
 
@@ -24,15 +37,16 @@ local req:done(data, encoding, callback)
 
 ---
 
-# Server Response
+# Response Object
 
 ## .createServer(onRequest)
 
 > Start up an HTTP server and start servicing requests.
 
 ``` lua
-local server = http.createServer(function(req)
-  p(req) -- incoming request
+local server = http.createServer(function(request,response)
+  p( request )
+  p( response )
 end)
 ```
 
