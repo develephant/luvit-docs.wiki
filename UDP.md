@@ -4,10 +4,20 @@
 
 ## .createSocket(type, callback)
 
-> Create a new UDP socket.
+> Create a new UDP socket instance.
 
 ``` lua
 local sock = udp.createSocket(nil, p('created!'))
+```
+
+---
+
+## :send(data, port, host, callback)
+
+> Send a message packet from the socket instance.
+
+``` lua
+sock:send('{"msg":"Hello"}', 80, '192.0.0.1', p('send!'))
 ```
 
 ---
