@@ -129,3 +129,52 @@ sock:shutdown(p('shut down done!'))
 ---
 
 # TCP Server
+
+## :new(options)
+
+> Create a new TCP socket server instance.
+
+``` lua
+local server = net.Server:new(options, connectionListener)
+```
+
+---
+
+## :address()
+
+> Get the address of the socket server instance.
+
+``` lua
+local addr = server:address()
+```
+---
+
+## :close(callback)
+
+> Close the socket server instance.
+
+``` lua
+server:close(p('server closed!'))
+```
+
+---
+
+## :destroy(err, callback)
+
+> Eradicate the socket server instance.
+
+``` lua
+server:destroy(nil, p('destruction!'))
+```
+
+---
+
+## :listen(port, ip, callback)
+
+> Start listening on the socket server instance.
+
+``` lua
+server:listen(80, '192.168.0.1', p('listening'))
+```
+
+---
