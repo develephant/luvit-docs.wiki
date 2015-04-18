@@ -26,12 +26,12 @@ local req:done(data, encoding, callback)
 
 # Server Response
 
-## :done(data, encoding, callback)
+## :setHeader(name, value)
 
-> Send request data to the client and flush.
+> Add to the response headers. Can be used multiple times.
 
 ``` lua
-local req:done(data, encoding, callback)
+res:setHeader('host','192.168.0.1')
 ```
 
 ---
