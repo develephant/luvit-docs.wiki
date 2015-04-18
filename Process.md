@@ -2,9 +2,9 @@
 
 `local process = require('process')`
 
-## process</a>
+## process
 
-> The running process meta.
+> The running process meta. Global.
 
 ``` lua
 --> Get process ID
