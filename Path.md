@@ -22,6 +22,26 @@ local path_root = path:getRoot(filename)
 
 ---
 
+## :getSep()
+
+> Get the current separator from the path instance.
+
+``` lua
+local sep = path:getSep()
+```
+
+---
+
+## :pathsEqual(fp_a, fp_b)
+
+> Check if 2 paths are equal.
+
+``` lua
+local is_equal = path:pathsEqual(path_1, path_2)
+```
+
+---
+
 #### UDP Socket Instance Methods
 
 Method | Description
