@@ -2,7 +2,7 @@
 
 `local net = require('net')`
 
-### TCP Client
+# TCP Client
 
 ## :new(options)
 
@@ -128,4 +128,4 @@ sock:shutdown(p('shut down done!'))
 
 ---
 
-###Server
+# TCP Server
