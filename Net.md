@@ -138,6 +138,14 @@ local sockname = client:getsockname()
 
 ---
 
+### Events
+
+Event | Description
+-----: | ----------
+**data** | ??
+**close** | ??
+**error** | ??
+
 # TCP Server
 
 ## .createServer(options)
