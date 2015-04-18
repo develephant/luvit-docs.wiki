@@ -22,15 +22,64 @@ sock:send('{"msg":"Hello"}', 80, '192.0.0.1', p('send!'))
 
 ---
 
-#### UDP Socket Instance Methods
+## :bind(port, host, options)
 
-Method | Description
------: | -----------
-**:send(data, port, host, callback)** | Sends a packet
-**:bind(port, host, options)** | Bind the the port
-**:close(callback)** | Close the socket instance
-**:address()** | Get the socket address
-**:setBroadcast(status)** | Set the broadcast status
-**:setTTL(ttl)** | Set the TTL of the socket
-**:setTimeout(msecs, callback)** | Set the connection timeout
+> Bind the socket instance.
+
+``` lua
+sock:bind(80, '192.0.0.1', options)
+```
+
+---
+
+## :close(callback)
+
+> Close the socket instance.
+
+``` lua
+sock:close(p('closed!))
+```
+
+---
+
+## :address()
+
+> Get the address of the socket instance.
+
+``` lua
+local addr = sock:address()
+```
+
+---
+
+## :setBroadcast(status)
+
+> Broadcast status on the socket instance.
+
+``` lua
+sock:setBroadcast(status)
+```
+
+---
+
+## :setTTL(ttl)
+
+> Set the time to live (ttl) of the socket instance.
+
+``` lua
+sock:setTTL(5000)
+```
+
+---
+
+## :setTimeout(msecs, callback)
+
+> Set the timeout of the socket instance.
+
+``` lua
+sock:setTimeout(2000)
+```
+
+---
+
 
