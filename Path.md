@@ -34,10 +34,20 @@ local sep = path:getSep()
 
 ## :pathsEqual(fp_a, fp_b)
 
-> Check if 2 paths are equal.
+> Check if two paths are equal.
 
 ``` lua
 local is_equal = path:pathsEqual(path_1, path_2)
+```
+
+---
+
+## :normalize(filepath)
+
+> Normalize the filepath from the path instance.
+
+``` lua
+local normalized = path:normalize(filepath)
 ```
 
 ---
