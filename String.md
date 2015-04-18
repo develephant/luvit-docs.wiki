@@ -6,6 +6,34 @@
 
 **http://www.lua.org/manual/5.2/manual.html#6.5**
 
+---
 
+## .packsize()
+
+> ??
+
+``` lua
+
+```
+
+---
+
+## .pack()
+
+> ??
+
+``` lua
+
+```
+
+---
+
+## .unpack()
+
+> ??
+
+``` lua
+
+```
 
 ---
