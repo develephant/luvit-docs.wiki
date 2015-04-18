@@ -50,9 +50,13 @@ server:close()
 
 Key | Description
 ---: | ----------
-url | ??
-method | ??
-headers | ??
+url | The full url for the request.
+method | The method used `GET` or `POST`.
+headers | A table of headers by key / value.
+
+You can retrieve headers like so:
+
+`local useragent = request.headers["user-agent"]`
 
 # Response Object
 
