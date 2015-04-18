@@ -77,6 +77,14 @@ elseif method == 'POST' then
 end
 ```
 
+### Events
+
+Event | Description
+-----: | ----------
+**data** | A new chunk of data has arrived.
+**end** | All data has been received.
+**close** | The socket was closed.
+
 # Response Object
 
 ## :setHeader(name, value)
