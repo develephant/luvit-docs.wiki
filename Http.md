@@ -117,7 +117,7 @@ Key | Description
 **statusCode** | The response status code (default=200).
 **headers** | Any response headers you want to send.
 **headersSent** | Have the headers been sent?
-**encode** | ?? method?
+**encode(opts_tbl)** | ?? method?
 
 ###Methods
 
