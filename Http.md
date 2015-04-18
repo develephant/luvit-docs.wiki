@@ -26,6 +26,18 @@ local req:done(data, encoding, callback)
 
 # Server Response
 
+## .createServer(onRequest)
+
+> Start up an HTTP server and start servicing requests.
+
+``` lua
+local server = http.createServer(function(req)
+  p(req) -- incoming request
+end)
+```
+
+---
+
 ## :setHeader(name, value)
 
 > Add to the response headers. Can be used multiple times.
