@@ -98,14 +98,34 @@ sock:keepalive(true,10000)
 
 ---
 
-#### UDP Socket Instance Methods
+## :destroy(exception, callback)
 
-Method | Description
------: | -----------
-**:send(data, port, host, callback)** | Sends a packet
-**:bind(port, host, options)** | Bind the the port
-**:close(callback)** | Close the socket instance
-**:address()** | Get the socket address
-**:setBroadcast(status)** | Set the broadcast status
-**:setTTL(ttl)** | Set the TTL of the socket
-**:setTimeout(msecs, callback)** | Set the connection timeout
+> Eradicate the socket instance.
+
+``` lua
+sock:destroy(nil, p('destruction!'))
+```
+
+---
+
+## :listen(queueSize)
+
+> Start listening on the socket instance.
+
+``` lua
+sock:listen(128)
+```
+
+---
+
+## :getsockname()
+
+> Get the socket instance info.
+
+``` lua
+sock:shutdown(p('shut down done!'))
+```
+
+---
+
+###Server
