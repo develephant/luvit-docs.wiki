@@ -56,7 +56,13 @@ local servers = dns.loadResolver(options)
 
 ---
 
-#### DNS Resolve Methods
+## .resolve*(name, callback)
+
+> Specific resolves. ??
+
+``` lua
+local result = dns.resolveMx('www.google.com', p('resolved'))
+```
 
 Method | Description
 -----: | -----------
