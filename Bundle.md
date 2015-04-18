@@ -2,12 +2,32 @@
 
 `local bundle = require('luvi').bundle`
 
-## :stat(filepath)
+## .stat(path)
 
 > Load metadata about a file in the bundle.
 
 ``` lua
-local meta = bundle.stat(filepath)
+local meta = bundle.stat(path)
+```
+
+---
+
+## .readdir(path)
+
+> Read a directory. Returns a list of filenames in the directory.
+
+``` lua
+local dir_arr = bundle.readdir(path)
+```
+
+---
+
+## .readfile(path)
+
+> Read the contents of a file.
+
+``` lua
+local file_contents = bundle.readfile(path)
 ```
 
 ---
