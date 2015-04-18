@@ -4,7 +4,7 @@
 
 ## .createServer(onRequest)
 
-> Start up an HTTP server.
+> Set up an HTTP server instance.
 
 ``` lua
 local server = http.createServer(function(request,response)
