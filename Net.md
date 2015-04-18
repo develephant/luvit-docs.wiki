@@ -142,6 +142,7 @@ local sockname = client:getsockname()
 
 Event | Description
 -----: | ----------
+**connect** | ??
 **data** | ??
 **close** | ??
 **error** | ??
