@@ -46,25 +46,13 @@ server:close()
 
 # Request Object
 
-## :write(data, encoding, callback)
+###Properties
 
-> Write data to the client request.
-
-``` lua
-local req:write(data, encoding, callback)
-```
-
----
-
-## :done(data, encoding, callback)
-
-> Send request data to the client and flush.
-
-``` lua
-local req:done(data, encoding, callback)
-```
-
----
+Key | Description
+---: | ----------
+url | ??
+method | ??
+headers | ??
 
 # Response Object
 
