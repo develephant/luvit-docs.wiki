@@ -163,7 +163,7 @@ res:write(chunk)
 
 ## :finish(final_chunk)
 
-> Send the full response to the client.
+> Send the full response to the client, with an optional final chuck.
 
 ``` lua
 res:finish(final_chunk)
