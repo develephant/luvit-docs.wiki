@@ -8,7 +8,7 @@
 
 ``` lua
 function MyEmitter:initialize(device)
-  local onOpen = bind(onOpen, self)
+  local onOpen = utils.bind(self.onOpen, self)
   FS.open(device, onOpen)
 end
 
