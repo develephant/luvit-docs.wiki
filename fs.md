@@ -354,7 +354,7 @@ fs.ftruncateSync(fd, offset)
 
 ## .sendfile(outFd, inFd, offset, length, callback)
 
-> ??
+> Transfer data between file descriptors asynchronously.
 
 ``` lua
 fs.sendfile(outFd, inFd, offset, length, p)
@@ -364,7 +364,7 @@ fs.sendfile(outFd, inFd, offset, length, p)
 
 ## .sendfileSync(outFd, inFd, offset, length)
 
-> ??
+> Transfer data between file descriptors.
 
 ``` lua
 fs.sendfileSync(outFd, inFd, offset, length)
@@ -374,8 +374,8 @@ fs.sendfileSync(outFd, inFd, offset, length)
 
 ## .access(path, flags, callback)
 
-> ??
-
+> Check real user's permissions for a file asynchronously.
+ 
 ``` lua
 fs.access(path, flags, p)
 ```
@@ -384,7 +384,7 @@ fs.access(path, flags, p)
 
 ## .accessSync(path, flags)
 
-> ??
+> Check real user's permissions for a file.
 
 ``` lua
 fs.accessSync(path, flags)
