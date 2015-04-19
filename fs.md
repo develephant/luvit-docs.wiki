@@ -314,7 +314,7 @@ fs.fsyncSync(fd)
 
 ## .fdatasync(fd, callback)
 
-> ??
+> Synchronize a file's in-core state with storage device asynchronously.
 
 ``` lua
 fs.fdatasync(fd, p)
@@ -324,7 +324,7 @@ fs.fdatasync(fd, p)
 
 ## .fdatasyncSync(fd)
 
-> ??
+> Synchronize a file's in-core state with storage device.
 
 ``` lua
 fs.fdatasyncSync(fd)
