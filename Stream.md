@@ -2,10 +2,40 @@
 
 `local stream = require('stream')`
 
-### Stream
+## Stream
 
 > ??
 
 ``` lua
 local myStream = Stream:extend()
+```
+
+---
+
+## Writable
+
+> ??
+
+``` lua
+local myWritableStream = Writable:extend()
+```
+
+---
+
+## Transform
+
+> ??
+
+``` lua
+local myTransformStream = Transform:extend()
+```
+
+---
+
+## Readable
+
+> ??
+
+``` lua
+local myReadableStream = Readable:extend()
 ```
