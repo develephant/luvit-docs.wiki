@@ -68,6 +68,8 @@ myInstance:emit("get-name")
 
 #  Emitter Instance Methods
 
+`local myEmitter = require('core').Emitter:extend()`
+
 ## :on(name, callback)
 
 > Add an event listener to the emitter.
