@@ -108,15 +108,14 @@ myInstance:emit('data', {username="Jim"})
 > Binds the named method `self[name]` for use as a callback.
 
 ``` lua
-
-    local Joystick = Emitter:extend()
-    function Joystick:initialize(device)
-      self:wrap("onOpen")
-      FS.open(device, self.onOpen)
-    end
-    function Joystick:onOpen(fd)
-      -- and so forth
-    end
+local Joystick = Emitter:extend()
+function Joystick:initialize(device)
+  self:wrap("onOpen")
+  FS.open(device, self.onOpen)
+end
+function Joystick:onOpen(fd)
+-- and so forth
+end
 ```
 
 ---
