@@ -7,7 +7,7 @@
 > ??
 
 ``` lua
-local myStream = stream.Stream:extend()
+local myStream = stream.Stream:new()
 ```
 
 ---
@@ -17,7 +17,7 @@ local myStream = stream.Stream:extend()
 > ??
 
 ``` lua
-local myWritableStream = stream.Writable:extend()
+local myWritableStream = stream.Writable:new()
 ```
 
 ---
@@ -27,7 +27,7 @@ local myWritableStream = stream.Writable:extend()
 > ??
 
 ``` lua
-local myTransformStream = stream.Transform:extend()
+local myTransformStream = stream.Transform:new()
 ```
 
 ---
@@ -37,7 +37,7 @@ local myTransformStream = stream.Transform:extend()
 > ??
 
 ``` lua
-local myReadableStream = stream.Readable:extend()
+local myReadableStream = stream.Readable:new()
 ```
 
 ---
@@ -47,7 +47,7 @@ local myReadableStream = stream.Readable:extend()
 > ??
 
 ``` lua
-local myPassThroughStream = stream.PassThrough:extend()
+local myPassThroughStream = stream.PassThrough:new()
 ```
 
 ---
@@ -57,7 +57,7 @@ local myPassThroughStream = stream.PassThrough:extend()
 > ??
 
 ``` lua
-local myObservableStream = stream.Observable:extend()
+local myObservableStream = stream.Observable:new()
 ```
 
 ---
@@ -67,7 +67,7 @@ local myObservableStream = stream.Observable:extend()
 > ??
 
 ``` lua
-local myDuplexStream = stream.Duplex:extend()
+local myDuplexStream = stream.Duplex:new()
 ```
 
 ---
