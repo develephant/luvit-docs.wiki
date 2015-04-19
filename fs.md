@@ -189,3 +189,83 @@ local dir = fs.readdir(path, p)
 ``` lua
 local dir = fs.readdirSync(path)
 ```
+
+---
+
+## .scandir(path, callback)
+
+> Scan a directory asynchronously.
+
+``` lua
+local dir = fs.scandir(path, p)
+```
+
+---
+
+## .scandirSync(path)
+
+> Scan a directory.
+
+``` lua
+local dir = fs.scandirSync(path)
+```
+
+---
+
+## .stat(path, callback)
+
+> Get info on a file asynchronously.
+
+``` lua
+local stat = fs.stat(path, p)
+```
+
+---
+
+## .statSync(path)
+
+> Get info on a file.
+
+``` lua
+local stat = fs.statSync(path)
+```
+
+---
+
+## .fstat(fd, callback)
+
+> Get info on a file asynchronously.
+
+``` lua
+local stat = fs.fstat(fd, p)
+```
+
+---
+
+## .fstatSync(fd)
+
+> Get info on a file.
+
+``` lua
+local stat = fs.fstatSync(fd)
+```
+
+---
+
+## .lstat(path, callback)
+
+> ??
+
+``` lua
+local stat = fs.lstat(path, p)
+```
+
+---
+
+## .lstatSync(path)
+
+> ??
+
+``` lua
+local stat = fs.lstatSync(path)
+```
