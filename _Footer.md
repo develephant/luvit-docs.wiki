@@ -1,1 +1,1 @@
-:scroll: Ver. 2.x Documentation | _Feel free to pitch in!_ | **Start rockin' now with [Luvit.io](http://luvit.io)**. :guitar: 
+:scroll: Luvit Ver. 2.x Documentation | _Feel free to pitch in!_ | **Start rockin' now with [Luvit.io](http://luvit.io)**. :guitar: 
