@@ -489,3 +489,23 @@ fs.link(path, newPath, p)
 ``` lua
 fs.linkSync(path, newPath)
 ```
+
+---
+
+## .symlink(path, newPath, options, callback)
+
+> Create a file symlink asynchronously.
+
+``` lua
+fs.symlink(path, newPath, options, p)
+```
+
+---
+
+## .symlinkSync(path, newPath, options)
+
+> Create a file symlink.
+
+``` lua
+fs.symlinkSync(path, newPath, options)
+```
