@@ -170,3 +170,15 @@ res:finish(final_chunk)
 ```
 
 ---
+
+``` lua
+local onListening = function()
+  p('Server listening')
+end
+server = http.createServer(function(request, response)
+  local req = request --The client request object
+  local res = response --The server response object
+
+
+end):listen(8080, '192.168.0.1', onListening)
+```
