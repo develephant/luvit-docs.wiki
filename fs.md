@@ -549,3 +549,23 @@ fs.chown(path, uid, gid, p)
 ``` lua
 fs.chownSync(path, uid, gid)
 ```
+
+---
+
+## .fchown(fd, uid, gid, callback)
+
+> CHOWN a file asynchronously.
+
+``` lua
+fs.fchown(fd, uid, gid, p)
+```
+
+---
+
+## .fchownSync(fd, uid, gid)
+
+> CHOWN a file.
+
+``` lua
+fs.fchownSync(fd, uid, gid)
+```
