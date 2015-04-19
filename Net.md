@@ -142,10 +142,10 @@ local sockname = client:getsockname()
 
 Event | Description
 -----: | ----------
-**data** | ??
-**close** | ??
-**timeout** | ??
-**error** | ??
+**data** | Incoming `data` from the client.
+**close** | The client instance has closed.
+**timeout** | The client instance has timed out.
+**error** | The client instance has thrown as error.
 
 # TCP Server
 
