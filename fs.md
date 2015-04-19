@@ -41,3 +41,23 @@ local file = fs.openSync(path, flags, mode)
 ```
 
 ---
+
+## .read(fd, size, offset, callback)
+
+> Read a file asynchronously.
+
+``` lua
+local file = fs.read(fd, size, offset, p)
+```
+
+---
+
+## .readSync(fd, size, offset)
+
+> Read a file.
+
+``` lua
+local file = fs.readSync(fs, size, offset)
+```
+
+---
