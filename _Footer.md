@@ -1,1 +1,1 @@
-Ver. 2.x documentation.  Status: In progress.  **Get started now with [Luvit.io](http://luvit.io)**.
+Ver. 2.x documentation.  Status: In progress.  Feel free to pitch in! **Get started now with [Luvit.io](http://luvit.io)**.
