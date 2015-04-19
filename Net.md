@@ -132,7 +132,6 @@ local sockname = client:getsockname()
 
 Event | Description
 -----: | ----------
-**connection** | A new connection.
 **data** | Incoming `data` from the client.
 **close** | The client instance has closed.
 **timeout** | The client instance has timed out.
