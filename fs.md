@@ -529,3 +529,23 @@ fs.readlink(path, p)
 ``` lua
 fs.readlinkSync(path)
 ```
+
+---
+
+## .chown(path, uid, gid, callback)
+
+> CHOWN a file asynchronously.
+
+``` lua
+fs.chown(path, uid, gid, p)
+```
+
+---
+
+## .chownSync(path, uid, gid)
+
+> CHOWN a file.
+
+``` lua
+fs.chownSync(path, uid, gid)
+```
