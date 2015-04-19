@@ -7,7 +7,7 @@
 > Create a new UDP socket instance.
 
 ``` lua
-local sock = dgram.createSocket(nil, p('created!'))
+local sock = dgram.createSocket(??, p('created!'))
 ```
 
 ---
