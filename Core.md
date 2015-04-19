@@ -108,7 +108,7 @@ myInstance:emit('data', {username="Jim"})
 > Binds the named method `self[name]` for use as a callback.
 
 ``` lua
-myInstance:emit('data', {username="Jim"})
+??
 ```
 
 ---
@@ -118,7 +118,7 @@ myInstance:emit('data', {username="Jim"})
 > Remove a listener.
 
 ``` lua
-myInstance:emit('data', {username="Jim"})
+myInstance:removeListener('data', callback)
 ```
 
 ---
@@ -128,7 +128,7 @@ myInstance:emit('data', {username="Jim"})
 > Remove all listeners for 'name' event.
 
 ``` lua
-myInstance:emit('data', {username="Jim"})
+myInstance:removeAllListeners('data')
 ```
 
 ---
@@ -140,7 +140,7 @@ myInstance:emit('data', {username="Jim"})
 > Get listeners for 'name' event.
 
 ``` lua
-myInstance:emit('data', {username="Jim"})
+local listeners = myInstance:listeners('data')
 ```
 
 ## :listenerCount(name)
@@ -148,7 +148,7 @@ myInstance:emit('data', {username="Jim"})
 > How many listening for 'name' event
 
 ``` lua
-myInstance:emit('data', {username="Jim"})
+local listen_count = myInstance:listenerCount('data')
 ```
 
 ## :missingHandlerType(name, ...)
@@ -156,7 +156,7 @@ myInstance:emit('data', {username="Jim"})
 > Handle defaults. ??
 
 ``` lua
-myInstance:emit('data', {username="Jim"})
+myInstance:missingHandlerType(name, ...)
 ```
 
 ---
