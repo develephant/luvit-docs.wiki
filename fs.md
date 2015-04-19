@@ -162,12 +162,20 @@ fs.rmdir(path, p)
 
 ---
 
-## .rmdirSync(path)
+## .readdir(path, callback)
 
-> Remove a directory.
+> Read a directory asynchronously.
 
 ``` lua
-fs.rmdirSync(path)
+local dir = fs.readdir(path, p)
 ```
 
 ---
+
+## .readdirSync(path)
+
+> Read a directory.
+
+``` lua
+local dir = fs.readdirSync(path)
+```
