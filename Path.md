@@ -111,8 +111,3 @@ local rel_path = path:relative(path_from, path_to)
 ```
 
 ---
-
-#### TODO
-
-- [ ] path.nt
-- [ ] path.posix
