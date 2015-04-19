@@ -173,6 +173,8 @@ res:finish(final_chunk)
 
 ###Example
 ``` lua
+local http = require('http')
+
 server = http.createServer(function(request, response)
 
   local req = request --The client request object
