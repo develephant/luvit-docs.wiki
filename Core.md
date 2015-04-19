@@ -140,7 +140,6 @@ myInstance:removeAllListeners('data')
 
 ---
 
----
 
 ## :listeners(name)
 
