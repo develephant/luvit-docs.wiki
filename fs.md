@@ -621,8 +621,22 @@ fs.writefileSync(path, data)
 > Create a new WriteStream instance.
 
 ``` lua
+local options = {
+  fd = fd
+}
 local ws = fs.WriteStream:new(path, options)
 ```
+
+### Options
+
+Option | Description
+------: | ----------
+`fd` | File handle
+`mode` | ??
+`flags` | ??
+`start` | ??
+
+---
 
 ## :open(callback)
 
