@@ -1,4 +1,4 @@
-**_Load the Buffer module._**
+**_Load the Stream module._**
 
 `local stream = require('stream')`
 
