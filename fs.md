@@ -21,3 +21,23 @@ fs.close(fd)
 ```
 
 ---
+
+## .open(path, flags, mode, callback)
+
+> Open a file asynchronously.
+
+``` lua
+local file = fs.open(path, flags, mode, function() p('closed') end)
+```
+
+---
+
+## .openSync(fd)
+
+> Open a file.
+
+``` lua
+local file = fs.openSync(path, flags, mode)
+```
+
+---
