@@ -696,6 +696,16 @@ ws:destroy()
 local rs = fs.ReadStream:new(path, options)
 ```
 
+### Options
+
+Option | Description
+------: | ----------
+`fd` | File handle
+`mode` | ??
+`offset` | ??
+`chunkSize` | ??
+`length` | ??
+
 ---
 
 ## :open(callback)
