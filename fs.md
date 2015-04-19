@@ -429,3 +429,63 @@ fs.fchmod(fd, mode, p)
 ``` lua
 fs.fchmodSync(fd, mode)
 ```
+
+---
+
+## .utime(path, atime, mtime, callback)
+
+> Change file last access and modification times asynchronously.
+
+``` lua
+fs.utime(path, atime, mtime, p)
+```
+
+---
+
+## .utimeSync(path, atime, mtime)
+
+> Change file last access and modification times.
+
+``` lua
+fs.utimeSync(path, atime, mtime)
+```
+
+---
+
+## .futime(fd, atime, mtime, callback)
+
+> Change file last access and modification times asynchronously.
+
+``` lua
+fs.futime(fd, atime, mtime, p)
+```
+
+---
+
+## .futimeSync(fd, atime, mtime)
+
+> Change file last access and modification times.
+
+``` lua
+fs.futimeSync(fd, atime, mtime)
+```
+
+---
+
+## .link(path, newPath, callback)
+
+> Create a file link asynchronously.
+
+``` lua
+fs.link(path, newPath, p)
+```
+
+---
+
+## .linkSync(path, newPath)
+
+> Create a file link.
+
+``` lua
+fs.linkSync(path, newPath)
+```
