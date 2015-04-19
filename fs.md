@@ -609,3 +609,9 @@ fs.readfile(path, data, p)
 ``` lua
 fs.writefileSync(path, data)
 ```
+
+---
+
+# fs.WriteStream
+
+# fs.ReadStream
