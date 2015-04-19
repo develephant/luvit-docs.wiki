@@ -119,3 +119,35 @@ fs.mkdir(path, mode, p)
 ``` lua
 fs.mkdir(path, mode)
 ```
+
+---
+
+## .mkdirp(path, mode, callback)
+
+> Create a new directory asynchronously.  Creating any other folders needed.
+
+``` lua
+fs.mkdirp(path, mode, p)
+```
+
+---
+
+## .mkdtemp(template, callback)
+
+> ??
+
+``` lua
+fs.mkdtemp(template, p)
+```
+
+---
+
+## .mkdtempSync(template)
+
+> ??
+
+``` lua
+fs.mkdtempSync(template)
+```
+
+---
