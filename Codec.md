@@ -1,4 +1,4 @@
-**_Load the Coded module._**
+**_Load the Codec module._**
 
 `local codec = require('codec')`
 
@@ -22,7 +22,7 @@ local read, write = codec.wrapSteam(socket)
 
 ---
 
-## codec.chain(...)
+## .chain(...)
 
 > ??
 
