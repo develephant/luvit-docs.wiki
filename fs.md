@@ -2,13 +2,22 @@
 
 `local fs = require('fs')`
 
-## .stringify(value, state)
+## .close(fd, callback)
 
-> Serialize a Lua table into a JSON string.
+> Close a file.
 
 ``` lua
-local tbl = { username = "Groucho" }
-local json_str = json.stringify( tbl )
+fs.close(fd, function() p('closed') end)
+```
+
+---
+
+## .closeSync(fd)
+
+> Close a file asynchronously.
+
+``` lua
+fs.close(fd)
 ```
 
 ---
