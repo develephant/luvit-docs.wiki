@@ -693,6 +693,10 @@ ws:destroy()
 > Create a new ReadStream instance.
 
 ``` lua
+local options = {
+  fd = fd,
+  offset = 256
+}
 local rs = fs.ReadStream:new(path, options)
 ```
 
