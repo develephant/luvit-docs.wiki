@@ -27,7 +27,7 @@ fs.close(fd)
 > Open a file asynchronously.
 
 ``` lua
-local file = fs.open(path, flags, mode, function() p('closed') end)
+local file = fs.open(path, flags, mode, p)
 ```
 
 ---
