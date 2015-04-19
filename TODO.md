@@ -3,6 +3,7 @@
 - [x] env
 - [x] os
 - [x] luvi / bundle
-- [ ] http / https
+- [x] http
+- [ ] https
 - [ ] tls / crypto
-- [ ] bit
+- [x] bit
