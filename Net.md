@@ -188,3 +188,11 @@ server:listen(80, '192.168.0.1', p('listening'))
 ```
 
 ---
+
+### Events
+
+Event | Description
+-----: | ----------
+**connection** | A new connection is being requested.
+**close** | The server haas closed.
+**error** | The server has thrown as error.
