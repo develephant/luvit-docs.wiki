@@ -134,7 +134,7 @@ fs.mkdirp(path, mode, p)
 
 ## .mkdtemp(template, callback)
 
-> ??
+> Create a unique temporary directory asynchronously.
 
 ``` lua
 fs.mkdtemp(template, p)
@@ -144,7 +144,7 @@ fs.mkdtemp(template, p)
 
 ## .mkdtempSync(template)
 
-> ??
+> Create a unique temporary directory.
 
 ``` lua
 fs.mkdtempSync(template)
@@ -214,60 +214,60 @@ local dir = fs.scandirSync(path)
 
 ## .stat(path, callback)
 
-> Get info on a file asynchronously.
+> Get file status asynchronously.
 
 ``` lua
-local stat = fs.stat(path, p)
+local status = fs.stat(path, p)
 ```
 
 ---
 
 ## .statSync(path)
 
-> Get info on a file.
+> Get file status.
 
 ``` lua
-local stat = fs.statSync(path)
+local status = fs.statSync(path)
 ```
 
 ---
 
 ## .fstat(fd, callback)
 
-> Get info on a file asynchronously.
+> Get file status asynchronously.
 
 ``` lua
-local stat = fs.fstat(fd, p)
+local status = fs.fstat(fd, p)
 ```
 
 ---
 
 ## .fstatSync(fd)
 
-> Get info on a file.
+> Get file status.
 
 ``` lua
-local stat = fs.fstatSync(fd)
+local status = fs.fstatSync(fd)
 ```
 
 ---
 
 ## .lstat(path, callback)
 
-> ??
+> Get file status asynchronously.
 
 ``` lua
-local stat = fs.lstat(path, p)
+local status = fs.lstat(path, p)
 ```
 
 ---
 
 ## .lstatSync(path)
 
-> ??
+> Get file status.
 
 ``` lua
-local stat = fs.lstatSync(path)
+local status = fs.lstatSync(path)
 ```
 
 ---
