@@ -614,4 +614,38 @@ fs.writefileSync(path, data)
 
 # fs.WriteStream
 
+??
+
+## :new(path, options)
+
+> Create a new WriteStream instance.
+
+``` lua
+local ws = fs.WriteStream:new(path, options)
+```
+
+## :open(callback)
+
+> Open the WriteStream instance.
+
+``` lua
+ws:open(p)
+```
+
+## :close()
+
+> Close the WriteStream instance.
+
+``` lua
+ws:close()
+```
+
+## :destroy()
+
+> Destroy the WriteStream instance.
+
+``` lua
+ws:destroy()
+```
+
 # fs.ReadStream
