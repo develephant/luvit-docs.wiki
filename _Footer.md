@@ -1,1 +1,1 @@
-Get started now with [Luvit.io](http://luvit.io).  Version 2.x documentation.  Status: In progress.
+**Get started now with [Luvit.io](http://luvit.io)**.  Ver. 2.x documentation.  Status: In progress.
