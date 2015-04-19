@@ -66,7 +66,60 @@ myInstance:emit("get-name")
 --> 'emitter'
 ```
 
-####Emitter Instance Methods
+#  Emitter Instance Methods
+
+## :on(name, callback)
+
+> Add an event listener to the emitter.
+
+``` lua
+myInstance:on('data', function(data) 
+ p( data )
+end)
+```
+
+---
+
+## :once(name, callback)
+
+> Run an event listener on the emitter one time.
+
+``` lua
+myInstance:once('data', function(data) 
+ p( data )
+end)
+--Will not run again.
+```
+
+---
+
+## :emit(name, ...)
+
+> Emit an event from the emitter.
+
+``` lua
+myInstance:emit('data', {username="Jim"})
+```
+
+---
+
+## :wrap(name)
+
+> Binds the named method `self[name]` for use as a callback.
+
+``` lua
+myInstance:emit('data', {username="Jim"})
+```
+
+---
+
+## :removeListener(name, callback)
+
+> Remove a listener.
+
+``` lua
+myInstance:emit('data', {username="Jim"})
+```
 
 Method | Description
 -----: | -----------
