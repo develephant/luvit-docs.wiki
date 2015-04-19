@@ -180,7 +180,7 @@ server = http.createServer(function(request, response)
 
   -->Set a response header
   res:setHeader("X-Auth-App", "1ad12ef23a3")
-  -->Write a message to the buffer
+  -->Write a chunk to the buffer
   res:write("Welcome to the server")
   -->Flush output to the client
   res:finish()
