@@ -650,6 +650,8 @@ ws:destroy()
 
 # fs.WriteStreamSync
 
+??
+
 ## :new(path, options)
 
 > Create a new WriteStreamSync instance.
@@ -685,5 +687,13 @@ ws:destroy()
 # fs.ReadStream
 
 ??
+
+## .createReadStream(path, options)
+
+> Create a new ReadStream instance.
+
+``` lua
+local rs = fs.ReadStream:new(path, options)
+```
 
 
