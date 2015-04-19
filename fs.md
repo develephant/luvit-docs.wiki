@@ -589,3 +589,23 @@ local file = fs.readfile(path, p)
 ``` lua
 local file = fs.readfileSync(path)
 ```
+
+---
+
+## .writefile(path, data, callback)
+
+> Write to a file asynchronously.
+
+``` lua
+fs.readfile(path, data, p)
+```
+
+---
+
+## .writefileSync(path, data)
+
+> Writes to a file.
+
+``` lua
+fs.writefileSync(path, data)
+```
