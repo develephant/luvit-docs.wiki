@@ -569,3 +569,23 @@ fs.fchown(fd, uid, gid, p)
 ``` lua
 fs.fchownSync(fd, uid, gid)
 ```
+
+---
+
+## .readfile(path, callback)
+
+> Read a file asynchronously.
+
+``` lua
+local file = fs.readfile(path, p)
+```
+
+---
+
+## .readfileSync(path)
+
+> Read a file.
+
+``` lua
+local file = fs.readfileSync(path)
+```
