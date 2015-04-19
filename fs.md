@@ -509,3 +509,23 @@ fs.symlink(path, newPath, options, p)
 ``` lua
 fs.symlinkSync(path, newPath, options)
 ```
+
+---
+
+## .readlink(path, callback)
+
+> Read a file link asynchronously.
+
+``` lua
+fs.readlink(path, p)
+```
+
+---
+
+## .readlinkSync(path)
+
+> Read a file link.
+
+``` lua
+fs.readlinkSync(path)
+```
