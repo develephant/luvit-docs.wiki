@@ -289,3 +289,143 @@ fs.rename(path, newPath, p)
 ``` lua
 fs.renameSync(path, newPath)
 ```
+
+---
+
+## .fsync(fd, callback)
+
+> Sync a file asynchronously.
+
+``` lua
+fs.fsync(fd, p)
+```
+
+---
+
+## .fsyncSync(fd)
+
+> Sync a file.
+
+``` lua
+fs.fsyncSync(fd)
+```
+
+---
+
+## .fdatasync(fd, callback)
+
+> ??
+
+``` lua
+fs.fdatasync(fd, p)
+```
+
+---
+
+## .fdatasyncSync(fd)
+
+> ??
+
+``` lua
+fs.fdatasyncSync(fd)
+```
+
+---
+
+## .ftruncate(fd, offset, callback)
+
+> Truncate a file asynchronously.
+
+``` lua
+fs.ftruncate(fd, offset, p)
+```
+
+---
+
+## .ftruncateSync(fd, offset)
+
+> Truncate a file.
+
+``` lua
+fs.ftruncateSync(fd, offset)
+```
+
+---
+
+## .sendfile(outFd, inFd, offset, length, callback)
+
+> ??
+
+``` lua
+fs.sendfile(outFd, inFd, offset, length, p)
+```
+
+---
+
+## .sendfileSync(outFd, inFd, offset, length)
+
+> ??
+
+``` lua
+fs.sendfileSync(outFd, inFd, offset, length)
+```
+
+---
+
+## .access(path, flags, callback)
+
+> ??
+
+``` lua
+fs.access(path, flags, p)
+```
+
+---
+
+## .accessSync(path, flags)
+
+> ??
+
+``` lua
+fs.accessSync(path, flags)
+```
+
+---
+
+## .chmod(path, mode, callback)
+
+> CHMOD a file asynchronously.
+
+``` lua
+fs.chmod(path, mode, p)
+```
+
+---
+
+## .chmodSync(path, mode)
+
+> CHMOD a file.
+
+``` lua
+fs.chmodSync(path, mode)
+```
+
+---
+
+## .fchmod(fd, mode, callback)
+
+> CHMOD a file asynchronously.
+
+``` lua
+fs.fchmod(fd, mode, p)
+```
+
+---
+
+## .fchmodSync(fd, mode)
+
+> CHMOD a file.
+
+``` lua
+fs.fchmodSync(fd, mode)
+```
