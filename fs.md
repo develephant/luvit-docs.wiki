@@ -4,7 +4,7 @@
 
 ## .close(fd, callback)
 
-> Close a file.
+> Close a file asynchronously.
 
 ``` lua
 fs.close(fd, function() p('closed') end)
@@ -14,7 +14,7 @@ fs.close(fd, function() p('closed') end)
 
 ## .closeSync(fd)
 
-> Close a file asynchronously.
+> Close a file.
 
 ``` lua
 fs.close(fd)
