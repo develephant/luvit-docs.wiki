@@ -648,4 +648,42 @@ ws:close()
 ws:destroy()
 ```
 
+# fs.WriteStreamSync
+
+## :new(path, options)
+
+> Create a new WriteStreamSync instance.
+
+``` lua
+local ws = fs.WriteStreamSync:new(path, options)
+```
+
+## :open(callback)
+
+> Open the WriteStreamSync instance.
+
+``` lua
+ws:open(p)
+```
+
+## :close()
+
+> Close the WriteStreamSync instance.
+
+``` lua
+ws:close()
+```
+
+## :destroy()
+
+> Destroy the WriteStreamSync instance.
+
+``` lua
+ws:destroy()
+```
+
 # fs.ReadStream
+
+??
+
+
