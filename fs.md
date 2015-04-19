@@ -61,3 +61,43 @@ local file = fs.readSync(fs, size, offset)
 ```
 
 ---
+
+## .unlink(path, callback)
+
+> Delete a file asynchronously.
+
+``` lua
+fs.unlink(path, p)
+```
+
+---
+
+## .unlinkSync(path)
+
+> Delete a file.
+
+``` lua
+fs.unlinkSync(path)
+```
+
+---
+
+## .write(fd, offset, data, callback)
+
+> Write to a file asynchronously.
+
+``` lua
+fs.write(fd, offset, data, p)
+```
+
+---
+
+## .writeSync(fd, offset, data)
+
+> Write to a file.
+
+``` lua
+fs.writeSync(fd, offset, data)
+```
+
+---
