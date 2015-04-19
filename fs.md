@@ -696,4 +696,34 @@ ws:destroy()
 local rs = fs.ReadStream:new(path, options)
 ```
 
+---
+
+## :open(callback)
+
+> Open a new ReadStream instance.
+
+``` lua
+local rs = fs.ReadStream:open(callback)
+```
+
+---
+
+## :close()
+
+> Close a new ReadStream instance.
+
+``` lua
+rs:close()
+```
+
+---
+
+## :destroy(err)
+
+> Destroy a ReadStream instance.
+
+``` lua
+rs:destroy(err)
+```
+
 
