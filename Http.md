@@ -171,6 +171,7 @@ res:finish(final_chunk)
 
 ---
 
+###Example
 ``` lua
 server = http.createServer(function(request, response)
 
@@ -178,7 +179,7 @@ server = http.createServer(function(request, response)
   local res = response --The server response object
 
   -->Set a response header
-  res:setHeader(["X-Auth-App"], "112233")
+  res:setHeader("X-Auth-App", "1ad12ef23a3")
   -->Write a message to the buffer
   res:write("Welcome to the server")
   -->Flush output to the client
