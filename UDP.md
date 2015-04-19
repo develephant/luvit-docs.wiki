@@ -82,4 +82,10 @@ sock:setTimeout(2000, p('timeout'))
 
 ---
 
+### Events
+
+Event | Description
+-----: | ----------
+**message** | Incoming message
+**error** | Error has occurred.
 
