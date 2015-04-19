@@ -101,3 +101,21 @@ fs.writeSync(fd, offset, data)
 ```
 
 ---
+
+## .mkdir(path, mode, callback)
+
+> Create a new directory asynchronously.
+
+``` lua
+fs.mkdir(path, mode, p)
+```
+
+---
+
+## .mkdirSync(path, mode)
+
+> Create a new directory.
+
+``` lua
+fs.mkdir(path, mode)
+```
