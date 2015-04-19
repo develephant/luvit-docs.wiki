@@ -151,3 +151,23 @@ fs.mkdtempSync(template)
 ```
 
 ---
+
+## .rmdir(path, callback)
+
+> Remove a directory asynchronously.
+
+``` lua
+fs.rmdir(path, p)
+```
+
+---
+
+## .rmdirSync(path)
+
+> Remove a directory.
+
+``` lua
+fs.rmdirSync(path)
+```
+
+---
