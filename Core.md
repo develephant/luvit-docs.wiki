@@ -121,17 +121,44 @@ myInstance:emit('data', {username="Jim"})
 myInstance:emit('data', {username="Jim"})
 ```
 
-Method | Description
------: | -----------
-**:on(name, callback)** | Listens for an event
-**:once(name, callback)** | Runs event one time
-**:emit(name, ...)** | Broadcast an event, with optional arguments
-**:wrap(name)** | Binds the named method `self[name]` for use as a callback
-**:removeListener(name, callback)** | Remove a listener
-**:removeAllListeners(name)** | Remove all listeners for 'name' event
-**:listeners(name)** | Get listeners for 'name' event
-**:listenerCount(name)** | How many listening for 'name' event
-**:missingHandlerType(name, ...)** | Handle defaults
+---
+
+## :removeAllListeners(name)
+
+> Remove all listeners for 'name' event.
+
+``` lua
+myInstance:emit('data', {username="Jim"})
+```
+
+---
+
+---
+
+## :listeners(name)
+
+> Get listeners for 'name' event.
+
+``` lua
+myInstance:emit('data', {username="Jim"})
+```
+
+## :listenerCount(name)
+
+> How many listening for 'name' event
+
+``` lua
+myInstance:emit('data', {username="Jim"})
+```
+
+## :missingHandlerType(name, ...)
+
+> Handle defaults. ??
+
+``` lua
+myInstance:emit('data', {username="Jim"})
+```
+
 ---
 
 ## .Error( err_message )</a>
