@@ -1,3 +1,5 @@
+:construction: Contributions welcome.
+
 **_Load the Stream module._**
 
 `local stream = require('stream')`
