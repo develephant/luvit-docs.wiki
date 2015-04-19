@@ -269,3 +269,23 @@ local stat = fs.lstat(path, p)
 ``` lua
 local stat = fs.lstatSync(path)
 ```
+
+---
+
+## .rename(path, newPath, callback)
+
+> Rename or move a file asynchronously.
+
+``` lua
+fs.rename(path, newPath, p)
+```
+
+---
+
+## .renameSync(path, newPath)
+
+> Rename or move a file.
+
+``` lua
+fs.renameSync(path, newPath)
+```
