@@ -2,7 +2,33 @@
 
 `local core = require('core')`
 
-## .Object</a>
+## .instanceof(object, Class)
+
+> Returns whether obj is instance of class or not.
+
+``` lua
+local object = core.Object:new()
+local emitter = core.Emitter:new()
+
+assert(core.instanceof(object, Object))
+assert(not core.instanceof(object, Emitter))
+```
+
+## .Error( err_message )</a>
+
+> Creates structured error message type.
+
+``` lua
+--> Require Error class
+local Error = core.Error
+
+--> Create new Error instance
+local err = Error:new("This is an error message.")
+```
+
+---
+
+## .Object
 
 > The base Object Class.  Extend to create new Objects.
 
@@ -165,32 +191,4 @@ local listen_count = myInstance:listenerCount('data')
 
 ``` lua
 myInstance:missingHandlerType(name, ...)
-```
-
----
-
-## .Error( err_message )</a>
-
-> Creates structured error message type.
-
-``` lua
---> Require Error class
-local Error = core.Error
-
---> Create new Error instance
-local err = Error:new("This is an error message.")
-```
-
----
-
-## .instanceof(object, Class)
-
-> Returns whether obj is instance of class or not.
-
-``` lua
-local object = core.Object:new()
-local emitter = core.Emitter:new()
-
-assert(core.instanceof(object, Object))
-assert(not core.instanceof(object, Emitter))
 ```
