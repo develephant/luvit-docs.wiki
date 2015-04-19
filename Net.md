@@ -2,14 +2,14 @@
 
 `local net = require('net')`
 
-# TCP Client
+# TCP Client (Socket)
 
-## .createClient(port, host, callback)
+## :new()
 
 > Create a new TCP client instance.
 
 ``` lua
-local client = net.Socket.createClient(80, '192.168.0.1', p('created'))
+local client = net.Socket:new()
 ```
 
 ---
@@ -64,16 +64,6 @@ client:setTimeout(10000, p('timed out'))
 
 ``` lua
 client:pause()
-```
-
----
-
-## :resume()
-
-> Resume the message transmission for the client instance if paused. ??
-
-``` lua
-client:resume()
 ```
 
 ---
