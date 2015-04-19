@@ -172,13 +172,17 @@ res:finish(final_chunk)
 ---
 
 ``` lua
-local onListening = function()
-  p('Server listening')
-end
 server = http.createServer(function(request, response)
+
   local req = request --The client request object
   local res = response --The server response object
 
+  -->Set a response header
+  res:setHeader(["X-Auth-App"], "112233")
+  -->Write a message to the buffer
+  res:write("Welcome to the server")
+  -->Flush output to the client
+  res:finish()
 
-end):listen(8080, '192.168.0.1', onListening)
+end):listen(8080, '192.168.0.1', function() p('listening') end)
 ```
