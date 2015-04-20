@@ -1,4 +1,4 @@
-# Bootstrapping
+# Project Structure
 
 ## Micro app example
 
