@@ -1,1 +1,1 @@
-# Luvit rocks!
+# Getting Started with Luvit
