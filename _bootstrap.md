@@ -11,7 +11,7 @@ Add the following: `return require('./lib/app'):new()`
 ``` bash
 mkdir libs
 cd libs
-nano main.lua
+nano app.lua
 ```
 
 Add the following:
