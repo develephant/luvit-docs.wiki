@@ -17,7 +17,7 @@ nano app.lua
 Add the following:
 
 ``` lua
-App = require('core').Emitter:extend()
+local App = require('core').Emitter:extend()
 function App:initialize()
   print "Hello App"
   self:start()
