@@ -33,7 +33,7 @@ cd app
 nano init.lua
 ```
 
-Put the following in the init.lua file: `print "Hello"`
+Put the following in the init.lua file: `print "Hello"` and save the file.
 
 ## Run App
 
