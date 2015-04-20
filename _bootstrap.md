@@ -24,6 +24,7 @@ function App:initialize()
 end
 
 function App:start()
+  print('timer started')
   local timer = require('timer')
   t = timer.setInterval(3000, function()
     print('tick')
