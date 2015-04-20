@@ -25,7 +25,7 @@ adduser luvin --shell /bin/bash
 
 Log back in with the `luvin` user.
 
-## Set up App
+## Set up app
 
 ``` bash
 mkdir app
@@ -35,7 +35,7 @@ nano init.lua
 
 Put the following in the init.lua file: `print "Hello"` and save the file.
 
-## Run App
+## Run app
 
 Browse to the folder holding your `app` folder.
 
