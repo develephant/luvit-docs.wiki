@@ -31,6 +31,15 @@ cd app
 nano init.lua
 ```
 
-Put the following in the init.lua file: `return "Hello"`
+Put the following in the init.lua file: `print "Hello"`
 
 ## Run App
+
+Browse to the folder holding your `app` folder.
+
+``` bash
+cd ..
+luvit app
+```
+
+If everything worked you should see `Hello` printed out.
