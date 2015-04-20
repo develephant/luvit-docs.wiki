@@ -1,16 +1,13 @@
 # Getting Started with Luvit
 
-1. Install Luvit on a server
+## Install Luvit on a server
 
-apt-get update
-
-apt-get install git make
-
-git clone https://github.com/luvit/luvit.git
-
-cd luvit
-
-make
+* apt-get update
+* apt-get install git make
+* git clone https://github.com/luvit/luvit.git
+* cd luvit
+* make
+* make install
 
 
 1. Create App folder.
