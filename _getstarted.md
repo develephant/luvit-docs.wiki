@@ -2,7 +2,7 @@
 
 ## Install Luvit on a server
 
-_This example is working with Ubuntu 14.04_
+_This example is working with Ubuntu 14.04 on a [https://www.digitalocean.com/?refcode=cddeeddbbdb8](DigitalOcean) droplet._
 
 Log in with your administration account.
 
