@@ -1,6 +1,6 @@
 [Getting Started](_getstarted)
 
-[Bootstraping](_bootstrap)
+[Project Layout](_bootstrap)
 
 [HTTP server](_httpserver)
 
