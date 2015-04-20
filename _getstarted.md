@@ -4,6 +4,8 @@
 
 _This example is working with Ubuntu 14.04_
 
+Log in with your administration account.
+
 ``` bash
 apt-get update
 apt-get install git make
