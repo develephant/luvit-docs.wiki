@@ -15,7 +15,11 @@ make install
 
 **luvit** will be installed into `/usr/local/bin`
 
+## Create a new user
 
+``` bash
+adduser luvin --shell /bin/bash
+```
 
 ## Create App folder.
 ## Run App
