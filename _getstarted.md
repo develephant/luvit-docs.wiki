@@ -2,6 +2,8 @@
 
 ## Install Luvit on a server
 
+_This example is working with Ubuntu 14.04_
+
 ``` bash
 apt-get update
 apt-get install git make
@@ -12,5 +14,7 @@ make install
 ```
 
 
-1. Create App folder.
-1. Run App
+
+
+## Create App folder.
+## Run App
