@@ -34,7 +34,7 @@ end
 return App
 ```
 
-## Micro framework example
+## Micro app example
 
 Create the following dir structure:
 
