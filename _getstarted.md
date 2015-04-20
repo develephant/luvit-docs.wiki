@@ -2,7 +2,7 @@
 
 ## Install Luvit on a server
 
-``` bash
+``` sh
 apt-get update
 apt-get install git make
 git clone https://github.com/luvit/luvit.git
