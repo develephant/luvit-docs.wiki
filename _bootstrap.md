@@ -41,7 +41,7 @@ Create the following dir structure:
 ``` bash
 app
   libs
-    engine.lua
+    Engine.lua
   init.lua
 ```
 
