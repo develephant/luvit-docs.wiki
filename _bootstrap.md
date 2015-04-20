@@ -19,7 +19,7 @@ Add the following:
 ``` lua
 local App = require('core').Emitter:extend()
 function App:initialize()
-
+  print "Hello App"
 end
 
 exports.App = App
