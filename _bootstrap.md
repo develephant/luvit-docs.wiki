@@ -6,7 +6,7 @@ cd app
 nano init.lua
 ```
 
-Add the following: `return require('./lib/app').App`
+Add the following: `return require('./lib/app'):new()`
 
 ``` bash
 mkdir libs
