@@ -115,3 +115,7 @@ end
 
 return Engine
 ```
+
+---
+
+Run the app by making sure you're in the root directory holding the `app` folder and then run `luvit app`.
