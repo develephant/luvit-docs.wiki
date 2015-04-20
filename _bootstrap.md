@@ -39,10 +39,11 @@ return App
 Create the following dir structure:
 
 ``` bash
-app
-  libs
-    Engine.lua
-  init.lua
+root
+  app
+    libs
+      Engine.lua
+    init.lua
 ```
 
 ### init.lua
