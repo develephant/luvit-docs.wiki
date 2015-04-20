@@ -44,3 +44,45 @@ app
     engine.lua
   init.lua
 ```
+
+### init.lua
+
+``` lua
+--======================================================================--
+--== App Options
+--======================================================================--
+local options = 
+{
+	tick_delay = 1000,
+	main_class = 'Engine'
+}
+--======================================================================--
+--== App
+--======================================================================--
+local App = require('core').Emitter:extend()
+
+function App:initialize( options )
+	print 'hello app'
+
+	self.tick_timer = nil
+	self.tick_delay = options.tick_delay or 1000
+
+	--Init the main class
+	local main_class = options.main_class or 'Engine'
+	require('./libs/'..main_class):new( self )
+
+	self:start()
+end
+
+function App:start()
+	self.tick_timer = require('timer').setInterval(self.tick_delay, function()
+		self:emit('tick')	
+	end)
+end
+
+function App:stop()
+	timer.clearInterval( self.tick_timer )
+end
+
+return App:new( options )
+```
