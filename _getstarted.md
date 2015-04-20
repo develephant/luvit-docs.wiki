@@ -21,5 +21,16 @@ make install
 adduser luvin --shell /bin/bash
 ```
 
-## Create App folder.
+Log back in with the `luvin` user.
+
+## Set up App
+
+``` bash
+mkdir app
+cd app
+nano init.lua
+```
+
+Put the following in the init.lua file: `return "Hello"`
+
 ## Run App
