@@ -20,7 +20,15 @@ Add the following:
 local App = require('core').Emitter:extend()
 function App:initialize()
   print "Hello App"
+  self:start()
 end
 
-exports.App = App
+function App:start()
+  local timer = require('timer')
+  t = timer.setInterval(3000, function()
+    print('tick')
+  end)
+end
+
+return App
 ```
