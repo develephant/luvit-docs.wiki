@@ -33,3 +33,14 @@ end
 
 return App
 ```
+
+## Micro framework example
+
+Create the following dir structure:
+
+``` bash
+app
+  libs
+    engine.lua
+  init.lua
+```
