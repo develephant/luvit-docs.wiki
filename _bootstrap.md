@@ -1,4 +1,4 @@
-# Bootstrapping your app
+# Bootstrapping
 
 ## Micro app example
 
