@@ -13,6 +13,7 @@ make
 make install
 ```
 
+**luvit** will be installed into `/usr/local/bin`
 
 
 
