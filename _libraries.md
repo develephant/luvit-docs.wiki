@@ -27,7 +27,7 @@ end
 function MyLib:rollDice( amount, sides )
   local roll = 0
   for d=1, amount do
-      roll = roll + self.random(1, sides )
+      roll = roll + self.random( 1, sides )
   end
   return roll
 end
