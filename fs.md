@@ -144,6 +144,8 @@ fs.write(fd, 0, "Here is some data", function( err, written )
 end)
 ```
 
+**Pass `nil` for the `offset` parameter to use the default setting.**
+
 ---
 
 ## .writeSync(fd, offset, data)
