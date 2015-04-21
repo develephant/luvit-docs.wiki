@@ -1,6 +1,6 @@
-**_Load the OS module._**
+**_Load the OS library:_**
 
-`local os = require('os')`
+**`local os = require('os')`**
 
 > Luvit uses the standard Lua `os` library.
 
