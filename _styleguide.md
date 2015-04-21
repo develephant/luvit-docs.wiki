@@ -12,7 +12,7 @@ _Special notes can go here if needed._ (optional)
 
 ## .methodName(args,[optional_args])
 
-> A description of the method.
+> A short description of what the method does.
 
 ``` lua
 --Put some simple example code here
