@@ -27,4 +27,4 @@ Key | Description
 **.path** | The path `/search?color=blue`
 **.pathname** | The pathname `/search`
 **.search** | The search query `?color=blue`
-**.query** | The query string `color=blue` or {color="blue}
+**.query** | The query string `color=blue` or `{color="blue}` if parsed
