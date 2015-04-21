@@ -53,7 +53,7 @@ process.exit()
 process.kill(123)
 ```
 
-Default `signal` is 'sigterm'.
+**`signal` defaults to 'sigterm'.**
 
 ---
 
