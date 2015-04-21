@@ -4,7 +4,7 @@
 
 ## .parse(url [, parseQueryString])
 
-> Parse the URL path into a table with its different parts.
+> Parse the URL path into a table with its different parts as keys.
 
 ``` lua
 local url_str = 'http://www.google.com/search?color=blue'
