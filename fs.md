@@ -25,7 +25,7 @@ end )
 > Open a file. Returns a file descriptor.
 
 ``` lua
-local fd = fs.openSync('/some/path/to/file.txt')
+local fd, err = fs.openSync('/some/path/to/file.txt')
 ```
 
 ---
@@ -35,7 +35,9 @@ local fd = fs.openSync('/some/path/to/file.txt')
 > Close a file asynchronously.
 
 ``` lua
-fs.close(fd, function() p('closed') end)
+fs.close(fd, function( err, msg ) 
+  p( err, msg )
+end )
 ```
 
 ---
@@ -45,7 +47,7 @@ fs.close(fd, function() p('closed') end)
 > Close a file.
 
 ``` lua
-fs.close(fd)
+local msg, err = fs.close(fd)
 ```
 
 ---
@@ -69,7 +71,7 @@ end)
 > Read a file.
 
 ``` lua
-local data = fs.readSync(fd)
+local read, err = fs.readSync(fd)
 ```
 
 ---
@@ -79,7 +81,7 @@ local data = fs.readSync(fd)
 > Delete a file asynchronously.
 
 ``` lua
-fs.unlink(path, function( err )
+fs.unlink('/some/path/to/file.txt', function( err )
   p( err )
 end)
 ```
@@ -91,7 +93,7 @@ end)
 > Delete a file.
 
 ``` lua
-fs.unlinkSync(path)
+local msg, err = fs.unlinkSync('/some/path/to/file.txt')
 ```
 
 ---
@@ -115,7 +117,7 @@ end)
 > Write to a file.
 
 ``` lua
-fs.writeSync(fd, 0, "A happy message.")
+local msg, err = fs.writeSync(fd, 0, "A happy message.")
 ```
 
 ---
@@ -125,8 +127,8 @@ fs.writeSync(fd, 0, "A happy message.")
 > Create a new directory asynchronously.
 
 ``` lua
-fs.mkdir('libs', '0644', function( err )
-  p( err )
+fs.mkdir('libs', '0644', function( err, msg )
+  p( err, msg )
 end)
 ```
 
@@ -137,7 +139,7 @@ end)
 > Create a new directory.
 
 ``` lua
-fs.mkdir('deps')
+local msg, err = fs.mkdir('deps')
 ```
 
 ---
@@ -147,7 +149,9 @@ fs.mkdir('deps')
 > Create a new directory asynchronously.  Creating any other folders needed.
 
 ``` lua
-fs.mkdirp(path, mode, p)
+fs.mkdirp('/home/super/jelly','0644', function( err, msg )
+  p( err, msg )
+end )
 ```
 
 ---
@@ -157,7 +161,9 @@ fs.mkdirp(path, mode, p)
 > Create a unique temporary directory asynchronously.
 
 ``` lua
-fs.mkdtemp(template, p)
+fs.mkdtemp(template, function( err, msg )
+  p( err, msg )
+end )
 ```
 
 ---
@@ -167,7 +173,7 @@ fs.mkdtemp(template, p)
 > Create a unique temporary directory.
 
 ``` lua
-fs.mkdtempSync(template)
+local msg. err = fs.mkdtempSync(template)
 ```
 
 ---
@@ -177,7 +183,9 @@ fs.mkdtempSync(template)
 > Remove a directory asynchronously.
 
 ``` lua
-fs.rmdir(path, p)
+fs.rmdir('/some/path/to/files', function( err, msg )
+  p( err, msg)
+end )
 ```
 
 ---
@@ -187,7 +195,7 @@ fs.rmdir(path, p)
 > Remove a directory.
 
 ``` lua
-fs.rmdir(path)
+local msg, err = fs.rmdir('/some/path/to/file.txt')
 ```
 
 ---
