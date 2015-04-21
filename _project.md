@@ -31,7 +31,7 @@ local App = require('core').Emitter:extend()
 function App:initialize( options )
 	print 'hello app'
 
-  self.timer = require('timer')
+   self.timer = require('timer')
 
 	self.tick_timer = nil
 	self.tick_delay = options.tick_delay or 1000
