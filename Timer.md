@@ -26,7 +26,7 @@ local handle = timer.setInterval(5000, function()
 end)
 ```
 
-`interval` is in milliseconds. `callback` required.
+**`interval` is in milliseconds. `callback` required.**
 
 ---
 
