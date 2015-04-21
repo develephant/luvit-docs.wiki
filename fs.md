@@ -2,6 +2,26 @@
 
 `local fs = require('fs')`
 
+## .open(path, flags, mode, callback)
+
+> Open a file asynchronously.
+
+``` lua
+local fd = fs.open(path, flags, mode, p)
+```
+
+---
+
+## .openSync(fd)
+
+> Open a file.
+
+``` lua
+local fd = fs.openSync(path, flags, mode)
+```
+
+---
+
 ## .close(fd, callback)
 
 > Close a file asynchronously.
@@ -18,26 +38,6 @@ fs.close(fd, function() p('closed') end)
 
 ``` lua
 fs.close(fd)
-```
-
----
-
-## .open(path, flags, mode, callback)
-
-> Open a file asynchronously.
-
-``` lua
-local file = fs.open(path, flags, mode, p)
-```
-
----
-
-## .openSync(fd)
-
-> Open a file.
-
-``` lua
-local file = fs.openSync(path, flags, mode)
 ```
 
 ---
