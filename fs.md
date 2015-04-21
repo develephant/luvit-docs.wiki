@@ -6,12 +6,16 @@ _The **"Sync"** versions of the methods wait for a result before continuing._
 
 ---
 
-## .open(path, flags, mode, callback)
+## .open(path [, flags][, mode][, callback])
 
 > Open a file asynchronously. Returns a file descriptor.
 
 ``` lua
-local fd = fs.open('/some/path/to/file.txt, 'r', mode, p)
+fs.open('/some/path/to/file.txt, 'r', nil, function( err, fd )
+  if not err then
+    p( fd )
+  end
+end )
 ```
 
 ---
