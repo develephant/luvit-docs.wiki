@@ -41,12 +41,12 @@ local file_contents = bundle.readfile(path)
 
 ---
 
-## .mainPath()
+## .mainPath
 
-> Returns the path to the main file.
+> Returns the path to the main file. Property.
 
 ``` lua
-local path = bundle.mainPath()
+local path = bundle.mainPath
 ```
 
 ---
