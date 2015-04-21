@@ -1,1 +1,1 @@
-:scream_cat: 
+More info coming soon, but in the meantime check out the [Lit repo](https://github.com/luvit/lit) for more details. 
