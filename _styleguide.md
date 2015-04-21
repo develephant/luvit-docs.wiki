@@ -31,7 +31,7 @@ Prop | Description
 
 _You can add notes and special instructions here.  This is an area that will hold any tips or special treatment._ (optional)
 
-#### Examples
+#### Other Stuff
 
 ``` lua
 --More code examples or concepts. (optional)
