@@ -33,14 +33,15 @@ Name | Description
 
 ---
 
-## .exit(code)
+## .exit([code])
 
 > Exit the main process with status code.
 
 ``` lua
-process.exit(0)
+process.exit()
 ```
 
+**`code` defaults to 0**
 ---
 
 ## .kill(pid [, signal])
