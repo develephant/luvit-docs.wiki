@@ -1,6 +1,6 @@
 **_Load the Bundle module._**
 
-`local bundle = require('luvi').bundle`
+**`local bundle = require('luvi').bundle`**
 
 ## .stat(path)
 
