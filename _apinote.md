@@ -9,26 +9,26 @@ Library | Description
 **[bit](bit)** | Bit operations lib.
 **[Buffer](Buffer)** | A simple to us buffer class.
 **[Bundle](Bundle)** | For working with the app Bundle.
-**[Childprocess](Childprocess)** | ??
+**[Childprocess](Childprocess)** | Creating child processes.
 **[Codec](Codec)** | ??
-**[Core](Core)** | ??
-**[dns](dns)** | ??
-**[env](env)** | ??
-**[fs](fs)** | ??
-**[Http](Http)** | ??
+**[Core](Core)** | Exposes core Object, Emitter classes.
+**[dns](dns)** | For working with DNS queries.
+**[env](env)** | Application environment.
+**[fs](fs)** | For working with the File System.
+**[Http](Http)** | Create HTTP servers and clients.
 **[Https](Https)** | ??
-**[json](json)** | ??
-**[math](math)** | ??
-**[net](net)** | ??
-**[os](os)** | ??
+**[json](json)** | The JSON library.
+**[math](math)** | Math functions and utilities.
+**[net](net)** | Networking with TCP servers and clients.
+**[os](os)** | Operating system functions.
 **[Path](Path)** | ??
-**[process](process)** | ??
-**[querystring](querystring)** | ??
+**[process](process)** | The Application process.
+**[querystring](querystring)** | For working with query strings.
 **[Stream](Stream)** | ??
-**[string](string)** | ??
-**[table](table)** | ??
-**[Timer](Timer)** | ??
+**[string](string)** | The string library.
+**[table](table)** | The table library.
+**[Timer](Timer)** | Create interval and one-shot timers.
 **[tls](tls)** | ??
-**[udp](udp)** | ??
-**[url](url)** | ??
-**[Utils](Utils)** | ??
+**[udp](udp)** | Networking with UDP(dgram).
+**[url](url)** | URL parser.
+**[Utils](Utils)** | Luvit specific utilities.
