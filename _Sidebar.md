@@ -2,7 +2,7 @@
 
 [Quick Start](_project)
 
-[What is Lit?](_lit)
+[Lit Tool](_lit)
 
 [HTTP Server](_httpserver)
 
