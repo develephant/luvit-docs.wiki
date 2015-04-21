@@ -129,6 +129,7 @@ end)
 --Will not run again.
 ```
 
+**`callback` is required.**
 ---
 
 ## :emit(name [, ...])
@@ -160,17 +161,18 @@ end
 
 ## :removeListener(name, callback)
 
-> Remove a listener.
+> Remove a listener by `name`.
 
 ``` lua
 myInstance:removeListener('data', callback)
 ```
 
+**`callback` is required.**
 ---
 
 ## :removeAllListeners(name)
 
-> Remove all listeners for 'name' event.
+> Remove all listeners for `name` event.
 
 ``` lua
 myInstance:removeAllListeners('data')
