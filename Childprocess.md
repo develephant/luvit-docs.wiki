@@ -1,8 +1,8 @@
-:construction: Contributions welcome.
+:scream_cat: 
 
 **_Load the Childprocess module._**
 
-`local childprocess = require('childprocess')`
+**`local childprocess = require('childprocess')`**
 
 ## .spawn(command, args, options )
 
