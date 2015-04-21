@@ -181,7 +181,7 @@ myInstance:removeAllListeners('data')
 
 ## :listeners(name)
 
-> Get listeners for 'name' event.
+> Get listeners for `name` event.
 
 ``` lua
 local listeners = myInstance:listeners('data')
@@ -189,7 +189,7 @@ local listeners = myInstance:listeners('data')
 
 ## :listenerCount(name)
 
-> How many listening for 'name' event
+> How many listening for `name` event
 
 ``` lua
 local listen_count = myInstance:listenerCount('data')
