@@ -265,8 +265,12 @@ local success, err = fs.rmdirSync('/some/path/to/folder')
 > Read a directory asynchronously.
 
 ``` lua
-fs.readdir('/some/path/to/file.txt', function( err, data )
-  p( err, msg )
+fs.readdir('/home/luvin/app', function( err, dir_arr )
+  if not err then
+    for _, item in ipairs( dir_arr ) do
+      p( item )
+    end
+  end
 end )
 ```
 
