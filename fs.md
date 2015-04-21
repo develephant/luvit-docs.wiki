@@ -668,7 +668,7 @@ ws:destroy()
 
 # fs.WriteStreamSync
 
-??
+:scream_cat: 
 
 ## :new(path, options)
 
@@ -704,7 +704,7 @@ ws:destroy()
 
 # fs.ReadStream
 
-??
+:scream_cat: 
 
 ## .createReadStream(path, options)
 
@@ -723,10 +723,10 @@ local rs = fs.ReadStream:new(path, options)
 Option | Description
 ------: | ----------
 `fd` | File handle
-`mode` | ??
-`offset` | ??
-`chunkSize` | ??
-`length` | ??
+`mode` | :scream_cat: 
+`offset` | :scream_cat:
+`chunkSize` | :scream_cat:
+`length` | :scream_cat:
 
 ---
 
@@ -757,5 +757,4 @@ rs:close()
 ``` lua
 rs:destroy(err)
 ```
-
 
