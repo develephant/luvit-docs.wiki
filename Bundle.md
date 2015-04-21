@@ -47,6 +47,7 @@ end
 
 ``` lua
 local file_contents = bundle.readfile(path)
+p( file_contents )
 ```
 
 ---
@@ -57,6 +58,7 @@ local file_contents = bundle.readfile(path)
 
 ``` lua
 local paths_tbl = bundle.paths()
+p( paths_tbl )
 ```
 
 ---
