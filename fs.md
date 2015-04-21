@@ -652,8 +652,8 @@ local ws = fs.WriteStream:new(path, options)
 Option | Description
 ------: | ----------
 `fd` | File descriptor
-`mode` | :scream_cat:
 `flags` | :scream_cat:
+`mode` | :scream_cat:
 `start` | :scream_cat:
 
 ---
@@ -663,7 +663,11 @@ Option | Description
 > Open the WriteStream instance.
 
 ``` lua
-ws:open(p)
+ws:open( function(err) 
+  if not err then
+    p( 'write stream open' )
+  end
+end )
 ```
 
 ## :close()
