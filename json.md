@@ -2,7 +2,7 @@
 
 **`local json = require('json')`**
 
-## .stringify(value[, state])
+## .stringify(value [, state])
 
 > Serialize a Lua table into a JSON string.
 
@@ -13,7 +13,7 @@ local json_str = json.stringify( tbl )
 
 ---
 
-## .parse(str[, pos][, nullval][, ...])
+## .parse(str [, pos][, nullval][, ...])
 
 > Deserialize a JSON string into a Lua table.
 
