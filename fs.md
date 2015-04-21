@@ -153,8 +153,10 @@ end)
 > Write to a file.
 
 ``` lua
-local msg, err = fs.writeSync(fd, 0, "A happy message.")
+local fd, err = fs.writeSync(fd, nil, "A happy message.")
 ```
+
+Notice that you receive the file descriptor back on success.  Enabling you to use it further if needed.
 
 ---
 
