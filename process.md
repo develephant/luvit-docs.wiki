@@ -37,7 +37,7 @@ process.kill(123)
 
 ---
 
-## .on(name, ...)
+## .on(name, callback)
 
 > Set up a process listener.
 
