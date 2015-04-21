@@ -27,7 +27,7 @@ process.exit(0)
 
 ---
 
-## .kill(pid, signal)
+## .kill(pid [, signal])
 
 > Kill the process by PID, with signal.
 
@@ -35,6 +35,7 @@ process.exit(0)
 process.kill(123)
 ```
 
+Default `signal` is 'sigterm'.
 ---
 
 ## .on(name, callback)
