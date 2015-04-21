@@ -12,6 +12,7 @@ local handle = timer.setTimeout(10000, function()
 end)
 ```
 
+_Delay is in milliseconds._
 ---
 
 ## .setInterval(interval, callback [, ...])
@@ -24,6 +25,7 @@ local handle = timer.setInterval(5000, function()
 end)
 ```
 
+_Interval is in milliseconds._
 ---
 
 ## .clearInterval(timer_handle)
