@@ -24,10 +24,7 @@ end
 > :scream_cat: 
 
 ``` lua
-local noop = utils.noop
-function doSomething()
-  return noop()
-end
+return noop()
 ```
 
 ---
