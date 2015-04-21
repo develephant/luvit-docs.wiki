@@ -6,6 +6,6 @@
 
 Library | Description
 ------- | -----------
-**[bit](_bit)** | Bit operations lib.
+**[bit](bit)** | Bit operations lib.
 **Buffer** | A simple to us buffer class.
 **Bundle** | For working with the app Bundle.
