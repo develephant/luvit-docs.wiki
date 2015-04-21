@@ -12,13 +12,15 @@ _Or as direct classes_
 
 ## .instanceof(object, Class)
 
-> Returns whether obj is instance of class or not.
+> Returns whether `object` is an instance of `Class` or not.
 
 ``` lua
 local object = core.Object:new()
 local emitter = core.Emitter:new()
 
+--== object is an Object
 assert(core.instanceof(object, Object))
+--== object is NOT an Emitter
 assert(not core.instanceof(object, Emitter))
 ```
 
