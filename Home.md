@@ -1,4 +1,4 @@
-## The unofficial documentation for Luvit 2.x
+## Unofficial documentation for Luvit 2.x :guitar: 
 
 > Please feel free to contribute!
 
