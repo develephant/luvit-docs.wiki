@@ -1,6 +1,6 @@
-**_Load the Path module._**
+**_Load the Path library:_**
 
-`local path = require('path')`
+**`local path = require('path')`**
 
 _Missing `path.net` and `path.posix`_ :scream_cat: 
 
