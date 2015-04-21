@@ -11,7 +11,7 @@ _The **"Sync"** versions of the methods wait for a result before continuing._
 > Open a file asynchronously. Returns a file descriptor.
 
 ``` lua
-fs.open('/some/path/to/file.txt', 'r', nil, function( err, fd )
+fs.open('/some/path/to/file.txt', 'w', tonumber('0644', 8), function( err, fd )
   if not err then
     p( fd )
   end
