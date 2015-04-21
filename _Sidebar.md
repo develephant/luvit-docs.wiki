@@ -12,9 +12,9 @@
 
 ---
 
-[HTTP Server](_httpserver)
+**[HTTP Server](_httpserver)**
 
-[TCP Client/Server](_tcpserver)
+**[TCP Client/Server](_tcpserver)**
 
 ---
 
