@@ -1,6 +1,6 @@
-**_Load the FS (filesystem) module._**
+**_Load the FS (file system) library:_**
 
-`local fs = require('fs')`
+**`local fs = require('fs')`**
 
 _The 'Sync" versions of the methods wait for a result before continuing._
 
