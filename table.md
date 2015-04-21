@@ -1,6 +1,6 @@
-**_Load the Table module._**
+**_Load the Table library:_**
 
-`local table = require('table')`
+**`local table = require('table')`**
 
 > Luvit uses the standard Lua `table` library.
 
