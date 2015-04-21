@@ -40,3 +40,23 @@ local file_contents = bundle.readfile(path)
 ```
 
 ---
+
+## .mainPath()
+
+> Returns the path to the main file.
+
+``` lua
+local path = bundle.mainPath()
+```
+
+---
+
+## .paths()
+
+> Returns a table of sources to the bundle.
+
+``` lua
+local paths_tbl = bundle.paths()
+```
+
+---
