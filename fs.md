@@ -222,6 +222,7 @@ fs.mkdtemp('myprefix_XXXXXX', function( err, dir_name )
     --> possible output: "temp directory is named: myprefix_gzE5Ny"
   end
 end )
+```
 
 The temp folder will be created relative to where you start your Luvit app.  
 
