@@ -12,6 +12,8 @@
 
 **[Libraries](_libraries)**
 
+**[Events](_events)**
+
 ---
 
 **[HTTP Server](_httpserver)**
