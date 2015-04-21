@@ -1,4 +1,4 @@
-##### :warning: Please enter "Edit" mode with this document to see the markup instructions.
+##### :warning: Please enter "Edit" mode with this document to see the markup used.
 
 ---
 
