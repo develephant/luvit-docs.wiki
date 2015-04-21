@@ -1,4 +1,4 @@
-## Documentation for Luvit 2.x. (unofficial) |   api :point_right:
+## Documentation for Luvit 2.x. (unofficial)
 
 [[ https://raw.githubusercontent.com/develephant/luvit-docs/master/img/logo-white.png | height = 100px ]]
 
