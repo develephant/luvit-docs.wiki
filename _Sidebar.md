@@ -2,11 +2,15 @@
 
 [Quick Start](_project)
 
+---
+
 [Dependencies](_lit)
 
 [Libraries](_libraries)
 
 [API](_api)
+
+---
 
 [HTTP Server](_httpserver)
 
