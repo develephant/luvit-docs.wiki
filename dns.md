@@ -1,6 +1,6 @@
-**_Load the DNS module._**
+**_Load the DNS library:_**
 
-`local dns = require('dns')`
+**`local dns = require('dns')`**
 
 ## .setServers(servers)
 
