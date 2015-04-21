@@ -7,7 +7,9 @@
 > Start one-shot timer.  Callback called on timeout.
 
 ``` lua
-local handle = timer.setTimeout(10000, p('done'))
+local handle = timer.setTimeout(10000, function()
+  p( 'all done' )
+end)
 ```
 
 ---
@@ -17,7 +19,9 @@ local handle = timer.setTimeout(10000, p('done'))
 > Start a continuous timer.  Callback called on interval.
 
 ``` lua
-local handle = timer.setInterval(5000, p('tick'))
+local handle = timer.setInterval(5000, function()
+  p( 'interval' )
+end)
 ```
 
 ---
