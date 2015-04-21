@@ -36,6 +36,16 @@ p( buffer_str )
 
 ---
 
+## :readUInt8(offset)
+
+> Read from the buffer.
+
+``` lua
+local data = myBuf:readUInt8(2)
+```
+
+---
+
 ####Buffer Read Methods
 
 Method | Description
