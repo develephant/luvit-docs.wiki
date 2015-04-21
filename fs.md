@@ -19,10 +19,12 @@ fs.open('/some/path/to/file.txt', 'w', nil, function( err, fd )
 end )
 ```
 
-#### Open Flags
-`r` - Read only
-`w` - Write to the file, replaces text.
-`a` - Append content to the file
+##### Flags
+`r` - Read only.
+`w` - Write. Overwrites file.
+`a` - Append content to the file.
+
+
 
 ---
 
