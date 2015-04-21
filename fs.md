@@ -84,9 +84,9 @@ end
 > Read a file asynchronously.
 
 ``` lua
-fs.read(fd, function( err, res )
+fs.read(fd, function( err, content )
   if not err then
-    p( res )
+    p( content )
   end
 end)
 ```
@@ -98,8 +98,8 @@ end)
 > Read a file.
 
 ``` lua
-local res, err = fs.readSync(fd)
-p( res )
+local content, err = fs.readSync(fd)
+p( content )
 ```
 
 ---
