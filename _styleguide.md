@@ -17,7 +17,10 @@ _Special notes can go here if needed._ (optional)
 ``` lua
 --Put some simple example code here
 --to illustrate the return values.
-local ok, err = mylib.methodName()
+local result, err = mylib.methodName()
+if not err then
+  p( result )
+end
 ```
 
 ### Properties/Events/Args
