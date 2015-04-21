@@ -15,7 +15,9 @@ _Special notes can go here if needed_
 > A description of the method.  Including args.
 
 ``` lua
---Put some example code here
+--Put some simple example code here.
+--You can go into more details or
+--detailed examples further down.
 local code = "Lua"
 ```
 
