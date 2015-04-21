@@ -17,8 +17,6 @@
 
 **[TCP Client/Server](_tcpserver)**
 
-[UDP Server](_updserver)
-
 ---
 
 [Library Doc Style Guide](_styleguide)
