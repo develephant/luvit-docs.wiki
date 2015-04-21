@@ -4,7 +4,7 @@
 <TEMPLATE STARTS HERE>
 <Replace the LIB_NAME with your library name>
 
-_**Load the LIB_NAME library:**_
+_**Load the LIB_NAME library:**_ <bold-italics>
 
 **`local lib = require('lib')`**
 
