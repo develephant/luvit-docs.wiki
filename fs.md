@@ -4,7 +4,7 @@
 
 ## .open(path, flags, mode, callback)
 
-> Open a file asynchronously.
+> Open a file asynchronously. Returns a file descriptor.
 
 ``` lua
 local fd = fs.open(path, flags, mode, p)
@@ -14,7 +14,7 @@ local fd = fs.open(path, flags, mode, p)
 
 ## .openSync(path, flags, mode)
 
-> Open a file.
+> Open a file. Returns a file descriptor.
 
 ``` lua
 local fd = fs.openSync(path, flags, mode)
