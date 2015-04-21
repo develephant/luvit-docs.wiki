@@ -17,6 +17,8 @@ _Special notes can go here if needed._ (optional)
 ``` lua
 --Put some simple example code here
 --to illustrate the return values.
+--You can provide more detail and
+--examples further down in the doc.
 local result, err = mylib.methodName()
 if not err then
   p( result )
