@@ -20,7 +20,7 @@ Now, back to our library.  Open up the `main.lua` and add the following. We're g
 ``` lua
 local Application = require('core').Emitter:extend()
 function Application:initialization(...)
-  p( 'inited' )
+  p( 'Application ready.' )
 end
 
 return Application:new()
