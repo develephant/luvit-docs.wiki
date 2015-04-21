@@ -29,7 +29,7 @@ Flags | Description
 
 ---
 
-## .openSync(path, flags, mode])
+## .openSync(path, flags, mode)
 
 > Open a file. Returns a file descriptor.
 
