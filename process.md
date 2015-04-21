@@ -1,8 +1,8 @@
-**_Load the Process library:_**
+**_Access the Global Process:_**
 
 **`process`**
 
-**The `process` is a global property that can be accessed anywhere.**
+The `process` is a **global** property that can be accessed anywhere.
 
 ## process
 
