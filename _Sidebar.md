@@ -14,6 +14,4 @@
 
 [UDP Server](_updserver)
 
-[TODO](_TODO)
-
 [Doc Style Guide](_styleguide)
