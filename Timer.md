@@ -1,6 +1,6 @@
-**_Load the Timer module._**
+**_Load the Timer library:_**
 
-`local timer = require('timer')`
+**`local timer = require('timer')`**
 
 ## .setTimeout(delay, callback, ...)
 
