@@ -1,6 +1,6 @@
 ## Documentation for Luvit 2 (unofficial).
 
-**Please feel free to contribute!**
+:wrench: **Please feel free to contribute!**
 
 #### The API is listed in the "Pages" sidebar on the right.
 
