@@ -8,4 +8,4 @@ _The docs are use at your own risk, and have been gathered via examples, tests, 
 
 _The whole project is a work in progress, so expect more detail over time._
 
-**Learn more about [Luvit.io here](http://luvit.io).**
+**Learn more about [Luvit.io](http://luvit.io) at the main site.**
