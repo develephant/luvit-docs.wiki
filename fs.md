@@ -92,10 +92,14 @@ local read, err = fs.readSync(fd)
 > Delete a file asynchronously.
 
 ``` lua
-fs.unlink('/some/path/to/file.txt', function( err )
-  p( err )
+fs.unlink('/some/path/to/file.txt', function( err, result )
+  if not err then
+    p( result )
+  end
 end)
 ```
+
+The result will be "truthy" if the unlink was successful.
 
 ---
 
