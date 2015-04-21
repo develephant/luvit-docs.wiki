@@ -87,4 +87,4 @@ return Engine
 
 ---
 
-Run the app by making sure you're in the root directory holding the `app` folder and then run `luvit app`.
+Run the app by making sure you're in the root directory holding the `app` folder and then run `luvit app`. You should see a random number printed out every second.
