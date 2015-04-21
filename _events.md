@@ -114,3 +114,35 @@ socket:on('close', function( err )
   p( err )
 end )
 ```
+
+# TCP Server
+
+## error
+
+> Server socket has an error.
+
+``` lua
+server:on('connection', function( incoming_client )
+  p( incoming_client )
+end )
+```
+
+## error
+
+> Server socket has an error.
+
+``` lua
+server:on('error', function( err )
+  p( err )
+end )
+```
+
+## close
+
+> Socket has closed.
+
+``` lua
+server:on('close', function( err )
+  p( err )
+end )
+```
