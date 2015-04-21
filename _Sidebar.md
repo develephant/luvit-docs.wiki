@@ -1,4 +1,4 @@
-:station: [Getting Set Up](_getstarted)
+**[Getting Set Up](_getstarted)**
 
 [Quick Start](_project)
 
