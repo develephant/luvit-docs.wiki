@@ -1,6 +1,6 @@
-**_Load the Codec module._**
+**_Load the Codec library:_**
 
-`local codec = require('codec')`
+**`local codec = require('codec')`**
 
 ## .wrapEmitter(emitter)
 
