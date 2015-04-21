@@ -6,7 +6,7 @@
 
 _Hello, friend of **Luvit**!_
 
-_This documentation has been gathered via examples, tests, source files, object dumps, and personal experience. The goal is to present it in an accessible way to new users of **Luvit**, by using simple example with solid context._
+_This documentation has been gathered via examples, tests, source files, object dumps, and personal experience. The goal is to present it in an accessible way to new users of **Luvit**, by using simple examples within a solid context._
 
 _It's a work in progress. Lots of details are missing still, like proper return values, marking optional parameters, some events, etc._
 
