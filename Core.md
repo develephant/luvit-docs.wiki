@@ -106,13 +106,15 @@ myInstance:emit("get-name")
 
 ## :on(name, callback)
 
-> Add an event listener to the emitter.
+> Add a listener, with callback.
 
 ``` lua
-myInstance:on('data', function(data) 
+myInstance:on('data', function( data ) 
  p( data )
 end)
 ```
+
+The callback will return the data that was sent with the `emit` event, if any.
 
 ---
 
