@@ -1,6 +1,6 @@
 :scream_cat: 
 
-**_Load the Childprocess module._**
+**_Load the Childprocess library:_**
 
 **`local childprocess = require('childprocess')`**
 
