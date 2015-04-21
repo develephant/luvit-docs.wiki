@@ -42,6 +42,7 @@ process.exit()
 ```
 
 **`code` defaults to 0**
+
 ---
 
 ## .kill(pid [, signal])
