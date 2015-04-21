@@ -242,8 +242,8 @@ local msg. err = fs.mkdtempSync(template)
 > Remove a directory asynchronously.
 
 ``` lua
-fs.rmdir('/some/path/to/files', function( err, msg )
-  p( err, msg)
+fs.rmdir('/some/path/to/files', function( err, success )
+  p( err, success )
 end )
 ```
 
@@ -254,7 +254,7 @@ end )
 > Remove a directory.
 
 ``` lua
-local msg, err = fs.rmdir('/some/path/to/file.txt')
+local success, err = fs.rmdir('/some/path/to/file.txt')
 ```
 
 ---
