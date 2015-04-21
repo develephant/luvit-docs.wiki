@@ -8,7 +8,7 @@ _**Load the LIB_NAME library:**_
 
 **`local lib = require('lib')`**
 
-_Special notes can go here if needed._ (optional)
+Special notes can go here if needed. (optional)
 
 <Start of method section. Optional args go in brackets>
 ## .methodName(args,[optional_args])
