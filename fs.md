@@ -50,7 +50,7 @@ fs.close(fd)
 
 ---
 
-## .read(fd [, size][, offset], callback)
+## .read(fd [, size][, offset][, callback])
 
 > Read a file asynchronously.
 
@@ -64,22 +64,24 @@ end)
 
 ---
 
-## .readSync(fd, size, offset)
+## .readSync(fd [, size][, offset])
 
 > Read a file.
 
 ``` lua
-local data = fs.readSync(fs [, size][, offset])
+local data = fs.readSync(fd)
 ```
 
 ---
 
-## .unlink(path, callback)
+## .unlink(path [, callback])
 
 > Delete a file asynchronously.
 
 ``` lua
-fs.unlink(path, p)
+fs.unlink(path, function( err )
+  p( err )
+end)
 ```
 
 ---
@@ -94,7 +96,7 @@ fs.unlinkSync(path)
 
 ---
 
-## .write(fd, offset, data, callback)
+## .write(fd [, offset], data, callback)
 
 > Write to a file asynchronously.
 
