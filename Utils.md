@@ -4,7 +4,7 @@
 
 ## .bind(func, self, ...)</a>
 
-> ??
+> :scream_cat: 
 
 ``` lua
 function MyEmitter:initialize(device)
@@ -21,7 +21,7 @@ end
 
 ## .noop(err)</a>
 
-> ??
+> :scream_cat: 
 
 ``` lua
 local noop = utils.noop
@@ -34,7 +34,7 @@ end
 
 ## utils.adapt(c, fn, ...)</a>
 
-> ??
+> :scream_cat: 
 
 ``` lua
 -- Need example
