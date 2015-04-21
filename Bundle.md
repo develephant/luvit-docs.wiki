@@ -11,7 +11,7 @@ local status = bundle.stat(path)
 
 ```
 
-Meta table from `stat` will include the following keys:
+The `status` table will include the following keys:
 
 Key | Description
 ---: | ----------
