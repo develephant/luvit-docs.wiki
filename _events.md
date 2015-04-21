@@ -1,8 +1,10 @@
 :construction: 
 
-#Process
+#Events
 
-## error
+## Process
+
+### error
 
 > An error has occurred on the process.
 
@@ -12,7 +14,7 @@ process:on('error', function( err )
 end )
 ```
 
-## exit
+### exit
 
 > The process is quitting with a code.
 
@@ -22,7 +24,7 @@ process:on('exit', function( code )
 end )
 ```
 
-## ["signal"]
+### ["signal"]
 
 > Listen for an OS signal.
 
@@ -71,9 +73,9 @@ SIGIOT | ??
 SIGABRT | ??
 SIGCONT | ??
 
-#Sockets
+##Sockets
 
-## data
+### data
 
 > Incoming data on the socket.
 
@@ -83,7 +85,7 @@ socket:on('data', function( chunk )
 end )
 ```
 
-## error
+### error
 
 > An error has occurred on the socket.
 
@@ -93,7 +95,7 @@ socket:on('error', function( err )
 end )
 ```
 
-## timeout
+### timeout
 
 > Socket has timed out.
 
@@ -113,9 +115,9 @@ socket:on('close', function()
 end )
 ```
 
-# TCP Server
+## TCP Server
 
-## connection
+### connection
 
 > A client has connected to the server.
 
@@ -125,7 +127,7 @@ server:on('connection', function( incoming_client )
 end )
 ```
 
-## error
+### error
 
 > Server socket has an error.
 
@@ -135,7 +137,7 @@ server:on('error', function( err )
 end )
 ```
 
-## close
+### close
 
 > Server socket has closed.
 
