@@ -78,11 +78,9 @@ SIGCONT | ??
 > Incoming data on the socket.
 
 ``` lua
-socket:on('data', function( data )
-  p( data )
+socket:on('data', function( chunk )
+  p( chunk )
 end )
-
-
 ```
 
 ## error
@@ -117,9 +115,9 @@ end )
 
 # TCP Server
 
-## error
+## connection
 
-> Server socket has an error.
+> A client has connected to the server.
 
 ``` lua
 server:on('connection', function( incoming_client )
