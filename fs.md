@@ -20,7 +20,7 @@ end )
 
 ---
 
-## .openSync(path, flags, mode)
+## .openSync(path [, flags][, mode])
 
 > Open a file. Returns a file descriptor.
 
@@ -50,12 +50,16 @@ fs.close(fd)
 
 ---
 
-## .read(fd, size, offset, callback)
+## .read(fd [, size][, offset], callback)
 
 > Read a file asynchronously.
 
 ``` lua
-local file = fs.read(fd, size, offset, p)
+fs.read(fd, nil, nil, function( err, data )
+  if not err then
+    p( data )
+  end
+end)
 ```
 
 ---
@@ -65,7 +69,7 @@ local file = fs.read(fd, size, offset, p)
 > Read a file.
 
 ``` lua
-local file = fs.readSync(fs, size, offset)
+local data = fs.readSync(fs [, size][, offset])
 ```
 
 ---
