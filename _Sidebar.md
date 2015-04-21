@@ -10,7 +10,7 @@
 
 [HTTP Server](_httpserver)
 
-[TCP Server](_tcpserver)
+[TCP Client/Server](_tcpserver)
 
 [UDP Server](_updserver)
 
