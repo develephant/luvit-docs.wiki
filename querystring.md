@@ -1,6 +1,6 @@
-**_Load the Querystring module._**
+**_Load the Querystring library._**
 
-`local querystring = require('querystring')`
+**`local querystring = require('querystring')`**
 
 ## .parse(str, sep, eq)
 
