@@ -397,7 +397,9 @@ fs.sendfileSync(outFd, inFd, offset, length)
 > Check real user's permissions for a file asynchronously.
  
 ``` lua
-fs.access(path, flags, p)
+fs.access(/home/users/text.txt, 'rw', function( err, msg )
+  p( err, msg )
+end)
 ```
 
 ---
@@ -407,7 +409,7 @@ fs.access(path, flags, p)
 > Check real user's permissions for a file.
 
 ``` lua
-fs.accessSync(path, flags)
+local msg, err = fs.accessSync(/home/users/text.txt, 'r')
 ```
 
 ---
@@ -417,7 +419,9 @@ fs.accessSync(path, flags)
 > CHMOD a file asynchronously.
 
 ``` lua
-fs.chmod(path, mode, p)
+fs.chmod('/home/fun/food', '0644', function( err, msg )
+  p( err, msg ) 
+end )
 ```
 
 ---
@@ -427,7 +431,7 @@ fs.chmod(path, mode, p)
 > CHMOD a file.
 
 ``` lua
-fs.chmodSync(path, mode)
+local msg, err = fs.chmodSync('/home/fun/food', '0644')
 ```
 
 ---
@@ -437,7 +441,9 @@ fs.chmodSync(path, mode)
 > CHMOD a file asynchronously.
 
 ``` lua
-fs.fchmod(fd, mode, p)
+fs.fchmod(fd, '0644, function( err, msg) 
+  p( err, msg )
+end )
 ```
 
 ---
@@ -447,7 +453,7 @@ fs.fchmod(fd, mode, p)
 > CHMOD a file.
 
 ``` lua
-fs.fchmodSync(fd, mode)
+local msg, err = fs.fchmodSync(fd, '0644')
 ```
 
 ---
@@ -801,4 +807,3 @@ rs:close()
 ``` lua
 rs:destroy(err)
 ```
-
