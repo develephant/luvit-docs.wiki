@@ -16,4 +16,4 @@
 
 ---
 
-[Doc Style Guide](_styleguide)
+[Library Doc Style Guide](_styleguide)
