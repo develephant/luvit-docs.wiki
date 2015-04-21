@@ -1,6 +1,6 @@
-**_Load the Utils module._**
+**_Load the Utils library:_**
 
-`local utils = require('utils')`
+**`local utils = require('utils')`**
 
 ## .bind(func, self, ...)</a>
 
