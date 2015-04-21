@@ -321,11 +321,11 @@ See **scandir** above for example output from the iterator.
 > Get file status asynchronously.
 
 ``` lua
-fs.stat('/some/path/to/file.txt', function( err, msg ) 
-  p( err, msg )
+fs.stat('/some/path/to/file.txt', function( err, stat_tbl ) 
+  if not err then
+    p( stat_tbl )
+  end
 end )
-
-
 ```
 
 ---
@@ -335,7 +335,10 @@ end )
 > Get file status.
 
 ``` lua
-local status, err = fs.statSync('/some/path/to/file.txt')
+local stat_tbl, err = fs.statSync('/some/path/to/file.txt')
+if not err then
+  p( stat_tbl )
+end
 ```
 
 ---
