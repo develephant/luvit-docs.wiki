@@ -2,7 +2,7 @@
 
 [Quick Start](_project)
 
-[Lit Tool](_lit)
+[Dependencies](_lit)
 
 [HTTP Server](_httpserver)
 
