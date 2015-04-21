@@ -30,6 +30,10 @@ end )
 process.on('sighup', function()
   p( 'sighup' )
 end )
+
+process.on('sigterm', function()
+  p( 'sigterm' )
+end )
 ```
 
 #Sockets
