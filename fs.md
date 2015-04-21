@@ -19,9 +19,7 @@ fs.open('/some/path/to/file.txt', 'w', nil, function( err, fd )
 end )
 ```
 
-##### Flags
-
-Flag | Description
+Flags | Description
 ---- | -----------
 `r` | Read only.
 `w` | Write. Clears file.
