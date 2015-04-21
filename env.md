@@ -30,7 +30,7 @@ env.set('id','1234')
 > Get an `env` key by name.
 
 ``` lua
-local value = env.get('id')
+local id = env.get('id')
 ```
 
 ---
