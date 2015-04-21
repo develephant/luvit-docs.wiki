@@ -1,6 +1,6 @@
-**_Load the Env module._**
+**_Load the Env library:_**
 
-`local env = require('env')`
+**`local env = require('env')`**
 
 ## .keys()
 
