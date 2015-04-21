@@ -10,7 +10,7 @@ _**Load the library:**_
 
 _Special notes can go here if needed._ (optional)
 
-## .methodName(args)
+## .methodName(args,[optional_args])
 
 > A description of the method.
 
