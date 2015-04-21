@@ -1,6 +1,6 @@
-**_Load the UDP module._**
+**_Load the UDP library:_**
 
-`local dgram = require('dgram')`
+**`local dgram = require('dgram')`**
 
 ## .createSocket(type, callback)
 
