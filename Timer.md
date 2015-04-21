@@ -13,6 +13,7 @@ end)
 ```
 
 _Delay is in milliseconds._
+
 ---
 
 ## .setInterval(interval, callback [, ...])
@@ -26,6 +27,7 @@ end)
 ```
 
 _Interval is in milliseconds._
+
 ---
 
 ## .clearInterval(timer_handle)
