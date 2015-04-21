@@ -46,3 +46,7 @@ Now we can use and distribute this library in our (and others) Luvit application
 local mylib = require('mylib'):new( 1 )
 p( mylib:rollDice( 20 ) )
 ```
+
+---
+
+## Share your library
