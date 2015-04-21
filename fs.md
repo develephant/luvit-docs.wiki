@@ -172,6 +172,8 @@ fs.mkdir('/home/user/libs', '0644', function( err, result )
 end)
 ```
 
+**Pass `nil` for the`mode` parameter to use the default setting.**
+
 ---
 
 ## .mkdirSync(path [, mode])
