@@ -208,10 +208,21 @@ end )
 > Create a unique temporary directory asynchronously.
 
 ``` lua
-fs.mkdtemp(template, function( err, msg )
-  p( err, msg )
+fs.mkdtemp(template, function( err, dir_name )
+  p( err, dir_name )
 end )
 ```
+
+To create a `template` parameter, simply decide on a prefix, and then add 6 X's at the end.  The X's will be automatically replaced with a unique id for the directory. For example:
+
+``` lua
+fs.mkdtemp('myprefix_XXXXXX', function( err, dir_name )
+  if not err then
+    p( 'temp directory is named: ' .. dir_name )
+  end
+end )
+
+The temp folder will be created relative to where you start your Luvit app.  
 
 ---
 
