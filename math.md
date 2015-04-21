@@ -1,6 +1,6 @@
-**_Load the Math module._**
+**_Load the Math library:_**
 
-`local math = require('math')`
+**`local math = require('math')`**
 
 > Luvit uses the standard Lua `math` library.
 
