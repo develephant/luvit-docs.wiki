@@ -397,7 +397,7 @@ fs.sendfileSync(outFd, inFd, offset, length)
 > Check real user's permissions for a file asynchronously.
  
 ``` lua
-fs.access(/home/users/text.txt, 'rw', function( err, msg )
+fs.access('/home/users/text.txt', 'rw', function( err, msg )
   p( err, msg )
 end)
 ```
@@ -409,7 +409,7 @@ end)
 > Check real user's permissions for a file.
 
 ``` lua
-local msg, err = fs.accessSync(/home/users/text.txt, 'r')
+local msg, err = fs.accessSync('/home/users/text.txt', 'r')
 ```
 
 ---
