@@ -12,3 +12,5 @@ In the init.lua enter the following:
 `return require('./libs/main)`
 
 And save the file.  You can add anything you want to this file for initialization, but we'll keep it brief for now.  This file can actually be all you need for a basic library.  In this case it will find our main.lua and feed it to Luvit for digesting.  Yummy.
+
+When building libraries it's important to remember to build towards Luvit's strength; which is it's non-blocking loop.  If you are sure to use the Luvit API then you should be pretty safe.  But remember, blocking is bad (except in football).
