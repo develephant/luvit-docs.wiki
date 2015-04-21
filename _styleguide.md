@@ -2,8 +2,8 @@
 
 ---
 <TEMPLATE STARTS HERE>
-<Replace the LIB_NAME with your library name>
 
+<Replace the LIB_NAME with your library name>
 _**Load the LIB_NAME library:**_
 
 **`local lib = require('lib')`**
@@ -50,7 +50,6 @@ return t
 --- 
 
 <TEMPLATE ENDS HERE>
-
 <Repeat the method section as needed.>
 
 
