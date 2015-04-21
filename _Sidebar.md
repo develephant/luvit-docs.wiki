@@ -14,6 +14,4 @@
 
 [UDP Server](_updserver)
 
-[REST Server](_restserver)
-
 [TODO](_TODO)
