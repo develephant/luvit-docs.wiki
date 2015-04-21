@@ -41,8 +41,10 @@ end
 > Close a file asynchronously.
 
 ``` lua
-fs.close(fd, function( err, msg ) 
-  p( err, msg )
+fs.close(fd, function( err, closed ) 
+  if closed then
+    p('file closed')
+  end
 end )
 ```
 
@@ -53,7 +55,10 @@ end )
 > Close a file.
 
 ``` lua
-local msg, err = fs.close(fd)
+local closed, err = fs.close(fd)
+if closed then
+  p( 'file closed' )
+end
 ```
 
 ---
