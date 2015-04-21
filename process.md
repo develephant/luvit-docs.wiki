@@ -61,7 +61,7 @@ process.removeListener('error')
 
 ## .nextTick(...)
 
-> ??
+> :scream_cat: 
 
 ``` lua
 process.nextTick(...)
