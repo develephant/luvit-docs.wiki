@@ -1,4 +1,4 @@
-**_Load the Stream module._**
+**_Load the Stream library:_**
 
 **`local stream = require('stream')`**
 
