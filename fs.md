@@ -12,7 +12,7 @@ local fd = fs.open(path, flags, mode, p)
 
 ---
 
-## .openSync(fd)
+## .openSync(path, flags, mode)
 
 > Open a file.
 
