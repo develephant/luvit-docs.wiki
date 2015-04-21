@@ -1,4 +1,4 @@
-**_Load the Bundle library._**
+**_Load the Bundle library:_**
 
 **`local bundle = require('luvi').bundle`**
 
