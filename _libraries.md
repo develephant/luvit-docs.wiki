@@ -1,10 +1,7 @@
-Building libraries for Luvit is fairly simple.
+Building libraries for Luvit is fairly simple.  Let's start with a bare-bones library.
 
 ```
-root
-  app
-    libs
-      mylib 
-        init.lua
-        libs
+mylib 
+  init.lua
+  libs
 ```
