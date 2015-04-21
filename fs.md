@@ -102,7 +102,9 @@ fs.unlinkSync(path)
 
 ``` lua
 fs.write(fd, 0, "Here is some data", function( err, written )
-  p( written )
+  if not err then
+    p( written )
+  end
 end)
 ```
 
