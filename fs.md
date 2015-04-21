@@ -2,7 +2,7 @@
 
 **`local fs = require('fs')`**
 
-_The 'Sync" versions of the methods wait for a result before continuing._
+_The **"Sync"** versions of the methods wait for a result before continuing._
 
 ---
 
