@@ -48,10 +48,10 @@ dns.setDefaultTimeout()
 
 ## .loadResolver(options)
 
-> Load the resolvers. ??
+> Load the resolvers.
 
 ``` lua
-local servers = dns.loadResolver(options)
+local servers = dns.loadResolver({file = '/etc/resolv.conf' )
 ```
 
 ---
