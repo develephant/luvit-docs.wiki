@@ -4,7 +4,7 @@
 
 # TCP Client (Socket)
 
-## :new()
+## .createConnection()
 
 > Create a new TCP client instance.
 
