@@ -16,6 +16,6 @@ _Pitch in if you know something that's not there or incorrectly documented.  Eve
 
 ---
 
-**If you have the unfortunate pleasure of seeing scream cat :scream_cat:, it represents a section or detail that I am unable to document, due to not understanding its inner workings or details.**
+**If you have the unfortunate pleasure of spying scream cat :scream_cat:, it represents a section or detail that I am unable to document, due to not understanding its inner workings or details.**
 
 :memo: **Please feel free to contribute! Learn more about [Luvit.io](http://luvit.io) at the main site.**
