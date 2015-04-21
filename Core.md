@@ -5,7 +5,9 @@
 _Or as direct classes_
 
 **`local Emitter = require('core').Emitter`**
+
 **`local Object = require('core').Object`**
+
 **`local Error = require('core').Error`**
 
 ## .instanceof(object, Class)
