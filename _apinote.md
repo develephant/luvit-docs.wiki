@@ -20,3 +20,7 @@ Library | Description
 **[json](json)** | ??
 **[math](math)** | ??
 **[net](net)** | ??
+**[os](os)** | ??
+**[Path](Path)** | ??
+**[process](process)** | ??
+**[querystring](querystring)** | ??
