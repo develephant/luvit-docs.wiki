@@ -61,7 +61,11 @@ local servers = dns.loadResolver(options)
 > Specific resolves. ??
 
 ``` lua
-local result = dns.resolveMx('www.google.com', p('resolved'))
+dns.resolveMx('www.google.com', function( err, answers )
+  if not err then
+    p( answers )
+  end
+end)
 ```
 
 Method | Description
