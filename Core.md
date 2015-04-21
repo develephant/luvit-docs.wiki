@@ -116,7 +116,7 @@ myInstance:on('data', function( data )
 end)
 ```
 
-The callback will return the data that was sent with the `emit` event, if any.
+The callback will return the `data` that was sent with the `emit` event, if any.
 
 ---
 
@@ -132,6 +132,7 @@ end)
 ```
 
 **`callback` is required.**
+
 ---
 
 ## :emit(name [, ...])
