@@ -4,6 +4,8 @@
 
 [Dependencies](_lit)
 
+[Libraries](_libraries)
+
 [HTTP Server](_httpserver)
 
 [TCP Server](_tcpserver)
