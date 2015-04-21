@@ -1,6 +1,6 @@
-**_Load the URL module._**
+**_Load the URL library:_**
 
-`local url = require('url')`
+**`local url = require('url')`**
 
 ## .parse(url, parseQueryString)
 
