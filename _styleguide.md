@@ -8,6 +8,8 @@ _**Load the library:**_
 
 `local lib = require('lib')`
 
+_Special notes can go here if needed_
+
 ## .methodName(args)
 
 > A description of the method.  Including args.
