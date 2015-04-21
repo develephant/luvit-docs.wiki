@@ -19,7 +19,7 @@ _Special notes can go here if needed_
 local code = "Lua"
 ```
 
-### Properties
+### Properties/Events/Args
 
 Prop | Description
 ----: | ----------
