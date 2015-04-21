@@ -20,11 +20,11 @@ By passing `true` to the optional `parseQueryString` argument, the query string 
 
 Key | Description
 -----: | -----------
-`href` | The full URL path `http://www.google.com/search?color=blue`
+`href` | The full URL path `http://www.google.com:443/search?color=blue`
 `protocol` | HTTP, HTTPS, etc. `http`
 `host` | The host address `www.google.com`
 `hostname` | The hostname `www.google.com` 
-`port` | The port number
+`port` | The port number `443`
 `path` | The path `/search?color=blue`
 `pathname` | The pathname `/search`
 `search` | The search query `?color=blue`
