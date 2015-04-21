@@ -11,3 +11,6 @@ Library | Description
 **[Bundle](Bundle)** | For working with the app Bundle.
 **[Childprocess](Childprocess)** | ??
 **[Codec](Codec)** | ??
+**[Core](Core)** | ??
+**[dns](dns)** | ??
+**[env](env)** | ??
