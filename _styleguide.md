@@ -15,10 +15,9 @@ _Special notes can go here if needed._ (optional)
 > A description of the method.
 
 ``` lua
---Put some simple example code here.
---You can go into more details or
---detailed examples further down.
-local code = "Lua"
+--Put some simple example code here
+--to illustrate the return values.
+local ok, err = mylib.methodName()
 ```
 
 ### Properties/Events/Args
