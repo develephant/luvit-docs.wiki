@@ -219,6 +219,7 @@ To create a `template` parameter, simply decide on a prefix, and then add 6 X's 
 fs.mkdtemp('myprefix_XXXXXX', function( err, dir_name )
   if not err then
     p( 'temp directory is named: ' .. dir_name )
+    --> possible output: "temp directory is named: myprefix_gzE5Ny"
   end
 end )
 
