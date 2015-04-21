@@ -47,9 +47,9 @@ return t
 
 ---
 
-< TEMPLATE ENDS HERE >
+<TEMPLATE ENDS HERE>
 
-< Repeat the method section as needed. >
+<Repeat the method section as needed.>
 
 
 
