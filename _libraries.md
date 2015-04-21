@@ -50,3 +50,5 @@ p( mylib:rollDice( 20 ) )
 ---
 
 ## Share your library
+
+Using Lit, -- which is a package manager, plus some other tools -- and some specially formatted files, you can add your library to the Luvit ecosystem for other developers to use.
