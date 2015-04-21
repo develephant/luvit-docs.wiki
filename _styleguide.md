@@ -2,7 +2,7 @@
 
 ---
 
-_**Load the <LIB_NAME> library:**_
+_**Load the LIB_NAME library:**_
 
 **`local lib = require('lib')`**
 
