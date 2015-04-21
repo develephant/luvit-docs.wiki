@@ -11,7 +11,7 @@ _The **"Sync"** versions of the methods wait for a result before continuing._
 > Open a file asynchronously. Returns a file descriptor.
 
 ``` lua
-fs.open('/some/path/to/file.txt', 'w', tonumber('0644', 8), function( err, fd )
+fs.open('/some/path/to/file.txt', 'w', '0644', function( err, fd )
   if not err then
     p( fd )
   end
@@ -115,7 +115,7 @@ end)
 > Write to a file.
 
 ``` lua
-fs.writeSync(fd, offset, data)
+fs.writeSync(fd, 0, "A happy message.")
 ```
 
 ---
@@ -125,7 +125,9 @@ fs.writeSync(fd, offset, data)
 > Create a new directory asynchronously.
 
 ``` lua
-fs.mkdir(path, mode, p)
+fs.mkdir('libs', '0644', function( err )
+  p( err )
+end)
 ```
 
 ---
