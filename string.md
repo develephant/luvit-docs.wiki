@@ -10,7 +10,7 @@
 
 ## .packsize()
 
-> ??
+> :scream_cat: 
 
 ``` lua
 
@@ -20,7 +20,7 @@
 
 ## .pack()
 
-> ??
+> :scream_cat:
 
 ``` lua
 
@@ -30,7 +30,7 @@
 
 ## .unpack()
 
-> ??
+> :scream_cat:
 
 ``` lua
 
