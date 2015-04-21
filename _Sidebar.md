@@ -20,4 +20,4 @@
 
 ---
 
-[Library Doc Style Guide](_styleguide)
+[Library Doc Wiki Style Guide](_styleguide)
