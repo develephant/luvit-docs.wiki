@@ -9,7 +9,7 @@ _Note the `.Buffer` on the `require`._
 > Create a new Buffer instance of length.
 
 ``` lua
-local myBuff = Buffer:new(4)
+local myBuff = Buffer:new(128)
 ```
 
 ---
