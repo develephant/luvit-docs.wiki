@@ -1,6 +1,6 @@
 **_Load the Stream module._**
 
-`local stream = require('stream')`
+**`local stream = require('stream')`**
 
 ## Stream
 
