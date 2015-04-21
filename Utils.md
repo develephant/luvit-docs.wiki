@@ -21,10 +21,15 @@ end
 
 ## .noop(err)</a>
 
-> :scream_cat: 
+> A no-op (non operation). 
 
 ``` lua
-return noop()
+function doSomething(flag)
+  if flag = 'a' then
+    return 'a'
+  else
+    return noop()
+  end
 ```
 
 ---
