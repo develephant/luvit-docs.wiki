@@ -15,7 +15,7 @@ In the `init.lua` enter the following:
 
 And save the file.  You can add anything you want to this file for initialization, but we'll keep it brief for now.  The `init.lua` file can actually be all you need for a basic library.  In this case it will find our `main.lua` and feed it to Luvit for digesting.  Yummy.
 
-> When building libraries it's important to remember to build towards Luvit's strength; which is it's non-blocking loop.  If you are sure to use the Luvit API then you should be pretty safe.  But remember, blocking is bad, so always be mindful of it when building your lib.
+> When building libraries it's important to remember to build towards Luvit's strength; which is its non-blocking loop.  If you are sure to use the Luvit API then you should be pretty safe.  But remember, blocking is bad, so always be mindful of it when building your libaries.
 
 Now, back to our library.  Open up the `main.lua` and add the following. We're going to build a quick [Emitter](Core#emitter) class. This is one the more used classes, so you'll see this idiom often:
 
