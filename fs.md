@@ -497,7 +497,9 @@ fs.futimeSync(fd, atime, mtime)
 > Create a file link asynchronously.
 
 ``` lua
-fs.link(path, newPath, p)
+fs.link('/home/user/info','/usr/local/assets', function( err, msg )
+  p( err, msg )
+end
 ```
 
 ---
@@ -507,7 +509,7 @@ fs.link(path, newPath, p)
 > Create a file link.
 
 ``` lua
-fs.linkSync(path, newPath)
+local msg, err = fs.linkSync('/home/user/info','/usr/local/assets')
 ```
 
 ---
@@ -517,7 +519,9 @@ fs.linkSync(path, newPath)
 > Create a file symlink asynchronously.
 
 ``` lua
-fs.symlink(path, newPath, options, p)
+fs.symlink('/home/user/info','/home/user/assets', options, function( err, msg )
+  p( err, msg )
+end )
 ```
 
 ---
@@ -527,7 +531,7 @@ fs.symlink(path, newPath, options, p)
 > Create a file symlink.
 
 ``` lua
-fs.symlinkSync(path, newPath, options)
+local link, err = fs.symlinkSync('/home/user/info','/home/user/assets', options)
 ```
 
 ---
@@ -537,7 +541,9 @@ fs.symlinkSync(path, newPath, options)
 > Read a file link asynchronously.
 
 ``` lua
-fs.readlink(path, p)
+fs.readlink('/home/user/info', function( err, msg )
+  p( err, msg )
+end)
 ```
 
 ---
@@ -547,7 +553,7 @@ fs.readlink(path, p)
 > Read a file link.
 
 ``` lua
-fs.readlinkSync(path)
+local link, err = fs.readlinkSync('/home/user/info')
 ```
 
 ---
@@ -557,7 +563,9 @@ fs.readlinkSync(path)
 > CHOWN a file asynchronously.
 
 ``` lua
-fs.chown(path, uid, gid, p)
+fs.chown(path, uid, gid, function( err, msg ) 
+  p( err, msg )
+end )
 ```
 
 ---
@@ -567,7 +575,7 @@ fs.chown(path, uid, gid, p)
 > CHOWN a file.
 
 ``` lua
-fs.chownSync(path, uid, gid)
+local msg, err = fs.chownSync(path, uid, gid)
 ```
 
 ---
@@ -577,7 +585,9 @@ fs.chownSync(path, uid, gid)
 > CHOWN a file asynchronously.
 
 ``` lua
-fs.fchown(fd, uid, gid, p)
+fs.fchown(fd, uid, gid, function( err, msg )
+  p( err, msg )
+end)
 ```
 
 ---
@@ -587,7 +597,7 @@ fs.fchown(fd, uid, gid, p)
 > CHOWN a file.
 
 ``` lua
-fs.fchownSync(fd, uid, gid)
+local msg, err = fs.fchownSync(fd, uid, gid)
 ```
 
 ---
@@ -597,7 +607,11 @@ fs.fchownSync(fd, uid, gid)
 > Read a file asynchronously.
 
 ``` lua
-local file = fs.readfile(path, p)
+fs.readfile(path, function( err, content ) 
+  if not err then
+    p( content )
+  end
+end )
 ```
 
 ---
@@ -617,7 +631,9 @@ local file = fs.readfileSync(path)
 > Write to a file asynchronously.
 
 ``` lua
-fs.readfile(path, data, p)
+fs.writefile('/home/user/info.txt', 'Hello you', function( err, written ) 
+  p( err, written )
+end )
 ```
 
 ---
@@ -627,7 +643,7 @@ fs.readfile(path, data, p)
 > Writes to a file.
 
 ``` lua
-fs.writefileSync(path, data)
+local ok, err = fs.writefileSync(path, data)
 ```
 
 ---
