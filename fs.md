@@ -2,6 +2,8 @@
 
 `local fs = require('fs')`
 
+The '*Sync" versions of the methods wait for a result before continuing.
+
 ## .open(path, flags, mode, callback)
 
 > Open a file asynchronously. Returns a file descriptor.
