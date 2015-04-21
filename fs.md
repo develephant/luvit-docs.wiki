@@ -13,6 +13,7 @@ _The **"Sync"** versions of the methods wait for a result before continuing._
 ``` lua
 fs.open('/some/path/to/file.txt', 'w', '0644', function( err, fd )
   if not err then
+    --A file descriptor has been found and opened.
     p( fd )
   end
 end )
