@@ -281,7 +281,7 @@ end )
 > Read a directory.
 
 ``` lua
-local data, err = fs.readdirSync('/some/path/to/file.txt')
+local dir_arr, err = fs.readdirSync('/home/luvin/app')
 ```
 
 ---
@@ -291,7 +291,7 @@ local data, err = fs.readdirSync('/some/path/to/file.txt')
 > Scan a directory asynchronously.
 
 ``` lua
-fs.scandir('/some/path/to/file.txt', function( err, msg )
+fs.scandir('/some/path/to/folder', function( err, msg )
   p( err, msg )
 end)
 ```
@@ -303,7 +303,7 @@ end)
 > Scan a directory.
 
 ``` lua
-local msg, err = fs.scandirSync('/some/path/to/file.txt')
+local msg, err = fs.scandirSync('/some/path/to/folder')
 ```
 
 ---
