@@ -79,14 +79,14 @@ end
 
 ---
 
-## .read(fd [, size][, offset][, callback])
+## .read(fd [, size][, offset], callback])
 
 > Read a file asynchronously.
 
 ``` lua
-fs.read(fd, nil, nil, function( err, data )
+fs.read(fd, function( err, res )
   if not err then
-    p( data )
+    p( res )
   end
 end)
 ```
