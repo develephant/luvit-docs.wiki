@@ -1,6 +1,6 @@
-**_Load the Net module._**
+**_Load the Net library:_**
 
-`local net = require('net')`
+**`local net = require('net')`**
 
 # TCP Client (Socket)
 
