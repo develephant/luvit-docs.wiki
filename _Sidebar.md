@@ -2,6 +2,8 @@
 
 [Quick Start](_project)
 
+[Lit](_lit)
+
 [HTTP Server](_httpserver)
 
 [TCP Server](_tcpserver)
