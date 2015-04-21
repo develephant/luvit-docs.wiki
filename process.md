@@ -71,13 +71,13 @@ process.nextTick(...)
 
 ####Process Properties
 
-Prop/Method | Description
+Name | Description
 -----: | -----------
-**.argv** | get `args`
-**.env** | The current environment
-**.pid** | Get the running process PID
-**.stdin** | Reference to `stdin`
-**.stdout** | Reference to `stdout`
-**.stderr** | Reference to `stderr`
-**.exitCode** | get or set exit code
+`argv` | get `args`
+`env` | The current environment
+`pid` | Get the running process PID
+`stdin` | Reference to `stdin`
+`stdout` | Reference to `stdout`
+`stderr` | Reference to `stderr`
+`exitCode` | get or set exit code
 
