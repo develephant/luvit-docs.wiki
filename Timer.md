@@ -12,7 +12,7 @@ local handle = timer.setTimeout(10000, function()
 end)
 ```
 
-`delay` is in milliseconds. `callback` required.
+**`delay` is in milliseconds. `callback` required.**
 
 ---
 
