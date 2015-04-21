@@ -2,7 +2,7 @@
 
 **`local timer = require('timer')`**
 
-## .setTimeout(delay [, callback][, ...])
+## .setTimeout(delay, callback [, ...])
 
 > Start one-shot timer.  Callback called on timeout.
 
@@ -14,7 +14,7 @@ end)
 
 ---
 
-## .setInterval(interval, callback[, ...])
+## .setInterval(interval, callback [, ...])
 
 > Start a continuous timer.  Callback called on interval.
 
