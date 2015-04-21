@@ -2,6 +2,8 @@
 
 **`local bundle = require('luvi').bundle`**
 
+_Note the `.bundle` on the end of the `require`._
+
 ## .stat(path)
 
 > Load metadata about a file in the bundle.
