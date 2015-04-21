@@ -1,7 +1,7 @@
 ##### :warning: Please enter "Edit" mode with this document to see markup and comments.
 
 ---
-<TEMPLATE STARTS HERE>
+<LAYOUT STARTS HERE>
 
 <Replace the LIB_NAME with your library name>
 _**Load the LIB_NAME library:**_
@@ -49,7 +49,7 @@ return t
 
 --- 
 
-<TEMPLATE ENDS HERE>
+<LAYOUT ENDS HERE>
 <Repeat the method section as needed.>
 
 
