@@ -1,10 +1,10 @@
 **_Load the Buffer module._**
 
-`local Buffer = require('buffer')`
+**`local Buffer = require('buffer')`**
 
 ## :new(length)
 
-> Create a new Buffer instance of length(??)
+> Create a new Buffer instance of length.
 
 ``` lua
 local myBuff = Buffer:new(256)
