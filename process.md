@@ -17,7 +17,59 @@ local stdout = process.stdout
 process.kill(pid)
 ```
 
-####Process Properties and Methods
+## .exit(code)
+
+> Exit the main process with status code.
+
+``` lua
+process.exit(0)
+```
+
+---
+
+## .kill(pid, signal)
+
+> Kill the process by PID, with signal.
+
+``` lua
+process.kill(123)
+```
+
+---
+
+## .on(name, ...)
+
+> Set up a process listener.
+
+``` lua
+process.on('error', function()
+  p('bummer')
+end)
+```
+
+---
+
+## .removeListener(name)
+
+> Remove the process listener.
+
+``` lua
+process.removeListener('error')
+```
+
+---
+
+## .nextTick(...)
+
+> ??
+
+``` lua
+process.nextTick(...)
+```
+
+---
+
+####Process Properties
 
 Prop/Method | Description
 -----: | -----------
@@ -27,10 +79,5 @@ Prop/Method | Description
 **.stdin** | Reference to `stdin`
 **.stdout** | Reference to `stdout`
 **.stderr** | Reference to `stderr`
-**.on** | Process `on` listener
-**.removeListener(name)** | Remove Process listener
 **.exitCode** | get or set exit code
-**.exit(code)** | Exit the main process with status code
-**.kill(pid, signal)** | Kill the process by PID
-**.nextTick(...)** | ??
 
