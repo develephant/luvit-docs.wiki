@@ -7,7 +7,7 @@
 > Create a new Buffer instance of length.
 
 ``` lua
-local myBuff = Buffer:new(256)
+local myBuff = Buffer:new(4)
 ```
 
 ---
