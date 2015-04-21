@@ -137,7 +137,7 @@ local result, err = fs.unlinkSync('/some/path/to/file.txt')
 > Write to a file asynchronously.
 
 ``` lua
-fs.write(fd, 0, "Here is some data", function( err, written )
+fs.write(fd, nil, "Here is some data", function( err, written )
   if not err then
     p( written )
   end
