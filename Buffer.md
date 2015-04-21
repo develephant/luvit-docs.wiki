@@ -38,16 +38,16 @@ p( buffer_str )
 
 Method | Description
 -----: | -----------
-**:readUInt8(offset)** | ??
-**:readInt8(offset)** | ??
-**:readUInt16LE(offset)** | ??
-**:readUInt16BE(offset)** | ??
-**:readInt16LE(offset)** | ??
-**:readInt16BE(offset)** | ??
-**:readUInt32LE(offset)** | ??
-**:readUInt32BE(offset)** | ??
-**:readInt32LE(offset)** | ??
-**:readInt32BE(offset)** | ??
+**:readUInt8(offset)** | :scream_cat: 
+**:readInt8(offset)** | :scream_cat:
+**:readUInt16LE(offset)** | :scream_cat:
+**:readUInt16BE(offset)** | :scream_cat:
+**:readInt16LE(offset)** | :scream_cat:
+**:readInt16BE(offset)** | :scream_cat:
+**:readUInt32LE(offset)** | :scream_cat:
+**:readUInt32BE(offset)** | :scream_cat:
+**:readInt32LE(offset)** | :scream_cat:
+**:readInt32BE(offset)** | :scream_cat:
 
 ``` lua
 local b = myBuff:readInt16LE(0)
