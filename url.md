@@ -20,7 +20,7 @@ By passing `true` to the optional `parseQueryString` argument, the query string 
 
 Key | Description
 -----: | -----------
-`href` | The full URL path: `http://www.google.com:443/search?color=blue`
+`href` | The full path: `http://www.google.com:443/search?color=blue`
 `protocol` | HTTP, HTTPS, etc: `http`
 `host` | The host address: `www.google.com`
 `hostname` | The hostname: `www.google.com` 
