@@ -36,3 +36,13 @@ end
 
 return MyLib
 ```
+
+Now we use this lib in our Luvit application, and roll some dice:
+
+``` lua
+--Some other file...
+
+--== Roll one 20 sided die.
+local mylib = require('mylib'):new( 1 )
+p( mylib:rollDice( 20 ) )
+```
