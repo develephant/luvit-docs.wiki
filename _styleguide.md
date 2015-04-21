@@ -1,6 +1,7 @@
 ##### :warning: Please enter "Edit" mode with this document to see the markup used.
 
 ---
+<TEMPLATE STARTS HERE>
 
 _**Load the LIB_NAME library:**_
 
