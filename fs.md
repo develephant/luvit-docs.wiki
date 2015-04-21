@@ -618,7 +618,7 @@ fs.writefileSync(path, data)
 
 # fs.WriteStream
 
-??
+:scream_cat:
 
 ## :new(path, options)
 
@@ -635,10 +635,10 @@ local ws = fs.WriteStream:new(path, options)
 
 Option | Description
 ------: | ----------
-`fd` | File handle
-`mode` | ??
-`flags` | ??
-`start` | ??
+`fd` | File descriptor
+`mode` | :scream_cat:
+`flags` | :scream_cat:
+`start` | :scream_cat:
 
 ---
 
@@ -722,7 +722,7 @@ local rs = fs.ReadStream:new(path, options)
 
 Option | Description
 ------: | ----------
-`fd` | File handle
+`fd` | File descriptor
 `mode` | :scream_cat: 
 `offset` | :scream_cat:
 `chunkSize` | :scream_cat:
