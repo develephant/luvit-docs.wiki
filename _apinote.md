@@ -15,4 +15,8 @@ Library | Description
 **[dns](dns)** | ??
 **[env](env)** | ??
 **[fs](fs)** | ??
-**(Http)** | ??
+**[Http](Http)** | ??
+**[Https](Https)** | ??
+**[json](json)** | ??
+**[math](math)** | ??
+**[net](net)** | ??
