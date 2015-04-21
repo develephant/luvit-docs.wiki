@@ -1,1 +1,1 @@
-**Luvit** Ver. 2.x Docs (unofficial) | :bird: [@develephant](http://www.twitter.com/develephant) | **Start rockin' out now with [Luvit.io](http://luvit.io)**. :guitar: 
+**Luvit** Ver. 2.x Docs (unofficial) | @develephant | **Start rockin' out now with [Luvit.io](http://luvit.io)**. :guitar: 
