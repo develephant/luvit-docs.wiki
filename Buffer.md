@@ -96,11 +96,40 @@ local data = myBuf:readInt16BE(1)
 
 ---
 
-**:readUInt32LE(offset)** | :scream_cat:
-**:readUInt32BE(offset)** | :scream_cat:
-**:readInt32LE(offset)** | :scream_cat:
-**:readInt32BE(offset)** | :scream_cat:
+## :readUInt32LE(offset)
+
+> Read from the buffer.
 
 ``` lua
-local b = myBuff:readInt16LE(0)
+local data = myBuf:readUInt32LE(3)
+```
+
+---
+
+## :readUInt32BE(offset)
+
+> Read from the buffer.
+
+``` lua
+local data = myBuf:readUInt32BE(3)
+```
+
+---
+
+## :readInt32LE(offset)
+
+> Read from the buffer.
+
+``` lua
+local data = myBuf:readInt32LE(3)
+```
+
+---
+
+## :readInt32BE(offset)
+
+> Read from the buffer.
+
+``` lua
+local data = myBuf:readInt32BE(3)
 ```
