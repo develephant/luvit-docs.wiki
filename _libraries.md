@@ -15,7 +15,7 @@ And save the file.  You can add anything you want to this file for initializatio
 
 > When building libraries it's important to remember to build towards Luvit's strength; which is it's non-blocking loop.  If you are sure to use the Luvit API then you should be pretty safe.  But remember, blocking is bad, so always be mindful of it when building your lib.
 
-Now, back to our library.  Open up the `main.lua` and add the following. We're going to build a quick "Application" [Emitter](Core#emitter) class. This is one the more used classes, so you'll see this idiom often:
+Now, back to our library.  Open up the `main.lua` and add the following. We're going to build a quick [Emitter](Core#emitter) class. This is one the more used classes, so you'll see this idiom often:
 
 ``` lua
 local MyLib = require('core').Emitter:extend()
