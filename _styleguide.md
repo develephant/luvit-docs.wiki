@@ -15,6 +15,7 @@ Please enter **edit** mode with this document to see the markup instructions.
 local code = "Lua"
 ```
 
+_You can add notes and special instructions here.  This is an area that will hold any tips or special treatment_
 
 
 
