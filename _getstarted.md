@@ -44,4 +44,4 @@ cd ..
 luvit app
 ```
 
-If everything worked you should see `Hello` printed out.
+If everything worked you should see `Hello` printed out.  You're ready to start building your next project.
