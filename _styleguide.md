@@ -19,6 +19,14 @@ _Special notes can go here if needed_
 local code = "Lua"
 ```
 
+### Properties
+
+Prop | Description
+----: | ----------
+propOne | A property called one.
+propTwo | A property called two.
+propN | A property called N.
+
 _You can add notes and special instructions here.  This is an area that will hold any tips or special treatment_
 
 #### Examples
