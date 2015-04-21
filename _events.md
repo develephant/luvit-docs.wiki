@@ -22,7 +22,7 @@ process:on('exit', function( code )
 end )
 ```
 
-## [signal]
+## ["signal"]
 
 > Listen for an OS signal.
 
