@@ -18,10 +18,21 @@ And save the file.  You can add anything you want to this file for initializatio
 Now, back to our library.  Open up the `main.lua` and add the following. We're going to build a quick "Application" [Emitter](Core#emitter) class. This is one the more used classes, so you'll see this idiom often:
 
 ``` lua
-local Application = require('core').Emitter:extend()
-function Application:initialization(...)
-  p( 'Application ready.' )
+local MyLib = require('core').Emitter:extend()
+function MyLib:initialization(...)
+  self.random = require('math').random
+  self.dice = 2
+
+  p( 'MyLib ready.' )
 end
 
-return Application:new()
+function MyLib:rollDice( sides )
+  local roll = 0
+  for d=1, self.dice do
+      roll = roll + self.random( 1, sides )
+  end
+  return roll
+end
+
+return MyLib:new()
 ```
