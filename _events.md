@@ -108,8 +108,8 @@ end )
 > Socket has closed.
 
 ``` lua
-socket:on('close', function( err )
-  p( err )
+socket:on('close', function()
+  p( 'closed' )
 end )
 ```
 
@@ -137,10 +137,10 @@ end )
 
 ## close
 
-> Socket has closed.
+> Server socket has closed.
 
 ``` lua
-server:on('close', function( err )
-  p( err )
+server:on('close', function()
+  p( 'closed' )
 end )
 ```
