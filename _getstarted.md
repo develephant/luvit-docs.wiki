@@ -44,4 +44,6 @@ cd ..
 luvit app
 ```
 
-If everything worked you should see `Hello` printed out.  Great success, time to get coding!
+If everything worked you should see `Hello` printed out.
+
+**_Great success, time to get coding!_**
