@@ -35,10 +35,15 @@ Prop | Description
 
 _You can add notes and special instructions here.  This is an area that will hold any tips or special treatment._ (optional)
 
-#### Other Stuff
+#### Extended Notes/Examples/Concepts
 
 ``` lua
 --More code examples or concepts. (optional)
+local t = {}
+function t.something()
+  p( 'I like tea' )
+end
+return t
 ```
 
 ---
