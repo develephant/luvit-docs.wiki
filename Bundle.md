@@ -69,6 +69,7 @@ p( paths_tbl )
 
 ``` lua
 local path = bundle.mainPath
+p( path )
 ```
 
 ---
