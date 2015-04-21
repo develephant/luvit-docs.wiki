@@ -27,12 +27,12 @@ end )
 > Listen for an OS signal.
 
 ``` lua
-process.on('sigint', function()
-  p( 'sigint' )
+process.on('SIGINT', function()
+  p( 'SIGTERM' )
 end )
 
-process.on('sigterm', function()
-  p( 'sigterm' )
+process.on('SIGTERM', function()
+  p( 'SIGTERM' )
 end )
 ```
 
