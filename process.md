@@ -1,10 +1,12 @@
 **_Load the Process library:_**
 
-**`local process = require('process')`**
+**`process`**
+
+**The `process` is a global property that can be accessed anywhere.**
 
 ## process
 
-> The running process meta. Global.
+> The running global process.
 
 ``` lua
 --> Get process ID
