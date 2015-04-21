@@ -137,14 +137,14 @@ local result, err = fs.unlinkSync('/some/path/to/file.txt')
 > Write to a file asynchronously.
 
 ``` lua
-fs.write(fd, nil, "Here is some data", function( err, written )
+fs.write(fd, nil, "Here is some data", function( err, fd )
   if not err then
-    p( written )
+    p( fd )
   end
 end)
 ```
 
-**Pass `nil` for the `offset` parameter to use the default setting.**
+**Pass `nil` for the `offset` parameter to use the default setting.** Notice that you receive the file descriptor back on success.  Enabling you to use it further if needed.
 
 ---
 
