@@ -2,6 +2,8 @@
 
 `local path = require('path')`
 
+_Missing `path.net` and `path.posix`_ :scream_cat: 
+
 ## :new(root, sep)
 
 > Create a new Path instance.
