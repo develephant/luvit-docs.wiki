@@ -644,7 +644,7 @@ fs.writefileSync(path, data)
 local options = {
   fd = fd
 }
-local ws = fs.WriteStream:new(path, options)
+local ws = fs.WriteStream:new('/assets/docs.txt', options)
 ```
 
 ### Options
@@ -695,7 +695,7 @@ ws:destroy()
 > Create a new WriteStreamSync instance.
 
 ``` lua
-local ws = fs.WriteStreamSync:new(path, options)
+local ws = fs.WriteStreamSync:new('/assets/docs.txt', { fd = fd })
 ```
 
 ## :open(callback)
