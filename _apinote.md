@@ -1,6 +1,6 @@
 ## API
 
-**The API is listed in the "Pages" sidebar on the right.**
+**The API is also listed in the "Pages" sidebar on the right.**
 
 ---
 
