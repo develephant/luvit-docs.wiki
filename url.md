@@ -7,6 +7,7 @@
 > Parse the URL path into a table with its different parts.
 
 ``` lua
+local url_str = 'http://www.google.com/search?color=blue'
 local parts_tbl = url.parse( url_str, true )
 p( parts_tbl )
 ```
