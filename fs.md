@@ -6,7 +6,7 @@ _The **"Sync"** versions of the methods wait for a result before continuing._
 
 ---
 
-## .open(path [, flags][, mode][, callback])
+## .open(path, flags, mode, callback)
 
 > Open a file asynchronously.
 
@@ -20,11 +20,12 @@ end )
 ```
 
 ##### Flags
-`r` - Read only.
-`w` - Write. Overwrites file.
-`a` - Append content to the file.
 
-
+Flag | Description
+---- | -----------
+`r` | Read only.
+`w` | Write. Clears file.
+`a` | Append content.
 
 ---
 
