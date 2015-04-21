@@ -46,16 +46,56 @@ local data = myBuf:readUInt8(2)
 
 ---
 
-####Buffer Read Methods
+## :readInt8(offset)
 
-Method | Description
------: | -----------
-**:readUInt8(offset)** | :scream_cat: 
-**:readInt8(offset)** | :scream_cat:
-**:readUInt16LE(offset)** | :scream_cat:
-**:readUInt16BE(offset)** | :scream_cat:
-**:readInt16LE(offset)** | :scream_cat:
-**:readInt16BE(offset)** | :scream_cat:
+> Read from the buffer.
+
+``` lua
+local data = myBuf:readInt8(2)
+```
+
+---
+
+## :readUInt16LE(offset)
+
+> Read from the buffer.
+
+``` lua
+local data = myBuf:readUInt16LE(1)
+```
+
+---
+
+## :readUInt16BE(offset)
+
+> Read from the buffer.
+
+``` lua
+local data = myBuf:readUInt16BE(1)
+```
+
+---
+
+## :readInt16LE(offset)
+
+> Read from the buffer.
+
+``` lua
+local data = myBuf:readInt16LE(1)
+```
+
+---
+
+## :readInt16BE(offset)
+
+> Read from the buffer.
+
+``` lua
+local data = myBuf:readInt16BE(1)
+```
+
+---
+
 **:readUInt32LE(offset)** | :scream_cat:
 **:readUInt32BE(offset)** | :scream_cat:
 **:readInt32LE(offset)** | :scream_cat:
