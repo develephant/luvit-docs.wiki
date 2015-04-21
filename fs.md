@@ -79,7 +79,7 @@ end
 
 ---
 
-## .read(fd [, size][, offset], callback])
+## .read(fd [, size][, offset], callback)
 
 > Read a file asynchronously.
 
