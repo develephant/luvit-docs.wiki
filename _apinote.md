@@ -9,3 +9,5 @@ Library | Description
 **[bit](bit)** | Bit operations lib.
 **[Buffer](Buffer)** | A simple to us buffer class.
 **[Bundle](Bundle)** | For working with the app Bundle.
+**[Childprocess](Childprocess)** | ??
+**[Codec](Codec)** | ??
