@@ -457,7 +457,9 @@ fs.fchmodSync(fd, mode)
 > Change file last access and modification times asynchronously.
 
 ``` lua
-fs.utime(path, atime, mtime, p)
+fs.utime(path, 12343234, 76545385, function( err, msg)
+  p( err, msg )
+end )
 ```
 
 ---
@@ -467,7 +469,7 @@ fs.utime(path, atime, mtime, p)
 > Change file last access and modification times.
 
 ``` lua
-fs.utimeSync(path, atime, mtime)
+local msg, err = fs.utimeSync(path, 12343234, 76545385)
 ```
 
 ---
@@ -477,7 +479,9 @@ fs.utimeSync(path, atime, mtime)
 > Change file last access and modification times asynchronously.
 
 ``` lua
-fs.futime(fd, atime, mtime, p)
+fs.futime(fd, 12343234, 76545385, function( err, msg)
+  p( err, msg )
+end )
 ```
 
 ---
@@ -487,7 +491,7 @@ fs.futime(fd, atime, mtime, p)
 > Change file last access and modification times.
 
 ``` lua
-fs.futimeSync(fd, atime, mtime)
+local res, err = fs.futimeSync(fd, 12343234, 76545385)
 ```
 
 ---
