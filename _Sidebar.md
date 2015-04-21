@@ -2,20 +2,19 @@
 
 **[Quick Start](_project)**
 
-**[API](_api)**
-
 ---
+
+**[API](_api)**
 
 **[Dependencies](_lit)**
 
 **[Libraries](_libraries)**
 
-
 ---
 
-**[HTTP Server](_httpserver)**
+[HTTP Server](_httpserver)
 
-**[TCP Client/Server](_tcpserver)**
+[TCP Client/Server](_tcpserver)
 
 ---
 
