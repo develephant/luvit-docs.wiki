@@ -291,8 +291,14 @@ local dir_arr, err = fs.readdirSync('/home/luvin/app')
 > Scan a directory asynchronously.
 
 ``` lua
-fs.scandir('/some/path/to/folder', function( err, msg )
-  p( err, msg )
+fs.scandir('/some/path/to/folder', function( err, iterator )
+  if not err then
+    while true do
+      local item = iterator()
+      if item == nil then break end
+      p( item )
+    end
+  end
 end)
 ```
 
@@ -303,7 +309,7 @@ end)
 > Scan a directory.
 
 ``` lua
-local msg, err = fs.scandirSync('/some/path/to/folder')
+local iterator, err = fs.scandirSync('/some/path/to/folder')
 ```
 
 ---
