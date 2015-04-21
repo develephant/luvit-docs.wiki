@@ -4,7 +4,7 @@
 
 ## .wrapEmitter(emitter)
 
-> ??
+> :scream_cat:
 
 ``` lua
 local read, write = codec.wrapEmitter(emitter)
@@ -14,7 +14,7 @@ local read, write = codec.wrapEmitter(emitter)
 
 ## .wrapStream(socket)
 
-> ??
+> :scream_cat:
 
 ``` lua
 local read, write = codec.wrapSteam(socket)
@@ -24,7 +24,7 @@ local read, write = codec.wrapSteam(socket)
 
 ## .chain(...)
 
-> ??
+> :scream_cat:
 
 ``` lua
 codec.chain(...)
