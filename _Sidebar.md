@@ -16,4 +16,4 @@
 
 [TODO](_TODO)
 
-[Style Guide](_styleguide)
+[Doc Style Guide](_styleguide)
