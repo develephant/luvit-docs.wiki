@@ -14,3 +14,5 @@ Library | Description
 **[Core](Core)** | ??
 **[dns](dns)** | ??
 **[env](env)** | ??
+**[fs](fs)** | ??
+**(Http)** | ??
