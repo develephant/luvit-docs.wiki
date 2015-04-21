@@ -1,6 +1,6 @@
-**_Load the String module._**
+**_Load the String library:_**
 
-`local string = require('string')`
+**`local string = require('string')`**
 
 > Luvit uses the standard Lua `string` library **plus a few more injected methods, see below**.
 
