@@ -205,7 +205,9 @@ local msg, err = fs.rmdir('/some/path/to/file.txt')
 > Read a directory asynchronously.
 
 ``` lua
-local dir = fs.readdir(path, p)
+fs.readdir('/some/path/to/file.txt', function( err, data )
+  p( err, msg )
+end )
 ```
 
 ---
@@ -215,7 +217,7 @@ local dir = fs.readdir(path, p)
 > Read a directory.
 
 ``` lua
-local dir = fs.readdirSync(path)
+local data, err = fs.readdirSync('/some/path/to/file.txt')
 ```
 
 ---
@@ -225,7 +227,9 @@ local dir = fs.readdirSync(path)
 > Scan a directory asynchronously.
 
 ``` lua
-local dir = fs.scandir(path, p)
+fs.scandir('/some/path/to/file.txt', function( err, msg )
+  p( err, msg )
+end)
 ```
 
 ---
@@ -235,7 +239,7 @@ local dir = fs.scandir(path, p)
 > Scan a directory.
 
 ``` lua
-local dir = fs.scandirSync(path)
+local msg, err = fs.scandirSync('/some/path/to/file.txt')
 ```
 
 ---
@@ -245,7 +249,11 @@ local dir = fs.scandirSync(path)
 > Get file status asynchronously.
 
 ``` lua
-local status = fs.stat(path, p)
+fs.stat('/some/path/to/file.txt', function( err, msg ) 
+  p( err, msg )
+end )
+
+
 ```
 
 ---
@@ -255,7 +263,7 @@ local status = fs.stat(path, p)
 > Get file status.
 
 ``` lua
-local status = fs.statSync(path)
+local status, err = fs.statSync('/some/path/to/file.txt')
 ```
 
 ---
@@ -265,7 +273,9 @@ local status = fs.statSync(path)
 > Get file status asynchronously.
 
 ``` lua
-local status = fs.fstat(fd, p)
+fs.fstat(fd, function( err, msg ) 
+  p( err, msg )
+end)
 ```
 
 ---
@@ -275,7 +285,7 @@ local status = fs.fstat(fd, p)
 > Get file status.
 
 ``` lua
-local status = fs.fstatSync(fd)
+local status, err = fs.fstatSync(fd)
 ```
 
 ---
@@ -285,7 +295,9 @@ local status = fs.fstatSync(fd)
 > Get file status asynchronously.
 
 ``` lua
-local status = fs.lstat(path, p)
+fs.lstat('/some/path/to/file.txt', function( err, status )
+  p( err, status )
+end)
 ```
 
 ---
@@ -295,7 +307,7 @@ local status = fs.lstat(path, p)
 > Get file status.
 
 ``` lua
-local status = fs.lstatSync(path)
+local status, err = fs.lstatSync('/some/path/to/file.txt')
 ```
 
 ---
@@ -305,7 +317,9 @@ local status = fs.lstatSync(path)
 > Rename or move a file asynchronously.
 
 ``` lua
-fs.rename(path, newPath, p)
+fs.rename('/some/path/file.txt', '/some/path/info.txt', function( err, msg ) 
+  p( err, msg )
+end)
 ```
 
 ---
@@ -315,7 +329,7 @@ fs.rename(path, newPath, p)
 > Rename or move a file.
 
 ``` lua
-fs.renameSync(path, newPath)
+local msg, err = fs.renameSync('/some/path/file.txt', '/some/path/info.txt')
 ```
 
 ---
@@ -325,7 +339,9 @@ fs.renameSync(path, newPath)
 > Sync a file asynchronously.
 
 ``` lua
-fs.fsync(fd, p)
+fs.fsync(fd, function( err, msg )
+  p( err, msg )
+end )
 ```
 
 ---
@@ -335,7 +351,7 @@ fs.fsync(fd, p)
 > Sync a file.
 
 ``` lua
-fs.fsyncSync(fd)
+local msg, err = fs.fsyncSync(fd)
 ```
 
 ---
@@ -345,7 +361,9 @@ fs.fsyncSync(fd)
 > Synchronize a file's in-core state with storage device asynchronously.
 
 ``` lua
-fs.fdatasync(fd, p)
+fs.fdatasync(fd, function( err, msg )
+  p( err, msg )
+end)
 ```
 
 ---
@@ -355,7 +373,7 @@ fs.fdatasync(fd, p)
 > Synchronize a file's in-core state with storage device.
 
 ``` lua
-fs.fdatasyncSync(fd)
+local msg, err = fs.fdatasyncSync(fd)
 ```
 
 ---
@@ -365,7 +383,9 @@ fs.fdatasyncSync(fd)
 > Truncate a file asynchronously.
 
 ``` lua
-fs.ftruncate(fd, offset, p)
+fs.ftruncate(fd, offset, function( err, msg )
+  p( err, msg )
+end)
 ```
 
 ---
@@ -375,7 +395,7 @@ fs.ftruncate(fd, offset, p)
 > Truncate a file.
 
 ``` lua
-fs.ftruncateSync(fd, offset)
+local msg, err = fs.ftruncateSync(fd, 0)
 ```
 
 ---
@@ -385,7 +405,9 @@ fs.ftruncateSync(fd, offset)
 > Transfer data between file descriptors asynchronously.
 
 ``` lua
-fs.sendfile(outFd, inFd, offset, length, p)
+fs.sendfile(outFd, inFd, offset, length, function( err, msg ) 
+  p( err, msg )
+end )
 ```
 
 ---
@@ -395,7 +417,7 @@ fs.sendfile(outFd, inFd, offset, length, p)
 > Transfer data between file descriptors.
 
 ``` lua
-fs.sendfileSync(outFd, inFd, offset, length)
+local msg, err = fs.sendfileSync(outFd, inFd, offset, length)
 ```
 
 ---
