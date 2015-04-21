@@ -2,8 +2,6 @@
 
 [[ https://raw.githubusercontent.com/develephant/luvit-docs/master/img/logo-white.png | height = 100px ]]
 
-##### The API is listed in the "Pages" sidebar on the right.
-
 _Hello, friend of **Luvit**!_
 
 _This documentation has been gathered via examples, test files, source files, object dumps, and personal experimentation. The goal is to present it in an accessible way to new users of **Luvit**; by using simple examples within a solid context._
