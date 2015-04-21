@@ -10,7 +10,7 @@ _**Load the LIB_NAME library:**_
 
 _Special notes can go here if needed._ (optional)
 
-<Optional args go in brackets>
+<Start of method section. Optional args go in brackets>
 ## .methodName(args,[optional_args])
 
 > A short description of what the method does.
