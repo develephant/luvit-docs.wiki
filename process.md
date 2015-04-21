@@ -1,6 +1,6 @@
-**_Load the Process module._**
+**_Load the Process library:_**
 
-`local process = require('process')`
+**`local process = require('process')`**
 
 ## process
 
