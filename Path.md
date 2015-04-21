@@ -2,7 +2,7 @@
 
 **`local path = require('path')`**
 
-:scream_cat: _Missing `path.net` and `path.posix`_  
+:scream_cat: Missing `path.net` and `path.posix` 
 
 ## :new(root, sep)
 
