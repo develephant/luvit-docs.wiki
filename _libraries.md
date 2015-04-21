@@ -19,9 +19,9 @@ Now, back to our library.  Open up the `main.lua` and add the following. We're g
 
 ``` lua
 local MyLib = require('core').Emitter:extend()
-function MyLib:initialization(...)
+function MyLib:initialization( dice_cnt )
   self.random = require('math').random
-  self.dice = 2
+  self.dice = dice_cnt or 2
 
   p( 'MyLib ready.' )
 end
@@ -34,5 +34,5 @@ function MyLib:rollDice( sides )
   return roll
 end
 
-return MyLib:new()
+return MyLib
 ```
