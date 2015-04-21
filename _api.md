@@ -1,5 +1,3 @@
-## API
-
 :bulb: **The API is also listed in the "Pages" sidebar on the right.**
 
 ---
