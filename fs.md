@@ -729,9 +729,9 @@ ws:destroy()
 ``` lua
 local options = {
   fd = fd,
-  offset = 256
+  offset = 0
 }
-local rs = fs.ReadStream:new(path, options)
+local rs = fs.createReadStream:new('/assets/docs.txt', options)
 ```
 
 ### Options
@@ -748,10 +748,14 @@ Option | Description
 
 ## :open(callback)
 
-> Open a new ReadStream instance.
+> Open the ReadStream instance.
 
 ``` lua
-local rs = fs.ReadStream:open(callback)
+rs:open(function( err )
+  if not err then
+    p( 'stream is open' )
+  end
+end)
 ```
 
 ---
