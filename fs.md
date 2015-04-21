@@ -101,7 +101,9 @@ fs.unlinkSync(path)
 > Write to a file asynchronously.
 
 ``` lua
-fs.write(fd, offset, data, p)
+fs.write(fd, 0, "Here is some data", function( err, written )
+  p( written )
+end)
 ```
 
 ---
