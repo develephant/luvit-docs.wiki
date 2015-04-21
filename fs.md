@@ -194,10 +194,12 @@ end
 > Create a new directory asynchronously.  Creating any other folders needed.
 
 ``` lua
-fs.mkdirp('/home/super/jelly','0644', function( err, msg )
+fs.mkdirp('/home/super/jelly', nil, function( err, msg )
   p( err, msg )
 end )
 ```
+
+**Pass `nil` for the`mode` parameter to use the default setting.**
 
 ---
 
