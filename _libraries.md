@@ -19,17 +19,15 @@ Now, back to our library.  Open up the `main.lua` and add the following. We're g
 
 ``` lua
 local MyLib = require('core').Emitter:extend()
-function MyLib:initialization( dice_cnt )
+function MyLib:initialization()
   self.random = require('math').random
-  self.dice = dice_cnt or 2
-
   p( 'MyLib ready.' )
 end
 
-function MyLib:rollDice( sides )
+function MyLib:rollDice( amount, sides )
   local roll = 0
-  for d=1, self.dice do
-      roll = roll + self.random( 1, sides )
+  for d=1, amount do
+      roll = roll + self.random(1, sides )
   end
   return roll
 end
@@ -43,8 +41,8 @@ Now we can use and distribute this library in our (and others) Luvit application
 --Some other file...
 
 --== Roll one 20 sided die.
-local mylib = require('mylib'):new( 1 )
-p( mylib:rollDice( 20 ) )
+local mylib = require('mylib'):new()
+p( mylib:rollDice( 1, 20 ) )
 ```
 
 ---
