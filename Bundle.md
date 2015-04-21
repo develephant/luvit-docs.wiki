@@ -7,7 +7,7 @@
 > Load metadata about a file in the bundle.
 
 ``` lua
-local meta = bundle.stat(path)
+local status = bundle.stat(path)
 
 ```
 
