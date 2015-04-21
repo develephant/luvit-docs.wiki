@@ -4,7 +4,7 @@
 
 ---
 
-Library | Description
+| Library | Description |
 ------- | -----------
 **[bit](bit)** | Bit operations lib.
 **[Buffer](Buffer)** | A simple to us buffer class.
