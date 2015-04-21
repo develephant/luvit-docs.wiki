@@ -10,6 +10,11 @@ _Note the `.bundle` on the end of the `require`._
 
 ``` lua
 local status = bundle.stat(path)
+if status then
+  if status.type == 'file' then
+    p( 'The file is ' .. status.size .. ' bytes.' )
+  end
+end
 
 ```
 
