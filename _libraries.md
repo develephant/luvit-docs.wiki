@@ -7,7 +7,7 @@ mylib
     main.lua
 ```
 
-In the init.lua enter the following:
+In the `init.lua` enter the following:
 
 `return require('./libs/main)`
 
