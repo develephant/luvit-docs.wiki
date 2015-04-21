@@ -1,6 +1,6 @@
-**_Load the HTTP module._**
+**_Load the HTTP library:_**
 
-`local http = require('http')`
+**`local http = require('http')`**
 
 ## .createServer(handler)
 
