@@ -36,6 +36,7 @@ process.kill(123)
 ```
 
 Default `signal` is 'sigterm'.
+
 ---
 
 ## .on(name, callback)
