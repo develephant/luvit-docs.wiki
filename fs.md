@@ -42,6 +42,8 @@ if not err then
 end
 ```
 
+You can pass `nil` for both the `flag` and `mode` parameters to use the defaults.
+
 Flags | Description
 ---- | -----------
 `r` | Read only.
