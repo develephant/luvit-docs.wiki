@@ -2,7 +2,7 @@
 
 `local fs = require('fs')`
 
-## .open(path, flags, mode, callback)
+## .open(, mode, callback)
 
 > Open a file asynchronously. Returns a file descriptor.
 
@@ -17,7 +17,7 @@ local fd = fs.open(path, flags, mode, p)
 > Open a file. Returns a file descriptor.
 
 ``` lua
-local fd = fs.openSync(path, flags, mode)
+local fd = fs.openSync('/some/path/to/file.txt, 'r', mode)
 ```
 
 ---
