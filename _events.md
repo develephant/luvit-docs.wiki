@@ -24,7 +24,7 @@ end )
 
 ### ['signal']
 
-> Listen for an OS signal.
+> Listen for a signal from the operating system.
 
 ``` lua
 process:on('sigint', function()
