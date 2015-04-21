@@ -1,3 +1,3 @@
 ## API
 
-**The API can be found in the "Pages" list on the right.**
+**The API is listed in the "Pages" sidebar on the right.**
