@@ -28,7 +28,7 @@ end )
 
 ``` lua
 process:on('sigint', function()
-  p( 'SIGTERM' )
+  p( 'SIGINT' )
 end )
 
 process:on('sigterm', function()
