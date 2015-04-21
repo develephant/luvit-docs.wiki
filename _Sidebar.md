@@ -6,4 +6,6 @@
 
 [TCP server](_tcpserver)
 
+[REST server](_restserver)
+
 [TODO](_TODO)
