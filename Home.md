@@ -8,7 +8,7 @@ _Hello, friend of **Luvit**!_
 
 _This documentation has been gathered via examples, tests, source files, object dumps, and personal experience. The goal is to present it in an accessible way to new users of **Luvit**; by using simple examples within a solid context._
 
-_It's a work in progress. Lots of details are missing still, like proper return values, marking optional parameters, events, examples, etc.  Pitch in if you know something that's not there or incorrectly documented._
+_It's a work in progress. Lots of details are missing still, like return values, marking optional parameters, events, examples, etc.  Pitch in if you know something that's not there or incorrectly documented._
 
 --dev
 
