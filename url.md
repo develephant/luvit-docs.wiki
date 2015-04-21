@@ -7,8 +7,8 @@
 > Parse the URL path into a table with its different parts.
 
 ``` lua
-local url_parts_tbl = url.parse( url_str, true )
-p( url_parts_tbl.path )
+local parts_tbl = url.parse( url_str, true )
+p( parts_tbl )
 ```
 
 By passing `true` to the optional `parseQueryString` argument, the query string will be converted into a table of parts, making it simple to access parts of the query string.
