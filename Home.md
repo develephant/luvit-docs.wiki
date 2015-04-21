@@ -6,7 +6,7 @@ _Hello, friend of **Luvit**!_
 
 _This documentation has been gathered via examples, test files, source files, object dumps, and personal experimentation. The goal is to present it in an accessible way to new users of **Luvit**; by using simple examples within a solid context._
 
-_It's a work in progress. Lots of details are missing still, like return values, marking optional parameters, events, examples, etc.  Pitch in if you know something is missing or incorrectly documented._
+_It's a work in progress. Lots of details are missing still, like return values, marking optional parameters, events, examples, etc.  Pitch in if you know something is missing or incorrectly documented. It's been said "No, or bad documentation is considered a bug."_
 
 --dev :elephant: 
 
