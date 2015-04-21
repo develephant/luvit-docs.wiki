@@ -2,12 +2,12 @@
 
 [Project Layout](_project)
 
-[HTTP server](_httpserver)
+[HTTP Server](_httpserver)
 
-[TCP server](_tcpserver)
+[TCP Server](_tcpserver)
 
-[UDP server](_updserver)
+[UDP Server](_updserver)
 
-[REST server](_restserver)
+[REST Server](_restserver)
 
 [TODO](_TODO)
