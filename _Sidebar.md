@@ -2,7 +2,7 @@
 
 **[Getting Set Up](_getstarted)**
 
-**[Quick Start](_project)**
+**[Quick Start App](_project)**
 
 ---
 
