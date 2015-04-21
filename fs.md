@@ -19,7 +19,7 @@ fs.open('/some/path/to/file.txt', 'w', nil, function( err, fd )
 end )
 ```
 
-**`callback` is required. You can pass `nil` for both the `flag` and `mode` parameters to use the defaults.  The defaults are `r` for `flag` and '0644' for `mode`.**
+**`callback` is required.** You can pass `nil` for both the `flag` and `mode` parameters to use the defaults.  The defaults are `r` for `flag` and '0644' for `mode`.
 
 Flags | Description
 ---- | -----------
