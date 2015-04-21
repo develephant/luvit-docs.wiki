@@ -1,5 +1,3 @@
-## Thanks for contributing!
-
 ##### :warning: Please enter "Edit" mode with this document to see the markup instructions.
 
 ---
