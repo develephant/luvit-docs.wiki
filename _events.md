@@ -72,3 +72,45 @@ SIGABRT | ??
 SIGCONT | ??
 
 #Sockets
+
+## data
+
+> Incoming data on the socket.
+
+``` lua
+socket:on('data', function( data )
+  p( data )
+end )
+
+
+```
+
+## error
+
+> An error has occurred on the socket.
+
+``` lua
+socket:on('error', function( err )
+  p( err )
+end )
+```
+
+## timeout
+
+> Socket has timed out.
+
+``` lua
+socket:on('timeout', function( err )
+  p( err )
+end )
+```
+
+## close
+
+> Socket has closed.
+
+``` lua
+socket:on('close', function( err )
+  p( err )
+end )
+```
