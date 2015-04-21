@@ -38,4 +38,5 @@ end)
 timer.clearInterval(handle)
 ```
 
+_You can get a handle when you use `setInterval` or `setTimeout`.  See above._
 ---
