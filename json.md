@@ -1,6 +1,6 @@
-**_Load the JSON module._**
+**_Load the JSON library:_**
 
-`local json = require('json')`
+**`local json = require('json')`**
 
 ## .stringify(value, state)
 
