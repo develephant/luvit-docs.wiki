@@ -8,7 +8,7 @@ _This documentation has been gathered via examples, test files, source files, ob
 
 _It's a work in progress. Lots of details are missing still, like return values, marking optional parameters, events, examples, etc.  Pitch in if you know something is missing or incorrectly documented._
 
---dev
+--dev :elephant: 
 
 ---
 
