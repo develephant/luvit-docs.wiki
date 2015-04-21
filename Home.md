@@ -1,6 +1,6 @@
 ## Documentation for Luvit 2.x. (unofficial)
 
-[[ http://www.sheawong.com/wp-content/uploads/2013/08/keephatin.gif | height = 100px ]]
+[[ https://raw.githubusercontent.com/develephant/luvit-docs/master/img/logo-white.svg | height = 100px ]]
 
 #### The API is listed in the "Pages" sidebar on the right.
 
