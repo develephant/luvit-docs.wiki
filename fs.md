@@ -165,8 +165,10 @@ local fd, err = fs.writeSync(fd, nil, "A happy message.")
 > Create a new directory asynchronously.
 
 ``` lua
-fs.mkdir('libs', '0644', function( err, msg )
-  p( err, msg )
+fs.mkdir('/home/user/libs', '0644', function( err, result )
+  if not err then
+    p( 'directory created' )
+  end
 end)
 ```
 
@@ -177,7 +179,10 @@ end)
 > Create a new directory.
 
 ``` lua
-local msg, err = fs.mkdir('deps')
+local result, err = fs.mkdir('home/user/deps')
+if not err then
+  p( 'directory created' )
+end
 ```
 
 ---
