@@ -1,4 +1,4 @@
-**_Load the Buffer module._**
+**_Load the Buffer library:_**
 
 **`local Buffer = require('buffer')`**
 
