@@ -129,9 +129,9 @@ end)
 
 ---
 
-## :emit(name, ...)
+## :emit(name [, ...])
 
-> Emit an event from the emitter.
+> Emit an event, with optional data.
 
 ``` lua
 myInstance:emit('data', {username="Jim"})
@@ -195,7 +195,7 @@ local listen_count = myInstance:listenerCount('data')
 
 ## :missingHandlerType(name, ...)
 
-> Handle defaults. ??
+> :scream_cat: 
 
 ``` lua
 myInstance:missingHandlerType(name, ...)
