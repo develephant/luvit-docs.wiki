@@ -2,7 +2,7 @@
 
 **`local url = require('url')`**
 
-## .parse(url, parseQueryString)
+## .parse(url [, parseQueryString])
 
 > Parse the URL path into a table with its different parts.
 
