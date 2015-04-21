@@ -47,6 +47,10 @@ return t
 
 ---
 
+< TEMPLATE ENDS HERE >
+
+< Repeat the method section as needed. >
+
 
 
 
