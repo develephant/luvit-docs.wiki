@@ -14,6 +14,6 @@ _It's a work in progress. Lots of details are missing still, like proper return 
 
 ---
 
-**If you have the unfortunate pleasure of spying scream cat :scream_cat:, it's a section or detail that I'm unable to document, due to not understanding the inner workings.**
+**If you have the unfortunate pleasure of spying scream cat :scream_cat:, it's a section or detail that I'm unable to document, due to my lack of knowledge on the subject.**
 
 :memo: **Please feel free to contribute! Learn more about [Luvit.io](http://luvit.io) at the main site.**
