@@ -6,6 +6,8 @@
 
 [Libraries](_libraries)
 
+[API](_apinote)
+
 [HTTP Server](_httpserver)
 
 [TCP Server](_tcpserver)
