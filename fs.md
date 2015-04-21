@@ -99,7 +99,7 @@ fs.unlink('/some/path/to/file.txt', function( err, result )
 end)
 ```
 
-**The result will be "truthy" if the unlink was successful.**
+**The `result` will be "truthy" if the unlink was successful.**
 
 ---
 
@@ -108,10 +108,10 @@ end)
 > Delete a file.
 
 ``` lua
-local msg, err = fs.unlinkSync('/some/path/to/file.txt')
+local result, err = fs.unlinkSync('/some/path/to/file.txt')
 ```
 
-**The result will be "truthy" if the unlink was successful.**
+**The `result` will be "truthy" if the unlink was successful.**
 
 ---
 
