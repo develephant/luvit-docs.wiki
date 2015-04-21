@@ -255,7 +255,7 @@ end )
 > Remove a directory.
 
 ``` lua
-local success, err = fs.rmdir('/some/path/to/file.txt')
+local success, err = fs.rmdirSync('/some/path/to/folder')
 ```
 
 ---
