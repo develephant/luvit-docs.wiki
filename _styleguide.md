@@ -8,7 +8,7 @@ _**Load the library:**_
 
 **`local lib = require('lib')`**
 
-_Special notes can go here if needed._
+_Special notes can go here if needed._ (optional)
 
 ## .methodName(args)
 
