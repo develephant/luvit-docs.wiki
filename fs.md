@@ -8,7 +8,7 @@ _The **"Sync"** versions of the methods wait for a result before continuing._
 
 ## .open(path [, flags][, mode][, callback])
 
-> Open a file asynchronously. Returns a file descriptor.
+> Open a file asynchronously.
 
 ``` lua
 fs.open('/some/path/to/file.txt', 'w', '0644', function( err, fd )
@@ -25,7 +25,12 @@ end )
 > Open a file. Returns a file descriptor.
 
 ``` lua
-local fd, err = fs.openSync('/some/path/to/file.txt')
+--== Open the file in 'read' mode.
+local fd, err = fs.openSync('/some/path/to/file.txt', 'r')
+if not err then
+  --A file descriptor has been found and opened.
+ p( fd )
+end
 ```
 
 ---
