@@ -33,7 +33,10 @@ Key | Description
 > Read a directory. Returns a list of filenames in the directory.
 
 ``` lua
-local dir_arr = bundle.readdir(path)
+local file_arr = bundle.readdir(path)
+for f=1, #file_arr do
+  p( 'file: ' .. file_arr[f] )
+end
 ```
 
 ---
