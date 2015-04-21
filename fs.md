@@ -120,7 +120,7 @@ fs.writeSync(fd, 0, "A happy message.")
 
 ---
 
-## .mkdir(path, mode, callback)
+## .mkdir(path [, mode], callback)
 
 > Create a new directory asynchronously.
 
@@ -132,12 +132,12 @@ end)
 
 ---
 
-## .mkdirSync(path, mode)
+## .mkdirSync(path [, mode])
 
 > Create a new directory.
 
 ``` lua
-fs.mkdir(path, mode)
+fs.mkdir('deps')
 ```
 
 ---
