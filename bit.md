@@ -1,6 +1,6 @@
 **_Load the Bit module._**
 
-`local bit = require('bit')`
+**`local bit = require('bit')`**
 
 > Luvit uses the LuaJIT `bitop` library.
 
