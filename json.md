@@ -21,3 +21,14 @@ local json_str = json.stringify( tbl )
 local json_str = '{ "username": "Groucho" }'
 local tbl = json.parse( json_str )
 ```
+
+---
+
+## .null
+
+> A null property type for JSON encoding.
+
+``` lua
+local tbl = { user = "Jane", is_working = json.null }
+local json_str = json.stringify( tbl )
+```
