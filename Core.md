@@ -1,6 +1,6 @@
-**_Load the Core module._**
+**_Load the Core library:_**
 
-`local core = require('core')`
+**`local core = require('core')`**
 
 ## .instanceof(object, Class)
 
