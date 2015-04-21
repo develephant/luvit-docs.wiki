@@ -4,7 +4,9 @@ Please enter **edit** mode with this document to see the markup instructions.
 
 ---
 
-### Library document markdown
+_**Load the library:**_
+
+`local lib = require('lib')
 
 ## .methodName(args)
 
