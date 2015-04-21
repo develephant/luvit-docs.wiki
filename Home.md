@@ -8,7 +8,9 @@ _Hello, friend of **Luvit**!_
 
 _This documentation has been gathered via examples, tests, source files, object dumps, and personal experience._
 
-_It's a work in progress. Lots of details are missing still, like proper return values, marking optional parameters, some events, etc.  Pitch in if you know something that's not there or incorrectly documented.  Eventually it will all get filled in with the proper information._
+_It's a work in progress. Lots of details are missing still, like proper return values, marking optional parameters, some events, etc._
+
+_Pitch in if you know something that's not there or incorrectly documented.  Eventually it will all get filled in with the proper information._
 
 --dev
 
