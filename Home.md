@@ -2,7 +2,7 @@
 
 **Please feel free to contribute!**
 
-#### The API is listed in the **Pages** sidebar.
+#### The API is listed in the "Pages" sidebar on the right.
 
 _The docs are use at your own risk, and have been gathered via examples, tests, source files, object dumps, and personal experience._
 
