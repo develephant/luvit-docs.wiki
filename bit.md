@@ -1,4 +1,4 @@
-**_Load the Bit module._**
+**_Load the Bit library:_**
 
 **`local bit = require('bit')`**
 
