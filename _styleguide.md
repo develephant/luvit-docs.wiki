@@ -8,7 +8,7 @@ _**Load the library:**_
 
 **`local lib = require('lib')`**
 
-_Special notes can go here if needed_
+_Special notes can go here if needed._
 
 ## .methodName(args)
 
@@ -29,12 +29,12 @@ Prop | Description
 `propTwo` | A property called two.
 `propN` | A property called N.
 
-_You can add notes and special instructions here.  This is an area that will hold any tips or special treatment_
+_You can add notes and special instructions here.  This is an area that will hold any tips or special treatment._ (optional)
 
 #### Examples
 
 ``` lua
---More code examples or concepts.
+--More code examples or concepts. (optional)
 ```
 
 ---
