@@ -11,6 +11,8 @@ local url_parts_tbl = url.parse( url_str )
 p( url_parts_tbl.path )
 ```
 
+By passing `true` to the optional `parseQueryString` argument, the query string will be converted into a table of parts, making it simple to access parts of the query string.
+
 ---
 
 #### URL Parts
