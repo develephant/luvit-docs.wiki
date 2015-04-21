@@ -37,7 +37,7 @@ end
 return MyLib
 ```
 
-Now we use this lib in our (and others) Luvit application, and roll some dice:
+Now we use this lib in our (and others) Luvit applications, and roll some dice:
 
 ``` lua
 --Some other file...
