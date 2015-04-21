@@ -2,6 +2,8 @@
 
 **Please feel free to contribute!**
 
+#### The API is listed in the **Pages** sidebar.
+
 _The docs are use at your own risk, and have been gathered via examples, tests, source files, object dumps, and personal experience._
 
 _The whole project is a work in progress, so expect more detail over time._
