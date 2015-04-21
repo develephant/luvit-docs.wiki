@@ -1,4 +1,4 @@
-## Documentation for Luvit 2 (unofficial).
+## Documentation for Luvit 2.x.
 
 #### The API is listed in the "Pages" sidebar on the right.
 
