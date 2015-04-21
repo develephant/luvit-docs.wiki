@@ -98,7 +98,8 @@ end)
 > Read a file.
 
 ``` lua
-local read, err = fs.readSync(fd)
+local res, err = fs.readSync(fd)
+p( res )
 ```
 
 ---
