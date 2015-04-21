@@ -6,7 +6,7 @@ Please enter **edit** mode with this document to see the markup instructions.
 
 _**Load the library:**_
 
-`local lib = require('lib')
+`local lib = require('lib')`
 
 ## .methodName(args)
 
