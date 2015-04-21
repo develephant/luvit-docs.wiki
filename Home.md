@@ -1,4 +1,4 @@
-## Unofficial documentation for Luvit 2.
+## Documentation for Luvit 2 (unofficial).
 
 **Please feel free to contribute!**
 
