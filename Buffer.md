@@ -1,6 +1,8 @@
 **_Load the Buffer library:_**
 
-**`local Buffer = require('buffer')`**
+**`local Buffer = require('buffer').Buffer`**
+
+_Note the `.Buffer` on the `require`._
 
 ## :new(length)
 
