@@ -312,6 +312,8 @@ end)
 local iterator, err = fs.scandirSync('/some/path/to/folder')
 ```
 
+See **scandir** above for example output from the iterator.
+
 ---
 
 ## .stat(path, callback)
