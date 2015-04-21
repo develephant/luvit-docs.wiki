@@ -156,7 +156,7 @@ end)
 local fd, err = fs.writeSync(fd, nil, "A happy message.")
 ```
 
-Notice that you receive the file descriptor back on success.  Enabling you to use it further if needed.
+**Pass `nil` for the `offset` parameter to use the default setting.** Notice that you receive the file descriptor back on success.  Enabling you to use it further if needed.
 
 ---
 
