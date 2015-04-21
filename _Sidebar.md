@@ -1,4 +1,4 @@
-##### Luvit 2 Docs
+##### Luvit 2.x Docs
 
 **[Getting Set Up](_getstarted)**
 
