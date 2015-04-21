@@ -42,6 +42,12 @@ if not err then
 end
 ```
 
+Flags | Description
+---- | -----------
+`r` | Read only.
+`w` | Write. Clears file.
+`a` | Append content.
+
 ---
 
 ## .close(fd, callback)
