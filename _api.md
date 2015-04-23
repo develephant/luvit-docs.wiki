@@ -5,7 +5,7 @@
 | Name | Description |
 -------: | -----------
 **[bit](bit)** | Bit operations lib.
-**[buffer](buffer)** | A simple to us buffer class.
+**[buffer](buffer)** | A Buffer class.
 **[Bundle](Bundle)** | For working with the app Bundle.
 **[childprocess](Childprocess)** | Creating child processes.
 **[Codec](Codec)** | :scream_cat: 
