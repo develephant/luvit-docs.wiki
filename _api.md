@@ -22,10 +22,10 @@
 **[path](Path)** | :scream_cat: 
 **[process](process)** | The Application process.
 **[querystring](querystring)** | For working with query strings.
-**[stream](Stream)** | :scream_cat: 
+**[stream](stream)** | :scream_cat: 
 **[string](string)** | The string library.
 **[table](table)** | The table library.
-**[timers](Timer)** | Create interval and one-shot timers.
+**[timers](timers)** | Create interval and one-shot timers.
 **[tls](tls)** | :scream_cat: 
 **[udp](udp)** | Networking with UDP (dgram).
 **[url](url)** | URL parser.
