@@ -14,19 +14,19 @@
 **[env](env)** | Application environment.
 **[fs](fs)** | For working with the File System.
 **[http](Http)** | Create HTTP servers and clients.
-**[https](Https)** | :scream_cat: 
+**[https](Https)** | Create HTTPS servers and clients. 
 **[json](json)** | The JSON library.
 **[math](math)** | Math functions and utilities.
 **[net](net)** | Networking with TCP servers and clients.
 **[os](os)** | Operating system functions.
-**[path](Path)** | :scream_cat: 
+**[path](Path)** | Tools for working with paths.
 **[process](process)** | The Application process.
 **[querystring](querystring)** | For working with query strings.
-**[stream](stream)** | :scream_cat: 
+**[stream](stream)** | The Stream library.
 **[string](string)** | The string library.
 **[table](table)** | The table library.
 **[timers](timers)** | Create interval and one-shot timers.
-**[tls](tls)** | :scream_cat: 
-**[udp](udp)** | Networking with UDP (dgram).
-**[url](url)** | URL parser.
+**[tls](tls)** | ?? 
+**[dgram/udp](udp)** | Networking with UDP (dgram).
+**[url](url)** | URL parsing tools.
 **[utils](Utils)** | Luvit specific utilities.
