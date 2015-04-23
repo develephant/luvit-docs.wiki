@@ -27,6 +27,6 @@
 **[table](table)** | The table library.
 **[timers](timers)** | Create interval and one-shot timers.
 **[tls](tls)** | ?? 
-**[dgram/udp](udp)** | Networking with UDP (dgram).
+**[dgram](udp)** | Networking with UDP.
 **[url](url)** | URL parsing tools.
 **[utils](Utils)** | Luvit specific utilities.
