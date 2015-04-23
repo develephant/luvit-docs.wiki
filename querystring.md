@@ -1,9 +1,5 @@
 # Query String
 
-    Stability: 3 - Stable
-
-<!--name=querystring-->
-
 This module provides utilities for dealing with query strings.
 It provides the following methods:
 

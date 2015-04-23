@@ -1,9 +1,5 @@
 # File System
 
-    Stability: 3 - Stable
-
-<!--name=fs-->
-
 File I/O is provided by simple wrappers around standard POSIX functions.  To
 use this module do `require('fs')`. All the methods have asynchronous and
 synchronous forms.
@@ -367,7 +363,6 @@ Change file timestamps of the file referenced by the supplied path.
 
 Synchronous version of `fs.utimes()`. Returns `undefined`.
 
-
 ## fs.futimes(fd, atime, mtime, callback)
 
 Change the file timestamps of a file referenced by the supplied file
@@ -507,7 +502,7 @@ to `'utf8'`.
 
 Example:
 
-    fs.writeFile('message.txt', 'Hello Node', function (err) {
+    fs.writeFile('message.txt', 'Hello Luvit', function (err) {
       if (err) throw err;
       console.log('It\'s saved!');
     });
@@ -767,7 +762,7 @@ The times in the stat object have the following semantics:
   an earlier value than the current `birthtime` using the `utimes(2)`
   system call.
 
-Prior to Node v0.12, the `ctime` held the `birthtime` on Windows
+Prior to Luvit v0.12, the `ctime` held the `birthtime` on Windows
 systems.  Note that as of v0.12, `ctime` is not "creation time", and
 on Unix systems, it never was.
 

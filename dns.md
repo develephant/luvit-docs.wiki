@@ -1,7 +1,5 @@
 # DNS
 
-    Stability: 3 - Stable
-
 Use `require('dns')` to access this module.
 
 This module contains functions that belong to two different categories:
@@ -95,7 +93,7 @@ It's only an operating system facility that can associate name with addresses,
 and vice versa.
 
 Its implementation can have subtle but important consequences on the behavior
-of any Node.js program. Please take some time to consult the [Implementation
+of any luvit.io program. Please take some time to consult the [Implementation
 considerations section](#dns_implementation_considerations) before using it.
 
 # dns.lookupService(address, port, callback)
@@ -267,7 +265,7 @@ were found, then return IPv4 mapped IPv6 addresses.
 Although `dns.lookup` and `dns.resolve*/dns.reverse` functions have the same
 goal of associating a network name with a network address (or vice versa),
 their behavior is quite different. These differences can have subtle but
-significant consequences on the behavior of Node.js programs.
+significant consequences on the behavior of luvit.io programs.
 
 ### dns.lookup
 

@@ -1,13 +1,11 @@
 # process
 
-<!-- type=global -->
-
 The `process` object is a global object and can be accessed from anywhere.
 It is an instance of [EventEmitter][].
 
 ## Exit Codes
 
-Node will normally exit with a `0` status code when no more async
+Luvit will normally exit with a `0` status code when no more async
 operations are pending.  The following status codes are used in other
 cases:
 
@@ -16,13 +14,13 @@ cases:
   handler.
 * `2` - Unused (reserved by Bash for builtin misuse)
 * `3` **Internal JavaScript Parse Error** - The JavaScript source code
-  internal in Node's bootstrapping process caused a parse error.  This
+  internal in Luvit's bootstrapping process caused a parse error.  This
   is extremely rare, and generally can only happen during development
-  of Node itself.
+  of Luvit itself.
 * `4` **Internal JavaScript Evaluation Failure** - The JavaScript
-  source code internal in Node's bootstrapping process failed to
+  source code internal in Luvit's bootstrapping process failed to
   return a function value when evaluated.  This is extremely rare, and
-  generally can only happen during development of Node itself.
+  generally can only happen during development of Luvit itself.
 * `5` **Fatal Error** - There was a fatal unrecoverable error in V8.
   Typically a message will be printed to stderr with the prefix `FATAL
   ERROR`.
@@ -34,17 +32,17 @@ cases:
   function itself threw an error while attempting to handle it.  This
   can happen, for example, if a `process.on('uncaughtException')` or
   `domain.on('error')` handler throws an error.
-* `8` - Unused.  In previous versions of Node, exit code 8 sometimes
+* `8` - Unused.  In previous versions of Luvit, exit code 8 sometimes
   indicated an uncaught exception.
 * `9` - **Invalid Argument** - Either an unknown option was specified,
   or an option requiring a value was provided without a value.
 * `10` **Internal JavaScript Run-Time Failure** - The JavaScript
-  source code internal in Node's bootstrapping process threw an error
+  source code internal in Luvit's bootstrapping process threw an error
   when the bootstrapping function was called.  This is extremely rare,
-  and generally can only happen during development of Node itself.
+  and generally can only happen during development of Luvit itself.
 * `12` **Invalid Debug Argument** - The `--debug` and/or `--debug-brk`
   options were set, but an invalid port number was chosen.
-* `>128` **Signal Exits** - If Node receives a fatal signal such as
+* `>128` **Signal Exits** - If Luvit receives a fatal signal such as
   `SIGKILL` or `SIGHUP`, then its exit code will be `128` plus the
   value of the signal code.  This is a standard Unix practice, since
   exit codes are defined to be 7-bit integers, and signal exits set
@@ -107,8 +105,8 @@ handling.
 Don't use it, use [domains](domain.html) instead. If you do use it, restart
 your application after every unhandled exception!
 
-Do *not* use it as the node.js equivalent of `On Error Resume Next`. An
-unhandled exception means your application - and by extension node.js itself -
+Do *not* use it as the luvit.io equivalent of `On Error Resume Next`. An
+unhandled exception means your application - and by extension luvit.io itself -
 is in an undefined state. Blindly resuming means *anything* could happen.
 
 Think of resuming as pulling the power cord when you are upgrading your system.
@@ -138,7 +136,7 @@ programs.
 
 Note:
 
-- `SIGUSR1` is reserved by node.js to start the debugger.  It's possible to
+- `SIGUSR1` is reserved by luvit.io to start the debugger.  It's possible to
   install a listener but that won't stop the debugger from starting.
 - `SIGTERM` and `SIGINT` have default handlers on non-Windows platforms that resets
   the terminal mode before exiting with code `128 + signal number`. If one of
@@ -180,7 +178,7 @@ Example: the definition of `console.log`
       process.stdout.write(d + '\n');
     };
 
-`process.stderr` and `process.stdout` are unlike other streams in Node in
+`process.stderr` and `process.stdout` are unlike other streams in Luvit in
 that they cannot be closed (`end()` will throw), they never emit the `finish`
 event and that writes are usually blocking.
 
@@ -190,7 +188,7 @@ event and that writes are usually blocking.
   - They are blocking in Linux/Unix.
   - They are non-blocking like other streams in Windows.
 
-To check if Node is being run in a TTY context, read the `isTTY` property
+To check if Luvit is being run in a TTY context, read the `isTTY` property
 on `process.stderr`, `process.stdout`, or `process.stdin`:
 
     $ node -p "Boolean(process.stdin.isTTY)"
@@ -209,7 +207,7 @@ See [the tty docs](tty.html#tty_tty) for more information.
 
 A writable stream to stderr (on fd `2`).
 
-`process.stderr` and `process.stdout` are unlike other streams in Node in
+`process.stderr` and `process.stdout` are unlike other streams in Luvit in
 that they cannot be closed (`end()` will throw), they never emit the `finish`
 event and that writes are usually blocking.
 
@@ -454,7 +452,7 @@ Note: this function is only available on POSIX platforms (i.e. not Windows,
 Android)
 
 Returns an array with the supplementary group IDs. POSIX leaves it unspecified
-if the effective group ID is included but node.js ensures it always is.
+if the effective group ID is included but luvit.io ensures it always is.
 
 
 ## process.setgroups(groups)
@@ -568,7 +566,7 @@ Example of sending a signal to yourself:
 
     process.kill(process.pid, 'SIGHUP');
 
-Note: When SIGUSR1 is received by Node.js it starts the debugger, see
+Note: When SIGUSR1 is received by Luvit.js it starts the debugger, see
 [Signal Events](#process_signal_events).
 
 ## process.pid
@@ -610,7 +608,7 @@ What platform you're running on:
 
 ## process.memoryUsage()
 
-Returns an object describing the memory usage of the Node process
+Returns an object describing the memory usage of the Luvit process
 measured in bytes.
 
     var util = require('util');
@@ -717,7 +715,7 @@ given, otherwise returns the current mask.
 
 ## process.uptime()
 
-Number of seconds Node has been running.
+Number of seconds Luvit has been running.
 
 
 ## process.hrtime()

@@ -1,10 +1,6 @@
 # Events
 
-    Stability: 4 - API Frozen
-
-<!--type=module-->
-
-Many objects in Node emit events: a `net.Server` emits an event each time
+Many objects in Luvit emit events: a `net.Server` emits an event each time
 a peer connects to it, a `fs.readStream` emits an event when the file is
 opened. All objects which emit events are instances of `events.EventEmitter`.
 You can access this module by doing: `require("events");`
@@ -20,10 +16,10 @@ attached to.
 
 ## Class: events.EventEmitter
 
-To access the EventEmitter class, `require('events').EventEmitter`.
+To access the EventEmitter class, `require('core').EventEmitter`.
 
 When an `EventEmitter` instance experiences an error, the typical action is
-to emit an `'error'` event.  Error events are treated as a special case in node.
+to emit an `'error'` event.  Error events are treated as a special case in Luvit.
 If there is no listener for it, then the default action is to print a stack
 trace and exit the program.
 

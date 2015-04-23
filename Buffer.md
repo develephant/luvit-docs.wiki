@@ -1,21 +1,9 @@
 # Buffer
 
-    Stability: 3 - Stable
-
 Pure JavaScript is Unicode friendly but not nice to binary data.  When
 dealing with TCP streams or the file system, it's necessary to handle octet
-streams. Node has several strategies for manipulating, creating, and
+streams. Luvit has several strategies for manipulating, creating, and
 consuming octet streams.
-
-Raw data is stored in instances of the `Buffer` class. A `Buffer` is similar
-to an array of integers but corresponds to a raw memory allocation outside
-the V8 heap. A `Buffer` cannot be resized.
-
-The `Buffer` class is a global, making it very rare that one would need
-to ever `require('buffer')`.
-
-Converting between Buffers and JavaScript string objects requires an explicit
-encoding method.  Here are the different string encodings.
 
 * `'ascii'` - for 7 bit ASCII data only.  This encoding method is very fast, and
   will strip the high bit if set.
@@ -33,38 +21,20 @@ encoding method.  Here are the different string encodings.
 * `'binary'` - A way of encoding raw binary data into strings by using only
   the first 8 bits of each character. This encoding method is deprecated and
   should be avoided in favor of `Buffer` objects where possible. This encoding
-  will be removed in future versions of Node.
+  will be removed in future versions of Luvit.
 
 * `'hex'` - Encode each byte as two hexadecimal characters.
 
-Creating a typed array from a `Buffer` works with the following caveats:
-
-1. The buffer's memory is copied, not shared.
-
-2. The buffer's memory is interpreted as an array, not a byte array.  That is,
-   `new Uint32Array(new Buffer([1,2,3,4]))` creates a 4-element `Uint32Array`
-   with elements `[1,2,3,4]`, not an `Uint32Array` with a single element
-   `[0x1020304]` or `[0x4030201]`.
-
-NOTE: Node.js v0.8 simply retained a reference to the buffer in `array.buffer`
-instead of cloning it.
-
-While more efficient, it introduces subtle incompatibilities with the typed
-arrays specification.  `ArrayBuffer#slice()` makes a copy of the slice while
-`Buffer#slice()` creates a view.
-
 ## Class: Buffer
 
-The Buffer class is a global type for dealing with binary data directly.
+The Buffer class is  for dealing with binary data directly.
 It can be constructed in a variety of ways.
 
 ### new Buffer(size)
 
 * `size` Number
 
-Allocates a new buffer of `size` octets. Note, `size` must be no more than
-[kMaxLength](smalloc.html#smalloc_smalloc_kmaxlength). Otherwise, a `RangeError`
-will be thrown here.
+Allocates a new buffer of `size` octets.
 
 ### new Buffer(array)
 
@@ -107,15 +77,13 @@ Tests if `obj` is a `Buffer`.
 * Return: Number
 
 Gives the actual byte length of a string. `encoding` defaults to `'utf8'`.
-This is not the same as `String.prototype.length` since that returns the
-number of *characters* in a string.
 
 Example:
 
     str = '\u00bd + \u00bc = \u00be';
 
-    console.log(str + ": " + str.length + " characters, " +
-      Buffer.byteLength(str, 'utf8') + " bytes");
+    p(str .. ": " .. str.length .. " characters, " ..
+      Buffer.byteLength(str, 'utf8') .. " bytes");
 
     // ½ + ¼ = ¾: 9 characters, 12 bytes
 
@@ -161,9 +129,9 @@ buffer object.  It does not change when the contents of the buffer are changed.
 
     buf = new Buffer(1234);
 
-    console.log(buf.length);
-    buf.write("some string", 0, "ascii");
-    console.log(buf.length);
+    p(buf.length);
+    buf:write("some string", 0, "ascii");
+    p(buf.length);
 
     // 1234
     // 1234
@@ -174,12 +142,12 @@ modify the length of a buffer should therefore treat `length` as read-only and
 use `buf.slice` to create a new buffer.
 
     buf = new Buffer(10);
-    buf.write("abcdefghj", 0, "ascii");
-    console.log(buf.length); // 10
+    buf:write("abcdefghj", 0, "ascii");
+    p(buf.length); // 10
     buf = buf.slice(0,5);
-    console.log(buf.length); // 5
+    p(buf.length); // 5
 
-### buf.write(string[, offset][, length][, encoding])
+### buf:write(string[, offset][, length][, encoding])
 
 * `string` String - data to be written to buffer
 * `offset` Number, Optional, Default: 0
@@ -194,8 +162,8 @@ amount of the string. `length` defaults to `buffer.length - offset`.
 The method will not write partial characters.
 
     buf = new Buffer(256);
-    len = buf.write('\u00bd + \u00bc = \u00be', 0);
-    console.log(len + " bytes: " + buf.toString('utf8', 0, len));
+    len = buf:write('\u00bd + \u00bc = \u00be', 0);
+    p(len .. " bytes: " .. buf.toString('utf8', 0, len));
 
 ### buf.writeUIntLE(value, offset, byteLength[, noAssert])
 ### buf.writeUIntBE(value, offset, byteLength[, noAssert])
@@ -273,7 +241,7 @@ Example:
     var buf = new Buffer('test');
     var json = JSON.stringify(buf);
 
-    console.log(json);
+    p(json);
     // '{"type":"Buffer","data":[116,101,115,116]}'
 
     var copy = JSON.parse(json, function(key, value) {
@@ -282,7 +250,7 @@ Example:
           : value;
       });
 
-    console.log(copy);
+    p(copy);
     // <Buffer 74 65 73 74>
 
 ### buf[index]
@@ -295,16 +263,16 @@ so the legal range is between `0x00` and `0xFF` hex or `0` and `255`.
 
 Example: copy an ASCII string into a buffer, one byte at a time:
 
-    str = "node.js";
+    str = "luvit.io";
     buf = new Buffer(str.length);
 
     for (var i = 0; i < str.length ; i++) {
       buf[i] = str.charCodeAt(i);
     }
 
-    console.log(buf);
+    p(buf);
 
-    // node.js
+    // luvit.io
 
 ### buf.equals(otherBuffer)
 
@@ -344,7 +312,7 @@ into `buf2`, starting at the 8th byte in `buf2`.
     }
 
     buf1.copy(buf2, 8, 16, 20);
-    console.log(buf2.toString('ascii', 0, 25));
+    p(buf2.toString('ascii', 0, 25));
 
     // !!!!!!!!qrst!!!!!!!!!!!!!
 
@@ -358,7 +326,7 @@ region in the same buffer
     }
 
     buf.copy(buf, 0, 4, 10);
-    console.log(buf.toString());
+    p(buf.toString());
 
     // efghijghijklmnopqrstuvwxyz
 
@@ -384,9 +352,9 @@ byte from the original Buffer.
     }
 
     var buf2 = buf1.slice(0, 3);
-    console.log(buf2.toString('ascii', 0, buf2.length));
+    p(buf2.toString('ascii', 0, buf2.length));
     buf1[0] = 33;
-    console.log(buf2.toString('ascii', 0, buf2.length));
+    p(buf2.toString('ascii', 0, buf2.length));
 
     // abc
     // !bc
@@ -412,7 +380,7 @@ Example:
     buf[3] = 0x42;
 
     for (ii = 0; ii < buf.length; ii++) {
-      console.log(buf.readUInt8(ii));
+      p(buf.readUInt8(ii));
     }
 
     // 0x3
@@ -442,12 +410,12 @@ Example:
     buf[2] = 0x23;
     buf[3] = 0x42;
 
-    console.log(buf.readUInt16BE(0));
-    console.log(buf.readUInt16LE(0));
-    console.log(buf.readUInt16BE(1));
-    console.log(buf.readUInt16LE(1));
-    console.log(buf.readUInt16BE(2));
-    console.log(buf.readUInt16LE(2));
+    p(buf.readUInt16BE(0));
+    p(buf.readUInt16LE(0));
+    p(buf.readUInt16BE(1));
+    p(buf.readUInt16LE(1));
+    p(buf.readUInt16BE(2));
+    p(buf.readUInt16LE(2));
 
     // 0x0304
     // 0x0403
@@ -478,8 +446,8 @@ Example:
     buf[2] = 0x23;
     buf[3] = 0x42;
 
-    console.log(buf.readUInt32BE(0));
-    console.log(buf.readUInt32LE(0));
+    p(buf.readUInt32BE(0));
+    p(buf.readUInt32LE(0));
 
     // 0x03042342
     // 0x42230403
@@ -552,7 +520,7 @@ Example:
     buf[2] = 0x80;
     buf[3] = 0x3f;
 
-    console.log(buf.readFloatLE(0));
+    p(buf.readFloatLE(0));
 
     // 0x01
 
@@ -582,7 +550,7 @@ Example:
     buf[6] = 0xd5;
     buf[7] = 0x3f;
 
-    console.log(buf.readDoubleLE(0));
+    p(buf.readDoubleLE(0));
 
     // 0.3333333333333333
 
@@ -608,7 +576,7 @@ Example:
     buf.writeUInt8(0x23, 2);
     buf.writeUInt8(0x42, 3);
 
-    console.log(buf);
+    p(buf);
 
     // <Buffer 03 04 23 42>
 
@@ -633,12 +601,12 @@ Example:
     buf.writeUInt16BE(0xdead, 0);
     buf.writeUInt16BE(0xbeef, 2);
 
-    console.log(buf);
+    p(buf);
 
     buf.writeUInt16LE(0xdead, 0);
     buf.writeUInt16LE(0xbeef, 2);
 
-    console.log(buf);
+    p(buf);
 
     // <Buffer de ad be ef>
     // <Buffer ad de ef be>
@@ -663,11 +631,11 @@ Example:
     var buf = new Buffer(4);
     buf.writeUInt32BE(0xfeedface, 0);
 
-    console.log(buf);
+    p(buf);
 
     buf.writeUInt32LE(0xfeedface, 0);
 
-    console.log(buf);
+    p(buf);
 
     // <Buffer fe ed fa ce>
     // <Buffer ce fa ed fe>
@@ -745,11 +713,11 @@ Example:
     var buf = new Buffer(4);
     buf.writeFloatBE(0xcafebabe, 0);
 
-    console.log(buf);
+    p(buf);
 
     buf.writeFloatLE(0xcafebabe, 0);
 
-    console.log(buf);
+    p(buf);
 
     // <Buffer 4f 4a fe bb>
     // <Buffer bb fe 4a 4f>
@@ -774,11 +742,11 @@ Example:
     var buf = new Buffer(8);
     buf.writeDoubleBE(0xdeadbeefcafebabe, 0);
 
-    console.log(buf);
+    p(buf);
 
     buf.writeDoubleLE(0xdeadbeefcafebabe, 0);
 
-    console.log(buf);
+    p(buf);
 
     // <Buffer 43 eb d5 b7 dd f9 5f d7>
     // <Buffer d7 5f f9 dd b7 d5 eb 43>
@@ -806,30 +774,3 @@ be overridden by user modules.
 Note that this is a property on the buffer module returned by
 `require('buffer')`, not on the Buffer global, or a buffer instance.
 
-## Class: SlowBuffer
-
-Returns an un-pooled `Buffer`.
-
-In order to avoid the garbage collection overhead of creating many individually
-allocated Buffers, by default allocations under 4KB are sliced from a single
-larger allocated object. This approach improves both performance and memory
-usage since v8 does not need to track and cleanup as many `Persistent` objects.
-
-In the case where a developer may need to retain a small chunk of memory from a
-pool for an indeterminate amount of time it may be appropriate to create an
-un-pooled Buffer instance using SlowBuffer and copy out the relevant bits.
-
-    // need to keep around a few small chunks of memory
-    var store = [];
-
-    socket.on('readable', function() {
-      var data = socket.read();
-      // allocate for retained data
-      var sb = new SlowBuffer(10);
-      // copy the data into the new allocation
-      data.copy(sb, 0, 0, 10);
-      store.push(sb);
-    });
-
-Though this should used sparingly and only be a last resort *after* a developer
-has actively observed undue memory retention in their applications.

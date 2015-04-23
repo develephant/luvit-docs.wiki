@@ -1,7 +1,5 @@
 # TLS (SSL)
 
-    Stability: 3 - Stable
-
 Use `require('tls')` to access this module.
 
 The `tls` module uses OpenSSL to provide Transport Layer Security and/or
@@ -26,7 +24,7 @@ To create a self-signed certificate with the CSR, do this:
 Alternatively you can send the CSR to a Certificate Authority for signing.
 
 (TODO: docs on creating a CA, for now interested users should just look at
-`test/fixtures/keys/Makefile` in the Node source code)
+`test/fixtures/keys/Makefile` in the Luvit source code)
 
 To create .pfx or .p12, do this:
 
@@ -40,21 +38,21 @@ To create .pfx or .p12, do this:
 
 ## Protocol support
 
-Node.js is compiled with SSLv2 and SSLv3 protocol support by default, but these
+luvit.io is compiled with SSLv2 and SSLv3 protocol support by default, but these
 protocols are **disabled**. They are considered insecure and could be easily
 compromised as was shown by [CVE-2014-3566][]. However, in some situations, it
 may cause problems with legacy clients/servers (such as Internet Explorer 6).
-If you wish to enable SSLv2 or SSLv3, run node with the `--enable-ssl2` or
-`--enable-ssl3` flag respectively.  In future versions of Node.js SSLv2 and
+If you wish to enable SSLv2 or SSLv3, run Luvit with the `--enable-ssl2` or
+`--enable-ssl3` flag respectively.  In future versions of luvit.io SSLv2 and
 SSLv3 will not be compiled in by default.
 
-There is a way to force node into using SSLv3 or SSLv2 only mode by explicitly
+There is a way to force Luvit into using SSLv3 or SSLv2 only mode by explicitly
 specifying `secureProtocol` to `'SSLv3_method'` or `'SSLv2_method'`.
 
-The default protocol method Node.js uses is `SSLv23_method` which would be more
+The default protocol method luvit.io uses is `SSLv23_method` which would be more
 accurately named `AutoNegotiate_method`. This method will try and negotiate
 from the highest level down to whatever the client supports.  To provide a
-secure default, Node.js (since v0.10.33) explicitly disables the use of SSLv3
+secure default, luvit.io (since v0.10.33) explicitly disables the use of SSLv3
 and SSLv2 by setting the `secureOptions` to be
 `SSL_OP_NO_SSLv3|SSL_OP_NO_SSLv2` (again, unless you have passed
 `--enable-ssl3`, or `--enable-ssl2`, or `SSLv3_method` as `secureProtocol`).
@@ -182,7 +180,7 @@ automatically set as a listener for the [secureConnection][] event.  The
     on the format.
 
     `ECDHE-RSA-AES128-SHA256`, `DHE-RSA-AES128-SHA256` and
-    `AES128-GCM-SHA256` are TLS v1.2 ciphers and used when node.js is
+    `AES128-GCM-SHA256` are TLS v1.2 ciphers and used when luvit.io is
     linked against OpenSSL 1.0.1 or newer, such as the bundled version
     of OpenSSL.  Note that it is still possible for a TLS v1.2 client
     to negotiate a weaker cipher unless `honorCipherOrder` is enabled.
@@ -220,7 +218,7 @@ automatically set as a listener for the [secureConnection][] event.  The
 
     Note: If SSLv2 is used, the server will send its list of preferences to the
     client, and the client chooses the cipher.  Support for SSLv2 is disabled
-    unless node.js was configured with `./configure --with-sslv2`.
+    unless luvit.io was configured with `./configure --with-sslv2`.
 
   - `requestCert`: If `true` the server will request a certificate from
     clients that connect and attempt to verify that certificate. Default:
@@ -486,7 +484,7 @@ dictionary with keys:
   instead of the client preferences. For further details see `tls` module
   documentation.
 
-If no 'ca' details are given, then node.js will use the default
+If no 'ca' details are given, then luvit.io will use the default
 publicly trusted list of CAs as given in
 <http://mxr.mozilla.org/mozilla/source/security/nss/lib/ckfw/builtins/certdata.txt>.
 
@@ -736,14 +734,14 @@ Example:
        { C: 'UK',
          ST: 'Acknack Ltd',
          L: 'Rhys Jones',
-         O: 'node.js',
+         O: 'luvit.io',
          OU: 'Test TLS Certificate',
          CN: 'localhost' },
       issuerInfo:
        { C: 'UK',
          ST: 'Acknack Ltd',
          L: 'Rhys Jones',
-         O: 'node.js',
+         O: 'luvit.io',
          OU: 'Test TLS Certificate',
          CN: 'localhost' },
       issuer:
