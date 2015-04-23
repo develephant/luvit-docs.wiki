@@ -96,7 +96,7 @@ to that module file.
 
 Example: running `node example.js` from `/Users/mjr`
 
-    console.log(__filename);
+    p(__filename);
     // /Users/mjr/example.js
 
 `__filename` isn't actually a global but rather local to each module.
@@ -111,7 +111,7 @@ The name of the directory that the currently executing script resides in.
 
 Example: running `node example.js` from `/Users/mjr`
 
-    console.log(__dirname);
+    p(__dirname);
     // /Users/mjr
 
 `__dirname` isn't actually a global but rather local to each module.

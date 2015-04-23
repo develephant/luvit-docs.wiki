@@ -15,7 +15,7 @@ Here is an example that does a lookup of `www.google.com`.
     var dns = require('dns');
 
     dns.lookup('www.google.com', function onLookup(err, addresses, family) {
-      console.log('addresses:', addresses);
+      p('addresses:', addresses);
     });
 
 2) Functions that connect to an actual DNS server to perform name resolution,
@@ -35,7 +35,7 @@ resolves the IP addresses which are returned.
     dns.resolve4('www.google.com', function (err, addresses) {
       if (err) throw err;
 
-      console.log('addresses: ' + JSON.stringify(addresses));
+      p('addresses: ' + JSON.stringify(addresses));
 
       addresses.forEach(function (a) {
         dns.reverse(a, function (err, hostnames) {
@@ -43,7 +43,7 @@ resolves the IP addresses which are returned.
             throw err;
           }
 
-          console.log('reverse for ' + a + ': ' + JSON.stringify(hostnames));
+          p('reverse for ' + a + ': ' + JSON.stringify(hostnames));
         });
       });
     });

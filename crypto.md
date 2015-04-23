@@ -43,7 +43,7 @@ Returns an array with the names of the supported ciphers.
 Example:
 
     var ciphers = crypto.getCiphers();
-    console.log(ciphers); // ['AES-128-CBC', 'AES-128-CBC-HMAC-SHA1', ...]
+    p(ciphers); // ['AES-128-CBC', 'AES-128-CBC-HMAC-SHA1', ...]
 
 
 ## crypto.getHashes()
@@ -53,7 +53,7 @@ Returns an array with the names of the supported hash algorithms.
 Example:
 
     var hashes = crypto.getHashes();
-    console.log(hashes); // ['sha', 'sha1', 'sha1WithRSAEncryption', ...]
+    p(hashes); // ['sha', 'sha1', 'sha1WithRSAEncryption', ...]
 
 
 ## crypto.createCredentials(details)
@@ -108,7 +108,7 @@ Example: this program that takes the sha1 sum of a file
 
     s.on('end', function() {
       var d = shasum.digest('hex');
-      console.log(d + '  ' + filename);
+      p(d + '  ' + filename);
     });
 
 ## Class: Hash
@@ -525,7 +525,7 @@ Example (obtaining a shared secret):
     var bob_secret = bob.computeSecret(alice.getPublicKey(), null, 'hex');
 
     /* alice_secret and bob_secret should be the same */
-    console.log(alice_secret == bob_secret);
+    p(alice_secret == bob_secret);
 
 ## crypto.createECDH(curve_name)
 
@@ -604,7 +604,7 @@ Example (obtaining a shared secret):
     var bob_secret = bob.computeSecret(alice.getPublicKey(), null, 'hex');
 
     /* alice_secret and bob_secret should be the same */
-    console.log(alice_secret == bob_secret);
+    p(alice_secret == bob_secret);
 
 ## crypto.pbkdf2(password, salt, iterations, keylen[, digest], callback)
 
@@ -618,7 +618,7 @@ Example:
     crypto.pbkdf2('secret', 'salt', 4096, 512, 'sha256', function(err, key) {
       if (err)
         throw err;
-      console.log(key.toString('hex'));  // 'c5e478d...1469e50'
+      p(key.toString('hex'));  // 'c5e478d...1469e50'
     });
 
 You can get a list of supported digest functions with
@@ -635,13 +635,13 @@ Generates cryptographically strong pseudo-random data. Usage:
     // async
     crypto.randomBytes(256, function(ex, buf) {
       if (ex) throw ex;
-      console.log('Have %d bytes of random data: %s', buf.length, buf);
+      p('Have %d bytes of random data: %s', buf.length, buf);
     });
 
     // sync
     try {
       var buf = crypto.randomBytes(256);
-      console.log('Have %d bytes of random data: %s', buf.length, buf);
+      p('Have %d bytes of random data: %s', buf.length, buf);
     } catch (ex) {
       // handle error
       // most likely, entropy sources are drained

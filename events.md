@@ -3,18 +3,19 @@
 Many objects in Luvit emit events: a `net.Server` emits an event each time
 a peer connects to it, a `fs.readStream` emits an event when the file is
 opened. All objects which emit events are instances of `events.EventEmitter`.
-You can access this module by doing: `require("events");`
+
+You can access this module by doing: `require("core");`
 
 Typically, event names are represented by a camel-cased string, however,
 there aren't any strict restrictions on that, as any string will be accepted.
 
 Functions can then be attached to objects, to be executed when an event
 is emitted. These functions are called _listeners_. Inside a listener
-function, `this` refers to the `EventEmitter` that the listener was
+function, `self` refers to the `EventEmitter` that the listener was
 attached to.
 
 
-## Class: events.EventEmitter
+## Class: core.EventEmitter
 
 To access the EventEmitter class, `require('core').EventEmitter`.
 
@@ -35,7 +36,7 @@ calls passing the same combination of `event` and `listener` will result in the
 `listener` being added multiple times.
 
     server.on('connection', function (stream) {
-      console.log('someone connected!');
+      p('someone connected!');
     });
 
 Returns emitter, so calls can be chained.
@@ -47,7 +48,7 @@ invoked only the next time the event is fired, after which
 it is removed.
 
     server.once('connection', function (stream) {
-      console.log('Ah, we have our first user!');
+      p('Ah, we have our first user!');
     });
 
 Returns emitter, so calls can be chained.
@@ -58,7 +59,7 @@ Remove a listener from the listener array for the specified event.
 **Caution**: changes array indices in the listener array behind the listener.
 
     var callback = function(stream) {
-      console.log('someone connected!');
+      p('someone connected!');
     };
     server.on('connection', callback);
     // ...
@@ -103,9 +104,9 @@ Note that `emitter.setMaxListeners(n)` still has precedence over
 Returns an array of listeners for the specified event.
 
     server.on('connection', function (stream) {
-      console.log('someone connected!');
+      p('someone connected!');
     });
-    console.log(util.inspect(server.listeners('connection'))); // [ [Function] ]
+    p(util.inspect(server.listeners('connection'))); // [ [Function] ]
 
 
 ### emitter.emit(event[, arg1][, arg2][, ...])

@@ -18,7 +18,7 @@ Here is an example of the asynchronous version:
 
     fs.unlink('/tmp/hello', function (err) {
       if (err) throw err;
-      console.log('successfully deleted /tmp/hello');
+      p('successfully deleted /tmp/hello');
     });
 
 Here is the synchronous version:
@@ -26,18 +26,18 @@ Here is the synchronous version:
     var fs = require('fs');
 
     fs.unlinkSync('/tmp/hello');
-    console.log('successfully deleted /tmp/hello');
+    p('successfully deleted /tmp/hello');
 
 With the asynchronous methods there is no guaranteed ordering. So the
 following is prone to error:
 
     fs.rename('/tmp/hello', '/tmp/world', function (err) {
       if (err) throw err;
-      console.log('renamed complete');
+      p('renamed complete');
     });
     fs.stat('/tmp/world', function (err, stats) {
       if (err) throw err;
-      console.log('stats: ' + JSON.stringify(stats));
+      p('stats: ' + JSON.stringify(stats));
     });
 
 It could be that `fs.stat` is executed before `fs.rename`.
@@ -47,7 +47,7 @@ The correct way to do this is to chain the callbacks.
       if (err) throw err;
       fs.stat('/tmp/world', function (err, stats) {
         if (err) throw err;
-        console.log('stats: ' + JSON.stringify(stats));
+        p('stats: ' + JSON.stringify(stats));
       });
     });
 
@@ -239,7 +239,7 @@ Example:
     var cache = {'/etc':'/private/etc'};
     fs.realpath('/etc/passwd', cache, function (err, resolvedPath) {
       if (err) throw err;
-      console.log(resolvedPath);
+      p(resolvedPath);
     });
 
 ## fs.realpathSync(path[, cache])
@@ -467,7 +467,7 @@ Asynchronously reads the entire contents of a file. Example:
 
     fs.readFile('/etc/passwd', function (err, data) {
       if (err) throw err;
-      console.log(data);
+      p(data);
     });
 
 The callback is passed two arguments `(err, data)`, where `data` is the
@@ -504,7 +504,7 @@ Example:
 
     fs.writeFile('message.txt', 'Hello Luvit', function (err) {
       if (err) throw err;
-      console.log('It\'s saved!');
+      p('It\'s saved!');
     });
 
 ## fs.writeFileSync(filename, data[, options])
@@ -528,7 +528,7 @@ Example:
 
     fs.appendFile('message.txt', 'data to append', function (err) {
       if (err) throw err;
-      console.log('The "data to append" was appended to file!');
+      p('The "data to append" was appended to file!');
     });
 
 ## fs.appendFileSync(filename, data[, options])
@@ -552,8 +552,8 @@ The `listener` gets two arguments the current stat object and the previous
 stat object:
 
     fs.watchFile('message.text', function (curr, prev) {
-      console.log('the current mtime is: ' + curr.mtime);
-      console.log('the previous mtime was: ' + prev.mtime);
+      p('the current mtime is: ' + curr.mtime);
+      p('the previous mtime was: ' + prev.mtime);
     });
 
 These stat objects are instances of `fs.Stat`.
@@ -635,11 +635,11 @@ Therefore, don't assume that `filename` argument is always provided in the
 callback, and have some fallback logic if it is null.
 
     fs.watch('somedir', function (event, filename) {
-      console.log('event is: ' + event);
+      p('event is: ' + event);
       if (filename) {
-        console.log('filename provided: ' + filename);
+        p('filename provided: ' + filename);
       } else {
-        console.log('filename not provided');
+        p('filename not provided');
       }
     });
 

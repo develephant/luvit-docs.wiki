@@ -13,7 +13,7 @@ dropped into the REPL. It has simplistic emacs line-editing.
     > a = [ 1, 2, 3];
     [ 1, 2, 3 ]
     > a.forEach(function (v) {
-    ...   console.log(v);
+    ...   p(v);
     ...   });
     1
     2
@@ -131,7 +131,7 @@ to signal "end" on the `input` stream.
 Example of listening for `exit`:
 
     r.on('exit', function () {
-      console.log('Got "exit" event from repl!');
+      p('Got "exit" event from repl!');
       process.exit();
     });
 
@@ -152,7 +152,7 @@ Example of listening for `reset`:
 
     // When a new context is created extend it as well.
     r.on('reset', function (context) {
-      console.log('repl has a new context');
+      p('repl has a new context');
       someExtension.extend(context);
     });
 

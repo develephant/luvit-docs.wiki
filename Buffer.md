@@ -278,14 +278,14 @@ Example: copy an ASCII string into a buffer, one byte at a time:
 
 * `otherBuffer` {Buffer}
 
-Returns a boolean of whether `this` and `otherBuffer` have the same
+Returns a boolean of whether `self` and `otherBuffer` have the same
 bytes.
 
 ### buf.compare(otherBuffer)
 
 * `otherBuffer` {Buffer}
 
-Returns a number indicating whether `this` comes before or after or is
+Returns a number indicating whether `self` comes before or after or is
 the same as the `otherBuffer` in sort order.
 
 ### buf.copy(targetBuffer[, targetStart][, sourceStart][, sourceEnd])

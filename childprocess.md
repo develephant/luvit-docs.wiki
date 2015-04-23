@@ -165,7 +165,7 @@ Example:
     var spawn = require('child_process').spawn,
         grep  = spawn('grep', ['ssh']);
 
-    console.log('Spawned child pid: ' + grep.pid);
+    p('Spawned child pid: ' + grep.pid);
     grep.stdin.end();
 
 ### child.connected
@@ -185,7 +185,7 @@ be sent `'SIGTERM'`. See `signal(7)` for a list of available signals.
         grep  = spawn('grep', ['ssh']);
 
     grep.on('close', function (code, signal) {
-      console.log('child process terminated due to receipt of signal '+signal);
+      p('child process terminated due to receipt of signal '+signal);
     });
 
     // send SIGHUP to process
@@ -219,7 +219,7 @@ For example:
     var n = cp.fork(__dirname + '/sub.js');
 
     n.on('message', function(m) {
-      console.log('PARENT got message:', m);
+      p('PARENT got message:', m);
     });
 
     n.send({ hello: 'world' });
@@ -227,7 +227,7 @@ For example:
 And then the child script, `'sub.js'` might look like this:
 
     process.on('message', function(m) {
-      console.log('CHILD got message:', m);
+      p('CHILD got message:', m);
     });
 
     process.send({ foo: 'bar' });
@@ -377,15 +377,15 @@ Example of running `ls -lh /usr`, capturing `stdout`, `stderr`, and the exit cod
         ls    = spawn('ls', ['-lh', '/usr']);
 
     ls.stdout.on('data', function (data) {
-      console.log('stdout: ' + data);
+      p('stdout: ' + data);
     });
 
     ls.stderr.on('data', function (data) {
-      console.log('stderr: ' + data);
+      p('stderr: ' + data);
     });
 
     ls.on('close', function (code) {
-      console.log('child process exited with code ' + code);
+      p('child process exited with code ' + code);
     });
 
 
@@ -400,27 +400,27 @@ Example: A very elaborate way to run 'ps ax | grep ssh'
     });
 
     ps.stderr.on('data', function (data) {
-      console.log('ps stderr: ' + data);
+      p('ps stderr: ' + data);
     });
 
     ps.on('close', function (code) {
       if (code !== 0) {
-        console.log('ps process exited with code ' + code);
+        p('ps process exited with code ' + code);
       }
       grep.stdin.end();
     });
 
     grep.stdout.on('data', function (data) {
-      console.log('' + data);
+      p('' + data);
     });
 
     grep.stderr.on('data', function (data) {
-      console.log('grep stderr: ' + data);
+      p('grep stderr: ' + data);
     });
 
     grep.on('close', function (code) {
       if (code !== 0) {
-        console.log('grep process exited with code ' + code);
+        p('grep process exited with code ' + code);
       }
     });
 
@@ -549,10 +549,10 @@ Runs a command in a shell and buffers the output.
 
     child = exec('cat *.js bad_file | wc -l',
       function (error, stdout, stderr) {
-        console.log('stdout: ' + stdout);
-        console.log('stderr: ' + stderr);
+        p('stdout: ' + stdout);
+        p('stderr: ' + stderr);
         if (error !== null) {
-          console.log('exec error: ' + error);
+          p('exec error: ' + error);
         }
     });
 

@@ -16,7 +16,7 @@ program to gracefully exit:
 
     rl.question("What do you think of luvit.io? ", function(answer) {
       // TODO: Log the answer in a database
-      console.log("Thank you for your valuable feedback:", answer);
+      p("Thank you for your valuable feedback:", answer);
 
       rl.close();
     });
@@ -116,7 +116,7 @@ nothing is displayed.
 Example usage:
 
     interface.question('What is your favorite food?', function(answer) {
-      console.log('Oh, so your favorite food is ' + answer);
+      p('Oh, so your favorite food is ' + answer);
     });
 
 ### rl.pause()
@@ -160,7 +160,7 @@ user hits enter, or return. This is a good hook to listen for user input.
 Example of listening for `line`:
 
     rl.on('line', function (cmd) {
-      console.log('You just typed: '+cmd);
+      p('You just typed: '+cmd);
     });
 
 ### Event: 'pause'
@@ -175,7 +175,7 @@ Also emitted whenever the `input` stream is not paused and receives the
 Example of listening for `pause`:
 
     rl.on('pause', function() {
-      console.log('Readline paused.');
+      p('Readline paused.');
     });
 
 ### Event: 'resume'
@@ -187,7 +187,7 @@ Emitted whenever the `input` stream is resumed.
 Example of listening for `resume`:
 
     rl.on('resume', function() {
-      console.log('Readline resumed.');
+      p('Readline resumed.');
     });
 
 ### Event: 'close'
@@ -240,7 +240,7 @@ Example of listening for `SIGTSTP`:
     rl.on('SIGTSTP', function() {
       // This will override SIGTSTP and prevent the program from going to the
       // background.
-      console.log('Caught SIGTSTP.');
+      p('Caught SIGTSTP.');
     });
 
 ### Event: 'SIGCONT'
@@ -276,15 +276,15 @@ line interface:
     rl.on('line', function(line) {
       switch(line.trim()) {
         case 'hello':
-          console.log('world!');
+          p('world!');
           break;
         default:
-          console.log('Say what? I might have heard `' + line.trim() + '`');
+          p('Say what? I might have heard `' + line.trim() + '`');
           break;
       }
       rl.prompt();
     }).on('close', function() {
-      console.log('Have a great day!');
+      p('Have a great day!');
       process.exit(0);
     });
 

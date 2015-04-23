@@ -62,9 +62,9 @@ Example of listening for `exit`:
     process.on('exit', function(code) {
       // do *NOT* do this
       setTimeout(function() {
-        console.log('This will not run');
+        p('This will not run');
       }, 0);
-      console.log('About to exit with code:', code);
+      p('About to exit with code:', code);
     });
 
 
@@ -88,16 +88,16 @@ a stack trace and exit) will not occur.
 Example of listening for `uncaughtException`:
 
     process.on('uncaughtException', function(err) {
-      console.log('Caught exception: ' + err);
+      p('Caught exception: ' + err);
     });
 
     setTimeout(function() {
-      console.log('This will still run.');
+      p('This will still run.');
     }, 500);
 
     // Intentionally cause an exception, but don't catch it.
     nonexistentFunc();
-    console.log('This will not run.');
+    p('This will not run.');
 
 Note that `uncaughtException` is a very crude mechanism for exception
 handling.
@@ -128,7 +128,7 @@ Example of listening for `SIGINT`:
     process.stdin.resume();
 
     process.on('SIGINT', function() {
-      console.log('Got SIGINT.  Press Control-D to exit.');
+      p('Got SIGINT.  Press Control-D to exit.');
     });
 
 An easy way to send the `SIGINT` signal is with `Control-C` in most terminal
@@ -172,9 +172,9 @@ emulation with `process.kill()`, and `child_process.kill()`:
 
 A `Writable Stream` to `stdout` (on fd `1`).
 
-Example: the definition of `console.log`
+Example: the definition of `p`
 
-    console.log = function(d) {
+    p = function(d) {
       process.stdout.write(d + '\n');
     };
 
@@ -257,7 +257,7 @@ next elements will be any additional command line arguments.
 
     // print process.argv
     process.argv.forEach(function(val, index, array) {
-      console.log(index + ': ' + val);
+      p(index + ': ' + val);
     });
 
 This will generate:
@@ -310,13 +310,13 @@ generate a core file.
 
 Changes the current working directory of the process or throws an exception if that fails.
 
-    console.log('Starting directory: ' + process.cwd());
+    p('Starting directory: ' + process.cwd());
     try {
       process.chdir('/tmp');
-      console.log('New directory: ' + process.cwd());
+      p('New directory: ' + process.cwd());
     }
     catch (err) {
-      console.log('chdir: ' + err);
+      p('chdir: ' + err);
     }
 
 
@@ -325,7 +325,7 @@ Changes the current working directory of the process or throws an exception if t
 
 Returns the current working directory of the process.
 
-    console.log('Current directory: ' + process.cwd());
+    p('Current directory: ' + process.cwd());
 
 
 ## process.env
@@ -353,7 +353,7 @@ process. That means that the following won't work:
 But this will:
 
     process.env.foo = 'bar';
-    console.log(process.env.foo);
+    p(process.env.foo);
 
 
 ## process.exit([code])
@@ -387,7 +387,7 @@ Gets the group identity of the process. (See getgid(2).)
 This is the numerical group id, not the group name.
 
     if (process.getgid) {
-      console.log('Current gid: ' + process.getgid());
+      p('Current gid: ' + process.getgid());
     }
 
 
@@ -401,13 +401,13 @@ a numerical ID or a groupname string. If a groupname is specified, this method
 blocks while resolving it to a numerical ID.
 
     if (process.getgid && process.setgid) {
-      console.log('Current gid: ' + process.getgid());
+      p('Current gid: ' + process.getgid());
       try {
         process.setgid(501);
-        console.log('New gid: ' + process.getgid());
+        p('New gid: ' + process.getgid());
       }
       catch (err) {
-        console.log('Failed to set gid: ' + err);
+        p('Failed to set gid: ' + err);
       }
     }
 
@@ -421,7 +421,7 @@ Gets the user identity of the process. (See getuid(2).)
 This is the numerical userid, not the username.
 
     if (process.getuid) {
-      console.log('Current uid: ' + process.getuid());
+      p('Current uid: ' + process.getuid());
     }
 
 
@@ -435,13 +435,13 @@ a numerical ID or a username string.  If a username is specified, this method
 blocks while resolving it to a numerical ID.
 
     if (process.getuid && process.setuid) {
-      console.log('Current uid: ' + process.getuid());
+      p('Current uid: ' + process.getuid());
       try {
         process.setuid(501);
-        console.log('New uid: ' + process.getuid());
+        p('New uid: ' + process.getuid());
       }
       catch (err) {
-        console.log('Failed to set uid: ' + err);
+        p('Failed to set uid: ' + err);
       }
     }
 
@@ -479,24 +479,24 @@ to be root or have the CAP_SETGID capability.
 
 Some care needs to be taken when dropping privileges. Example:
 
-    console.log(process.getgroups());         // [ 0 ]
+    p(process.getgroups());         // [ 0 ]
     process.initgroups('bnoordhuis', 1000);   // switch user
-    console.log(process.getgroups());         // [ 27, 30, 46, 1000, 0 ]
+    p(process.getgroups());         // [ 27, 30, 46, 1000, 0 ]
     process.setgid(1000);                     // drop root gid
-    console.log(process.getgroups());         // [ 27, 30, 46, 1000 ]
+    p(process.getgroups());         // [ 27, 30, 46, 1000 ]
 
 
 ## process.version
 
 A compiled-in property that exposes `NODE_VERSION`.
 
-    console.log('Version: ' + process.version);
+    p('Version: ' + process.version);
 
 ## process.versions
 
 A property exposing version strings of node and its dependencies.
 
-    console.log(process.versions);
+    p(process.versions);
 
 Will print something like:
 
@@ -556,11 +556,11 @@ may do something other than kill the target process.
 Example of sending a signal to yourself:
 
     process.on('SIGHUP', function() {
-      console.log('Got SIGHUP signal.');
+      p('Got SIGHUP signal.');
     });
 
     setTimeout(function() {
-      console.log('Exiting.');
+      p('Exiting.');
       process.exit(0);
     }, 100);
 
@@ -573,7 +573,7 @@ Note: When SIGUSR1 is received by Luvit.js it starts the debugger, see
 
 The PID of the process.
 
-    console.log('This process is pid ' + process.pid);
+    p('This process is pid ' + process.pid);
 
 
 ## process.title
@@ -595,7 +595,7 @@ cases.
 
 What processor architecture you're running on: `'arm'`, `'ia32'`, or `'x64'`.
 
-    console.log('This processor architecture is ' + process.arch);
+    p('This processor architecture is ' + process.arch);
 
 
 ## process.platform
@@ -603,7 +603,7 @@ What processor architecture you're running on: `'arm'`, `'ia32'`, or `'x64'`.
 What platform you're running on:
 `'darwin'`, `'freebsd'`, `'linux'`, `'sunos'` or `'win32'`
 
-    console.log('This platform is ' + process.platform);
+    p('This platform is ' + process.platform);
 
 
 ## process.memoryUsage()
@@ -613,7 +613,7 @@ measured in bytes.
 
     var util = require('util');
 
-    console.log(util.inspect(process.memoryUsage()));
+    p(util.inspect(process.memoryUsage()));
 
 This will generate:
 
@@ -635,11 +635,11 @@ This is *not* a simple alias to `setTimeout(fn, 0)`, it's much more
 efficient.  It runs before any additional I/O events (including
 timers) fire in subsequent ticks of the event loop.
 
-    console.log('start');
+    p('start');
     process.nextTick(function() {
-      console.log('nextTick callback');
+      p('nextTick callback');
     });
-    console.log('scheduled');
+    p('scheduled');
     // Output:
     // start
     // scheduled
@@ -709,7 +709,7 @@ given, otherwise returns the current mask.
     var oldmask, newmask = 0022;
 
     oldmask = process.umask(newmask);
-    console.log('Changed umask from: ' + oldmask.toString(8) +
+    p('Changed umask from: ' + oldmask.toString(8) +
                 ' to ' + newmask.toString(8));
 
 
@@ -735,7 +735,7 @@ a diff reading, useful for benchmarks and measuring intervals:
       var diff = process.hrtime(time);
       // [ 1, 552 ]
 
-      console.log('benchmark took %d nanoseconds', diff[0] * 1e9 + diff[1]);
+      p('benchmark took %d nanoseconds', diff[0] * 1e9 + diff[1]);
       // benchmark took 1000000527 nanoseconds
     }, 1000);
 

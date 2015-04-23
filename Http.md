@@ -506,16 +506,16 @@ Example:
     };
 
     var req = http.request(options, function(res) {
-      console.log('STATUS: ' + res.statusCode);
-      console.log('HEADERS: ' + JSON.stringify(res.headers));
+      p('STATUS: ' + res.statusCode);
+      p('HEADERS: ' + JSON.stringify(res.headers));
       res.setEncoding('utf8');
       res.on('data', function (chunk) {
-        console.log('BODY: ' + chunk);
+        p('BODY: ' + chunk);
       });
     });
 
     req.on('error', function(e) {
-      console.log('problem with request: ' + e.message);
+      p('problem with request: ' + e.message);
     });
 
     // write data to request body
@@ -554,9 +554,9 @@ is that it sets the method to GET and calls `req.end()` automatically.
 Example:
 
     http.get("http://www.google.com/index.html", function(res) {
-      console.log("Got response: " + res.statusCode);
+      p("Got response: " + res.statusCode);
     }).on('error', function(e) {
-      console.log("Got error: " + e.message);
+      p("Got error: " + e.message);
     });
 
 
@@ -780,7 +780,7 @@ A client server pair that show you how to listen for the `connect` event.
       req.end();
 
       req.on('connect', function(res, socket, head) {
-        console.log('got connected!');
+        p('got connected!');
 
         // make a request over an HTTP tunnel
         socket.write('GET / HTTP/1.1\r\n' +
@@ -788,7 +788,7 @@ A client server pair that show you how to listen for the `connect` event.
                      'Connection: close\r\n' +
                      '\r\n');
         socket.on('data', function(chunk) {
-          console.log(chunk.toString());
+          p(chunk.toString());
         });
         socket.on('end', function() {
           proxy.close();
@@ -839,7 +839,7 @@ A client server pair that show you how to listen for the `upgrade` event.
       req.end();
 
       req.on('upgrade', function(res, socket, upgradeHead) {
-        console.log('got upgraded!');
+        p('got upgraded!');
         socket.end();
         process.exit(0);
       });
@@ -951,7 +951,7 @@ Example:
     // { 'user-agent': 'curl/7.22.0',
     //   host: '127.0.0.1:8000',
     //   accept: '*/*' }
-    console.log(request.headers);
+    p(request.headers);
 
 ### message.rawHeaders
 
@@ -973,7 +973,7 @@ Header names are not lowercased, and duplicates are not merged.
     //   '127.0.0.1:8000',
     //   'ACCEPT',
     //   '*/*' ]
-    console.log(request.rawHeaders);
+    p(request.rawHeaders);
 
 ### message.trailers
 

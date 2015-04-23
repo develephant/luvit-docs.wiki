@@ -52,7 +52,7 @@ Emitted when a new datagram is available on a socket.  `msg` is a `Buffer` and
 `rinfo` is an object with the sender's address information:
 
     socket.on('message', function(msg, rinfo) {
-      console.log('Received %d bytes from %s:%d\n',
+      p('Received %d bytes from %s:%d\n',
                   msg.length, rinfo.address, rinfo.port);
     });
 
@@ -164,18 +164,18 @@ Example of a UDP server listening on port 41234:
     var server = dgram.createSocket("udp4");
 
     server.on("error", function (err) {
-      console.log("server error:\n" + err.stack);
+      p("server error:\n" + err.stack);
       server.close();
     });
 
     server.on("message", function (msg, rinfo) {
-      console.log("server got: " + msg + " from " +
+      p("server got: " + msg + " from " +
         rinfo.address + ":" + rinfo.port);
     });
 
     server.on("listening", function () {
       var address = server.address();
-      console.log("server listening " +
+      p("server listening " +
           address.address + ":" + address.port);
     });
 

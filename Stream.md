@@ -176,7 +176,7 @@ possible, this is the best way to do so.
 ```javascript
 var readable = getReadableStreamSomehow();
 readable.on('data', function(chunk) {
-  console.log('got %d bytes of data', chunk.length);
+  p('got %d bytes of data', chunk.length);
 });
 ```
 
@@ -191,10 +191,10 @@ or by calling `read()` repeatedly until you get to the end.
 ```javascript
 var readable = getReadableStreamSomehow();
 readable.on('data', function(chunk) {
-  console.log('got %d bytes of data', chunk.length);
+  p('got %d bytes of data', chunk.length);
 });
 readable.on('end', function() {
-  console.log('there will be no more data.');
+  p('there will be no more data.');
 });
 ```
 
@@ -233,7 +233,7 @@ var readable = getReadableStreamSomehow();
 readable.on('readable', function() {
   var chunk;
   while (null !== (chunk = readable.read())) {
-    console.log('got %d bytes of data', chunk.length);
+    p('got %d bytes of data', chunk.length);
   }
 });
 ```
@@ -244,7 +244,7 @@ emission of a [`'data'` event][].
 #### readable.setEncoding(encoding)
 
 * `encoding` {String} The encoding to use.
-* Return: `this`
+* Return: `self`
 
 Call this function to cause the stream to return strings of the
 specified encoding instead of Buffer objects.  For example, if you do
@@ -263,13 +263,13 @@ var readable = getReadableStreamSomehow();
 readable.setEncoding('utf8');
 readable.on('data', function(chunk) {
   assert.equal(typeof chunk, 'string');
-  console.log('got %d characters of string data', chunk.length);
+  p('got %d characters of string data', chunk.length);
 });
 ```
 
 #### readable.resume()
 
-* Return: `this`
+* Return: `self`
 
 This method will cause the readable stream to resume emitting `data`
 events.
@@ -283,13 +283,13 @@ data.
 var readable = getReadableStreamSomehow();
 readable.resume();
 readable.on('end', function(chunk) {
-  console.log('got to the end, but did not read anything');
+  p('got to the end, but did not read anything');
 });
 ```
 
 #### readable.pause()
 
-* Return: `this`
+* Return: `self`
 
 This method will cause a stream in flowing mode to stop emitting
 `data` events, switching out of flowing mode.  Any data that becomes
@@ -298,11 +298,11 @@ available will remain in the internal buffer.
 ```javascript
 var readable = getReadableStreamSomehow();
 readable.on('data', function(chunk) {
-  console.log('got %d bytes of data', chunk.length);
+  p('got %d bytes of data', chunk.length);
   readable.pause();
-  console.log('there will be no more data for 1 second');
+  p('there will be no more data for 1 second');
   setTimeout(function() {
-    console.log('now data will start flowing again');
+    p('now data will start flowing again');
     readable.resume();
   }, 1000);
 });
@@ -396,9 +396,9 @@ var writable = fs.createWriteStream('file.txt');
 // but only for the first second
 readable.pipe(writable);
 setTimeout(function() {
-  console.log('stop writing to file.txt');
+  p('stop writing to file.txt');
   readable.unpipe(writable);
-  console.log('manually close the file stream');
+  p('manually close the file stream');
   writable.end();
 }, 1000);
 ```

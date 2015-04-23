@@ -31,15 +31,15 @@ on port 8124:
 
     var net = require('net');
     var server = net.createServer(function(c) { //'connection' listener
-      console.log('client connected');
+      p('client connected');
       c.on('end', function() {
-        console.log('client disconnected');
+        p('client disconnected');
       });
       c.write('hello\r\n');
       c.pipe(c);
     });
     server.listen(8124, function() { //'listening' listener
-      console.log('server bound');
+      p('server bound');
     });
 
 Test this by using `telnet`:
@@ -96,15 +96,15 @@ Here is an example of a client of echo server as described previously:
     var net = require('net');
     var client = net.connect({port: 8124},
         function() { //'connect' listener
-      console.log('connected to server!');
+      p('connected to server!');
       client.write('world!\r\n');
     });
     client.on('data', function(data) {
-      console.log(data.toString());
+      p(data.toString());
       client.end();
     });
     client.on('end', function() {
-      console.log('disconnected from server');
+      p('disconnected from server');
     });
 
 To connect on the socket `/tmp/echo.sock` the second line would just be
@@ -156,7 +156,7 @@ would be to wait a second and then try again. This can be done with
 
     server.on('error', function (e) {
       if (e.code == 'EADDRINUSE') {
-        console.log('Address in use, retrying...');
+        p('Address in use, retrying...');
         setTimeout(function () {
           server.close();
           server.listen(PORT, HOST);
@@ -267,7 +267,7 @@ Example:
     // grab a random port.
     server.listen(function() {
       address = server.address();
-      console.log("opened server on %j", address);
+      p("opened server on %j", address);
     });
 
 Don't call `server.address()` until the `'listening'` event has been emitted.

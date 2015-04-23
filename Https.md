@@ -84,8 +84,8 @@ Example:
     };
 
     var req = https.request(options, function(res) {
-      console.log("statusCode: ", res.statusCode);
-      console.log("headers: ", res.headers);
+      p("statusCode: ", res.statusCode);
+      p("headers: ", res.headers);
 
       res.on('data', function(d) {
         process.stdout.write(d);
@@ -184,8 +184,8 @@ Example:
     var https = require('https');
 
     https.get('https://encrypted.google.com/', function(res) {
-      console.log("statusCode: ", res.statusCode);
-      console.log("headers: ", res.headers);
+      p("statusCode: ", res.statusCode);
+      p("headers: ", res.headers);
 
       res.on('data', function(d) {
         process.stdout.write(d);

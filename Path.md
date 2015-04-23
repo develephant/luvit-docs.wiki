@@ -184,7 +184,7 @@ The platform-specific path delimiter, `;` or `':'`.
 
 An example on *nix:
 
-    console.log(process.env.PATH)
+    p(process.env.PATH)
     // '/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin'
 
     process.env.PATH.split(path.delimiter)
@@ -193,7 +193,7 @@ An example on *nix:
 
 An example on Windows:
 
-    console.log(process.env.PATH)
+    p(process.env.PATH)
     // 'C:\Windows\system32;C:\Windows;C:\Program Files\nodejs\'
 
     process.env.PATH.split(path.delimiter)

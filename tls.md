@@ -140,7 +140,7 @@ Returns an array with the names of the supported SSL ciphers.
 Example:
 
     var ciphers = tls.getCiphers();
-    console.log(ciphers); // ['AES128-SHA', 'AES256-SHA', ...]
+    p(ciphers); // ['AES128-SHA', 'AES256-SHA', ...]
 
 
 ## tls.createServer(options[, secureConnectionListener])
@@ -282,14 +282,14 @@ Here is a simple example echo server:
     };
 
     var server = tls.createServer(options, function(socket) {
-      console.log('server connected',
+      p('server connected',
                   socket.authorized ? 'authorized' : 'unauthorized');
       socket.write("welcome!\n");
       socket.setEncoding('utf8');
       socket.pipe(socket);
     });
     server.listen(8000, function() {
-      console.log('server bound');
+      p('server bound');
     });
 
 Or
@@ -306,14 +306,14 @@ Or
     };
 
     var server = tls.createServer(options, function(socket) {
-      console.log('server connected',
+      p('server connected',
                   socket.authorized ? 'authorized' : 'unauthorized');
       socket.write("welcome!\n");
       socket.setEncoding('utf8');
       socket.pipe(socket);
     });
     server.listen(8000, function() {
-      console.log('server bound');
+      p('server bound');
     });
 You can test this server by connecting to it with `openssl s_client`:
 
@@ -391,14 +391,14 @@ Here is an example of a client of echo server as described previously:
     };
 
     var socket = tls.connect(8000, options, function() {
-      console.log('client connected',
+      p('client connected',
                   socket.authorized ? 'authorized' : 'unauthorized');
       process.stdin.pipe(socket);
       process.stdin.resume();
     });
     socket.setEncoding('utf8');
     socket.on('data', function(data) {
-      console.log(data);
+      p(data);
     });
     socket.on('end', function() {
       server.close();
@@ -414,14 +414,14 @@ Or
     };
 
     var socket = tls.connect(8000, options, function() {
-      console.log('client connected',
+      p('client connected',
                   socket.authorized ? 'authorized' : 'unauthorized');
       process.stdin.pipe(socket);
       process.stdin.resume();
     });
     socket.setEncoding('utf8');
     socket.on('data', function(data) {
-      console.log(data);
+      p(data);
     });
     socket.on('end', function() {
       server.close();
