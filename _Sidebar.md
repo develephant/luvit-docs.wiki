@@ -14,4 +14,4 @@
 
 ---
 
-[Luvit.io Google Group](https://groups.google.com/forum/#!forum/luvit)
+[Luvit Google Group](https://groups.google.com/forum/#!forum/luvit)
