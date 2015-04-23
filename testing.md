@@ -1,312 +1,305 @@
-# UDP / Datagram Sockets
+# DNS
 
     Stability: 3 - Stable
 
-<!-- name=dgram -->
+Use `require('dns')` to access this module.
 
-Datagram sockets are available through `require('dgram')`.
+This module contains functions that belong to two different categories:
 
-Important note: the behavior of `dgram.Socket#bind()` has changed in v0.10
-and is always asynchronous now.  If you have code that looks like this:
+1) Functions that use the underlying operating system facilities to perform
+name resolution, and that do not necessarily do any network communication.
+This category contains only one function: `dns.lookup`. __Developers looking
+to perform name resolution in the same way that other applications on the same
+operating system behave should use `dns.lookup`.__
 
-    var s = dgram.createSocket('udp4');
-    s.bind(1234);
-    s.addMembership('224.0.0.114');
+Here is an example that does a lookup of `www.google.com`.
 
-You have to change it to this:
+    var dns = require('dns');
 
-    var s = dgram.createSocket('udp4');
-    s.bind(1234, function() {
-      s.addMembership('224.0.0.114');
+    dns.lookup('www.google.com', function onLookup(err, addresses, family) {
+      console.log('addresses:', addresses);
     });
 
+2) Functions that connect to an actual DNS server to perform name resolution,
+and that _always_ use the network to perform DNS queries. This category
+contains all functions in the `dns` module but `dns.lookup`. These functions
+do not use the same set of configuration files than what `dns.lookup` uses.
+For instance, _they do not use the configuration from `/etc/hosts`_. These
+functions should be used by developers who do not want to use the underlying
+operating system's facilities for name resolution, and instead want to
+_always_ perform DNS queries.
 
-## dgram.createSocket(type[, callback])
+Here is an example which resolves `'www.google.com'` then reverse
+resolves the IP addresses which are returned.
 
-* `type` String. Either 'udp4' or 'udp6'
-* `callback` Function. Attached as a listener to `message` events.
-  Optional
-* Returns: Socket object
+    var dns = require('dns');
 
-Creates a datagram Socket of the specified types.  Valid types are `udp4`
-and `udp6`.
+    dns.resolve4('www.google.com', function (err, addresses) {
+      if (err) throw err;
 
-Takes an optional callback which is added as a listener for `message` events.
+      console.log('addresses: ' + JSON.stringify(addresses));
 
-Call `socket.bind()` if you want to receive datagrams. `socket.bind()` will
-bind to the "all interfaces" address on a random port (it does the right thing
-for both `udp4` and `udp6` sockets). You can then retrieve the address and port
-with `socket.address().address` and `socket.address().port`.
+      addresses.forEach(function (a) {
+        dns.reverse(a, function (err, hostnames) {
+          if (err) {
+            throw err;
+          }
 
-## dgram.createSocket(options[, callback])
-* `options` Object
-* `callback` Function. Attached as a listener to `message` events.
-* Returns: Socket object
-
-The `options` object should contain a `type` field of either `udp4` or `udp6`
-and an optional boolean `reuseAddr` field.
-
-When `reuseAddr` is true `socket.bind()` will reuse the address, even if
-another process has already bound a socket on it. `reuseAddr` defaults to
-`false`.
-
-Takes an optional callback which is added as a listener for `message` events.
-
-Call `socket.bind()` if you want to receive datagrams. `socket.bind()` will
-bind to the "all interfaces" address on a random port (it does the right thing
-for both `udp4` and `udp6` sockets). You can then retrieve the address and port
-with `socket.address().address` and `socket.address().port`.
-
-## Class: dgram.Socket
-
-The dgram Socket class encapsulates the datagram functionality.  It
-should be created via `dgram.createSocket(...)`
-
-### Event: 'message'
-
-* `msg` Buffer object. The message
-* `rinfo` Object. Remote address information
-
-Emitted when a new datagram is available on a socket.  `msg` is a `Buffer` and
-`rinfo` is an object with the sender's address information:
-
-    socket.on('message', function(msg, rinfo) {
-      console.log('Received %d bytes from %s:%d\n',
-                  msg.length, rinfo.address, rinfo.port);
+          console.log('reverse for ' + a + ': ' + JSON.stringify(hostnames));
+        });
+      });
     });
 
-### Event: 'listening'
+There are subtle consequences in choosing one or another, please consult the
+[Implementation considerations section](#dns_implementation_considerations)
+for more information.
 
-Emitted when a socket starts listening for datagrams.  This happens as soon as UDP sockets
-are created.
+## dns.lookup(hostname[, options], callback)
 
-### Event: 'close'
+Resolves a hostname (e.g. `'google.com'`) into the first found A (IPv4) or
+AAAA (IPv6) record. `options` can be an object or integer. If `options` is
+not provided, then IP v4 and v6 addresses are both valid. If `options` is
+an integer, then it must be `4` or `6`.
 
-Emitted when a socket is closed with `close()`.  No new `message` events will be emitted
-on this socket.
+Alternatively, `options` can be an object containing two properties,
+`family` and `hints`. Both properties are optional. If `family` is provided,
+it must be the integer `4` or `6`. If `family` is not provided then IP v4
+and v6 addresses are accepted. The `hints` field, if present, should be one
+or more of the supported `getaddrinfo` flags. If `hints` is not provided,
+then no flags are passed to `getaddrinfo`. Multiple flags can be passed
+through `hints` by logically `OR`ing their values. An example usage of
+`options` is shown below.
 
-### Event: 'error'
+```
+{
+  family: 4,
+  hints: dns.ADDRCONFIG | dns.V4MAPPED
+}
+```
 
-* `exception` Error object
+See [supported `getaddrinfo` flags](#dns_supported_getaddrinfo_flags) below for
+more information on supported flags.
 
-Emitted when an error occurs.
+The callback has arguments `(err, address, family)`.  The `address` argument
+is a string representation of a IP v4 or v6 address. The `family` argument
+is either the integer 4 or 6 and denotes the family of `address` (not
+necessarily the value initially passed to `lookup`).
 
-### socket.send(buf, offset, length, port, address[, callback])
+On error, `err` is an `Error` object, where `err.code` is the error code.
+Keep in mind that `err.code` will be set to `'ENOENT'` not only when
+the hostname does not exist but also when the lookup fails in other ways
+such as no available file descriptors.
 
-* `buf` Buffer object or string.  Message to be sent
-* `offset` Integer. Offset in the buffer where the message starts.
-* `length` Integer. Number of bytes in the message.
-* `port` Integer. Destination port.
-* `address` String. Destination hostname or IP address.
-* `callback` Function. Called when the message has been sent. Optional.
+`dns.lookup` doesn't necessarily have anything to do with the DNS protocol.
+It's only an operating system facility that can associate name with addresses,
+and vice versa.
 
-For UDP sockets, the destination port and address must be specified.  A string
-may be supplied for the `address` parameter, and it will be resolved with DNS.
+Its implementation can have subtle but important consequences on the behavior
+of any Node.js program. Please take some time to consult the [Implementation
+considerations section](#dns_implementation_considerations) before using it.
 
-If the address is omitted or is an empty string, `'0.0.0.0'` or `'::0'` is used
-instead.  Depending on the network configuration, those defaults may or may not
-work; it's best to be explicit about the destination address.
+# dns.lookupService(address, port, callback)
 
-If the socket has not been previously bound with a call to `bind`, it gets
-assigned a random port number and is bound to the "all interfaces" address
-(`'0.0.0.0'` for `udp4` sockets, `'::0'` for `udp6` sockets.)
+Resolves the given address and port into a hostname and service using
+`getnameinfo`.
 
-An optional callback may be specified to detect DNS errors or for determining
-when it's safe to reuse the `buf` object.  Note that DNS lookups delay the time
-to send for at least one tick.  The only way to know for sure that the datagram
-has been sent is by using a callback.
+The callback has arguments `(err, hostname, service)`. The `hostname` and
+`service` arguments are strings (e.g. `'localhost'` and `'http'` respectively).
 
-With consideration for multi-byte characters, `offset` and `length` will
-be calculated with respect to
-[byte length](buffer.html#buffer_class_method_buffer_bytelength_string_encoding)
-and not the character position.
+On error, `err` is an `Error` object, where `err.code` is the error code.
 
-Example of sending a UDP packet to a random port on `localhost`;
 
-    var dgram = require('dgram');
-    var message = new Buffer("Some bytes");
-    var client = dgram.createSocket("udp4");
-    client.send(message, 0, message.length, 41234, "localhost", function(err) {
-      client.close();
-    });
+## dns.resolve(hostname[, rrtype], callback)
 
-**A Note about UDP datagram size**
+Resolves a hostname (e.g. `'google.com'`) into an array of the record types
+specified by rrtype.
 
-The maximum size of an `IPv4/v6` datagram depends on the `MTU` (_Maximum Transmission Unit_)
-and on the `Payload Length` field size.
+Valid rrtypes are:
 
-- The `Payload Length` field is `16 bits` wide, which means that a normal payload
-  cannot be larger than 64K octets including internet header and data
-  (65,507 bytes = 65,535 − 8 bytes UDP header − 20 bytes IP header);
-  this is generally true for loopback interfaces, but such long datagrams
-  are impractical for most hosts and networks.
+ * `'A'` (IPV4 addresses, default)
+ * `'AAAA'` (IPV6 addresses)
+ * `'MX'` (mail exchange records)
+ * `'TXT'` (text records)
+ * `'SRV'` (SRV records)
+ * `'PTR'` (used for reverse IP lookups)
+ * `'NS'` (name server records)
+ * `'CNAME'` (canonical name records)
+ * `'SOA'` (start of authority record)
 
-- The `MTU` is the largest size a given link layer technology can support for datagrams.
-  For any link, `IPv4` mandates a minimum `MTU` of `68` octets, while the recommended `MTU`
-  for IPv4 is `576` (typically recommended as the `MTU` for dial-up type applications),
-  whether they arrive whole or in fragments.
+The callback has arguments `(err, addresses)`.  The type of each item
+in `addresses` is determined by the record type, and described in the
+documentation for the corresponding lookup methods below.
 
-  For `IPv6`, the minimum `MTU` is `1280` octets, however, the mandatory minimum
-  fragment reassembly buffer size is `1500` octets.
-  The value of `68` octets is very small, since most current link layer technologies have
-  a minimum `MTU` of `1500` (like Ethernet).
+On error, `err` is an `Error` object, where `err.code` is
+one of the error codes listed below.
 
-Note that it's impossible to know in advance the MTU of each link through which
-a packet might travel, and that generally sending a datagram greater than
-the (receiver) `MTU` won't work (the packet gets silently dropped, without
-informing the source that the data did not reach its intended recipient).
 
-### socket.bind(port[, address][, callback])
+## dns.resolve4(hostname, callback)
 
-* `port` Integer
-* `address` String, Optional
-* `callback` Function with no parameters, Optional. Callback when
-  binding is done.
+The same as `dns.resolve()`, but only for IPv4 queries (`A` records).
+`addresses` is an array of IPv4 addresses (e.g.
+`['74.125.79.104', '74.125.79.105', '74.125.79.106']`).
 
-For UDP sockets, listen for datagrams on a named `port` and optional
-`address`. If `address` is not specified, the OS will try to listen on
-all addresses.  After binding is done, a "listening" event is emitted
-and the `callback`(if specified) is called. Specifying both a
-"listening" event listener and `callback` is not harmful but not very
-useful.
+## dns.resolve6(hostname, callback)
 
-A bound datagram socket keeps the node process running to receive
-datagrams.
+The same as `dns.resolve4()` except for IPv6 queries (an `AAAA` query).
 
-If binding fails, an "error" event is generated. In rare case (e.g.
-binding a closed socket), an `Error` may be thrown by this method.
 
-Example of a UDP server listening on port 41234:
+## dns.resolveMx(hostname, callback)
 
-    var dgram = require("dgram");
+The same as `dns.resolve()`, but only for mail exchange queries (`MX` records).
 
-    var server = dgram.createSocket("udp4");
+`addresses` is an array of MX records, each with a priority and an exchange
+attribute (e.g. `[{'priority': 10, 'exchange': 'mx.example.com'},...]`).
 
-    server.on("error", function (err) {
-      console.log("server error:\n" + err.stack);
-      server.close();
-    });
+## dns.resolveTxt(hostname, callback)
 
-    server.on("message", function (msg, rinfo) {
-      console.log("server got: " + msg + " from " +
-        rinfo.address + ":" + rinfo.port);
-    });
+The same as `dns.resolve()`, but only for text queries (`TXT` records).
+`addresses` is an 2-d array of the text records available for `hostname` (e.g.,
+`[ ['v=spf1 ip4:0.0.0.0 ', '~all' ] ]`). Each sub-array contains TXT chunks of
+one record. Depending on the use case, the could be either joined together or
+treated separately.
 
-    server.on("listening", function () {
-      var address = server.address();
-      console.log("server listening " +
-          address.address + ":" + address.port);
-    });
+## dns.resolveSrv(hostname, callback)
 
-    server.bind(41234);
-    // server listening 0.0.0.0:41234
+The same as `dns.resolve()`, but only for service records (`SRV` records).
+`addresses` is an array of the SRV records available for `hostname`. Properties
+of SRV records are priority, weight, port, and name (e.g.,
+`[{'priority': 10, 'weight': 5, 'port': 21223, 'name': 'service.example.com'}, ...]`).
 
+## dns.resolveSoa(hostname, callback)
 
-### socket.bind(options[, callback])
+The same as `dns.resolve()`, but only for start of authority record queries
+(`SOA` record).
 
-* `options` {Object} - Required. Supports the following properties:
-  * `port` {Number} - Required.
-  * `address` {String} - Optional.
-  * `exclusive` {Boolean} - Optional.
-* `callback` {Function} - Optional.
+`addresses` is an object with the following structure:
 
-The `port` and `address` properties of `options`, as well as the optional
-callback function, behave as they do on a call to
-[socket.bind(port, \[address\], \[callback\])
-](#dgram_socket_bind_port_address_callback).
-
-If `exclusive` is `false` (default), then cluster workers will use the same
-underlying handle, allowing connection handling duties to be shared. When
-`exclusive` is `true`, the handle is not shared, and attempted port sharing
-results in an error. An example which listens on an exclusive port is
-shown below.
-
-    socket.bind({
-      address: 'localhost',
-      port: 8000,
-      exclusive: true
-    });
-
-
-### socket.close()
-
-Close the underlying socket and stop listening for data on it.
-
-### socket.address()
-
-Returns an object containing the address information for a socket.  For UDP sockets,
-this object will contain `address` , `family` and `port`.
-
-### socket.setBroadcast(flag)
-
-* `flag` Boolean
-
-Sets or clears the `SO_BROADCAST` socket option.  When this option is set, UDP packets
-may be sent to a local interface's broadcast address.
-
-### socket.setTTL(ttl)
-
-* `ttl` Integer
-
-Sets the `IP_TTL` socket option.  TTL stands for "Time to Live," but in this context it
-specifies the number of IP hops that a packet is allowed to go through.  Each router or
-gateway that forwards a packet decrements the TTL.  If the TTL is decremented to 0 by a
-router, it will not be forwarded.  Changing TTL values is typically done for network
-probes or when multicasting.
-
-The argument to `setTTL()` is a number of hops between 1 and 255.  The default on most
-systems is 64.
-
-### socket.setMulticastTTL(ttl)
-
-* `ttl` Integer
-
-Sets the `IP_MULTICAST_TTL` socket option.  TTL stands for "Time to Live," but in this
-context it specifies the number of IP hops that a packet is allowed to go through,
-specifically for multicast traffic.  Each router or gateway that forwards a packet
-decrements the TTL. If the TTL is decremented to 0 by a router, it will not be forwarded.
-
-The argument to `setMulticastTTL()` is a number of hops between 0 and 255.  The default on most
-systems is 1.
-
-### socket.setMulticastLoopback(flag)
-
-* `flag` Boolean
-
-Sets or clears the `IP_MULTICAST_LOOP` socket option.  When this option is set, multicast
-packets will also be received on the local interface.
-
-### socket.addMembership(multicastAddress[, multicastInterface])
-
-* `multicastAddress` String
-* `multicastInterface` String, Optional
-
-Tells the kernel to join a multicast group with `IP_ADD_MEMBERSHIP` socket option.
-
-If `multicastInterface` is not specified, the OS will try to add membership to all valid
-interfaces.
-
-### socket.dropMembership(multicastAddress[, multicastInterface])
-
-* `multicastAddress` String
-* `multicastInterface` String, Optional
-
-Opposite of `addMembership` - tells the kernel to leave a multicast group with
-`IP_DROP_MEMBERSHIP` socket option. This is automatically called by the kernel
-when the socket is closed or process terminates, so most apps will never need to call
-this.
-
-If `multicastInterface` is not specified, the OS will try to drop membership to all valid
-interfaces.
-
-### socket.unref()
-
-Calling `unref` on a socket will allow the program to exit if this is the only
-active socket in the event system. If the socket is already `unref`d calling
-`unref` again will have no effect.
-
-### socket.ref()
-
-Opposite of `unref`, calling `ref` on a previously `unref`d socket will *not*
-let the program exit if it's the only socket left (the default behavior). If
-the socket is `ref`d calling `ref` again will have no effect.
+```
+{
+  nsname: 'ns.example.com',
+  hostmaster: 'root.example.com',
+  serial: 2013101809,
+  refresh: 10000,
+  retry: 2400,
+  expire: 604800,
+  minttl: 3600
+}
+```
+
+## dns.resolveNs(hostname, callback)
+
+The same as `dns.resolve()`, but only for name server records (`NS` records).
+`addresses` is an array of the name server records available for `hostname`
+(e.g., `['ns1.example.com', 'ns2.example.com']`).
+
+## dns.resolveCname(hostname, callback)
+
+The same as `dns.resolve()`, but only for canonical name records (`CNAME`
+records). `addresses` is an array of the canonical name records available for
+`hostname` (e.g., `['bar.example.com']`).
+
+## dns.reverse(ip, callback)
+
+Reverse resolves an ip address to an array of hostnames.
+
+The callback has arguments `(err, hostnames)`.
+
+On error, `err` is an `Error` object, where `err.code` is
+one of the error codes listed below.
+
+## dns.getServers()
+
+Returns an array of IP addresses as strings that are currently being used for
+resolution
+
+## dns.setServers(servers)
+
+Given an array of IP addresses as strings, set them as the servers to use for
+resolving
+
+If you specify a port with the address it will be stripped, as the underlying
+library doesn't support that.
+
+This will throw if you pass invalid input.
+
+## Error codes
+
+Each DNS query can return one of the following error codes:
+
+- `dns.NODATA`: DNS server returned answer with no data.
+- `dns.FORMERR`: DNS server claims query was misformatted.
+- `dns.SERVFAIL`: DNS server returned general failure.
+- `dns.NOTFOUND`: Domain name not found.
+- `dns.NOTIMP`: DNS server does not implement requested operation.
+- `dns.REFUSED`: DNS server refused query.
+- `dns.BADQUERY`: Misformatted DNS query.
+- `dns.BADNAME`: Misformatted hostname.
+- `dns.BADFAMILY`: Unsupported address family.
+- `dns.BADRESP`: Misformatted DNS reply.
+- `dns.CONNREFUSED`: Could not contact DNS servers.
+- `dns.TIMEOUT`: Timeout while contacting DNS servers.
+- `dns.EOF`: End of file.
+- `dns.FILE`: Error reading file.
+- `dns.NOMEM`: Out of memory.
+- `dns.DESTRUCTION`: Channel is being destroyed.
+- `dns.BADSTR`: Misformatted string.
+- `dns.BADFLAGS`: Illegal flags specified.
+- `dns.NONAME`: Given hostname is not numeric.
+- `dns.BADHINTS`: Illegal hints flags specified.
+- `dns.NOTINITIALIZED`: c-ares library initialization not yet performed.
+- `dns.LOADIPHLPAPI`: Error loading iphlpapi.dll.
+- `dns.ADDRGETNETWORKPARAMS`: Could not find GetNetworkParams function.
+- `dns.CANCELLED`: DNS query cancelled.
+
+## Supported getaddrinfo flags
+
+The following flags can be passed as hints to `dns.lookup`.
+
+- `dns.ADDRCONFIG`: Returned address types are determined by the types
+of addresses supported by the current system. For example, IPv4 addresses
+are only returned if the current system has at least one IPv4 address
+configured. Loopback addresses are not considered.
+- `dns.V4MAPPED`: If the IPv6 family was specified, but no IPv6 addresses
+were found, then return IPv4 mapped IPv6 addresses.
+
+## Implementation considerations
+
+Although `dns.lookup` and `dns.resolve*/dns.reverse` functions have the same
+goal of associating a network name with a network address (or vice versa),
+their behavior is quite different. These differences can have subtle but
+significant consequences on the behavior of Node.js programs.
+
+### dns.lookup
+
+Under the hood, `dns.lookup` uses the same operating system facilities as most
+other programs. For instance, `dns.lookup` will almost always resolve a given
+name the same way as the `ping` command. On most POSIX-like operating systems,
+the behavior of the `dns.lookup` function can be tweaked by changing settings
+in `nsswitch.conf(5)` and/or `resolv.conf(5)`, but be careful that changing
+these files will change the behavior of all other programs running on the same
+operating system.
+
+Though the call will be asynchronous from JavaScript's perspective, it is
+implemented as a synchronous call to `getaddrinfo(3)` that runs on libuv's
+threadpool. Because libuv's threadpool has a fixed size, it means that if for
+whatever reason the call to `getaddrinfo(3)` takes a long time, other
+operations that could run on libuv's threadpool (such as filesystem
+operations) will experience degraded performance. In order to mitigate this
+issue, one potential solution is to increase the size of libuv's threadpool by
+setting the 'UV_THREADPOOL_SIZE' environment variable to a value greater than
+4 (its current default value). For more information on libuv's threadpool, see
+[the official libuv
+documentation](http://docs.libuv.org/en/latest/threadpool.html).
+
+### dns.resolve, functions starting with dns.resolve and dns.reverse
+
+These functions are implemented quite differently than `dns.lookup`. They do
+not use `getaddrinfo(3)` and they _always_ perform a DNS query on the network.
+This network communication is always done asynchronously, and does not use
+libuv's threadpool.
+
+As a result, these functions cannot have the same negative impact on other
+processing that happens on libuv's threadpool that `dns.lookup` can have.
+
+They do not use the same set of configuration files than what `dns.lookup`
+uses. For instance, _they do not use the configuration from `/etc/hosts`_.
