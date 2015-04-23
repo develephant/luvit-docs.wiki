@@ -12,14 +12,6 @@
 
 **[Libraries](_libraries)**
 
-**[Events](_events)**
-
----
-
-**[HTTP Server](_httpserver)**
-
-**[TCP Client/Server](_tcpserver)**
-
 ---
 
 [Library Doc Wiki Style Guide](_styleguide)
