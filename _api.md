@@ -13,13 +13,13 @@
 **[dns](dns)** | For working with DNS queries.
 **[env](env)** | Application environment.
 **[fs](fs)** | For working with the File System.
-**[http](Http)** | Create HTTP servers and clients.
-**[https](Https)** | Create HTTPS servers and clients. 
+**[http](http)** | Create HTTP servers and clients.
+**[https](https)** | Create HTTPS servers and clients. 
 **[json](json)** | The JSON library.
 **[math](math)** | Math functions and utilities.
 **[net](net)** | Networking with TCP servers and clients.
 **[os](os)** | Operating system functions.
-**[path](Path)** | Tools for working with paths.
+**[path](path)** | Tools for working with paths.
 **[process](process)** | The Application process.
 **[querystring](querystring)** | For working with query strings.
 **[stream](stream)** | The Stream library.
