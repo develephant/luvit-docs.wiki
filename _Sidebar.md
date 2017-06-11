@@ -1,8 +1,8 @@
 ##### Luvit 2.x Docs
 
-**[Getting Set Up](_getstarted)**
+**[Getting Set Up](https://github.com/develephant/luvit-docs/wiki/Get-Started)**
 
-**[Quick Start App](_project)**
+**[Quick Start App](https://github.com/develephant/luvit-docs/wiki/Get-Started)**
 
 ---
 
