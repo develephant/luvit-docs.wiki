@@ -1,5 +1,9 @@
 # Getting Started with Luvit
 
+## Prebuilt Luv, Luvi, and Luvit
+
+`https://luvit.io/install.html`
+
 ## Install Luvit on a server
 
 _This example is working with Ubuntu 14.04 on a [DigitalOcean](https://www.digitalocean.com/?refcode=cddeeddbbdb8) droplet._
