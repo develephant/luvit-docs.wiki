@@ -94,6 +94,6 @@ Using Luvi, pack the app:
 
 # Run
 
-`target_name`
+`./target_name`
 
 You should see a random number printed out every second.
