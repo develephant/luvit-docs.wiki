@@ -2,9 +2,7 @@
 
 `https://luvit.io/install.html`
 
-# Project Layout
-
-## Micro app example
+# Basic Project Layout
 
 Create the following dir structure:
 
@@ -91,3 +89,9 @@ return Engine
 ---
 
 Run the app by making sure you're in the root directory holding the `app` folder and then run `luvit app`. You should see a random number printed out every second.
+
+# Build
+
+Using Luvi, pack the app:
+
+`./luvi ./app ./luvit -o target_name`
