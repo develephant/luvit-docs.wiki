@@ -2,6 +2,8 @@
 
 `https://luvit.io/install.html`
 
+Place the __Lit__, __Luvi__, and __Luvit__ binaries in `/usr/local/bin`
+
 # Basic Project Layout
 
 Create the following dir structure:
