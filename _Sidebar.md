@@ -2,7 +2,7 @@
 
 **[Getting Set Up](https://github.com/develephant/luvit-docs/wiki/Get-Started)**
 
-**[Quick Start App](https://github.com/develephant/luvit-docs/wiki/Get-Started)**
+**[Quick Start App](https://github.com/develephant/luvit-docs/wiki/Project)**
 
 ---
 
