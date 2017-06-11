@@ -92,7 +92,7 @@ return Engine
 
 Using Luvi, pack the app:
 
-`./luvi ./app ./luvit -o target_name`
+`luvi ./app /usr/local/bin/luvit -o target_name`
 
 # Run
 
