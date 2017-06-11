@@ -1,8 +1,10 @@
 # Getting Started with Luvit
 
-## Prebuilt Luv, Luvi, and Luvit
+## Prebuilt Lit, Luvi, and Luvit
 
 `https://luvit.io/install.html`
+
+Place the __Lit__, __Luvi__, and __Luvit__ binaries in `/usr/local/bin`
 
 ## Install Luvit on a server
 
