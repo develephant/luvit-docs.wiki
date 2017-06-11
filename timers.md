@@ -2,7 +2,7 @@
 
 To use the Timers one must `require('timer')`.
 
-## setTimeout(callback, delay[, arg][, ...])
+## setTimeout(delay, callback, [, arg][, ...])
 
 To schedule execution of a one-time `callback` after `delay` milliseconds. Returns a
 `timeoutObject` for possible use with `clearTimeout()`. Optionally you can
@@ -17,7 +17,7 @@ be called as close as possible to the time specified.
 
 Prevents a timeout from triggering.
 
-## setInterval(callback, delay[, arg][, ...])
+## setInterval(delay, callback, [, arg][, ...])
 
 To schedule the repeated execution of `callback` every `delay` milliseconds.
 Returns a `intervalObject` for possible use with `clearInterval()`. Optionally
