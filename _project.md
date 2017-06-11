@@ -5,11 +5,10 @@
 Create the following dir structure:
 
 ``` bash
-root
-  app
-    libs
-      Engine.lua
-    init.lua
+app
+├── libs
+│   └── mod.lua
+└── main.lua
 ```
 
 ### init.lua
