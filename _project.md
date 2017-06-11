@@ -1,3 +1,7 @@
+# Install Lit, Luvi, and Luvit
+
+`https://luvit.io/install.html`
+
 # Project Layout
 
 ## Micro app example
