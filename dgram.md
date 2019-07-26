@@ -9,15 +9,15 @@ Datagram sockets are available through `require('dgram')`.
   Optional
 * Returns: Socket object
 
-Creates a datagram Socket of the specified types.  Valid types are `udp4`
+Creates and returns a datagram Socket of the specified types.  Valid types are `udp4`
 and `udp6`.
 
 Takes an optional callback which is added as a listener for `message` events.
 
-Call `socket.bind()` if you want to receive datagrams. `socket.bind()` will
+Call `socket:bind()` if you want to receive datagrams. `socket:bind()` will
 bind to the "all interfaces" address on a random port (it does the right thing
 for both `udp4` and `udp6` sockets). You can then retrieve the address and port
-with `socket.address().address` and `socket.address().port`.
+with `socket:address().ip` and `socket:address().port`, datagram family with `socket:address().family`.
 
 ## dgram.createSocket(options[, callback])
 * `options` Object
@@ -27,7 +27,7 @@ with `socket.address().address` and `socket.address().port`.
 The `options` object should contain a `type` field of either `udp4` or `udp6`
 and an optional boolean `reuseAddr` field.
 
-When `reuseAddr` is true `socket.bind()` will reuse the address, even if
+When `reuseAddr` is true `socket:bind()` will reuse the address, even if
 another process has already bound a socket on it. `reuseAddr` defaults to
 `false`.
 
@@ -51,9 +51,9 @@ should be created via `dgram.createSocket(...)`
 Emitted when a new datagram is available on a socket.  `msg` is a `Buffer` and
 `rinfo` is an object with the sender's address information:
 
-    socket.on('message', function(msg, rinfo) {
-      p('Received %d bytes from %s:%d\n',
-                  msg.length, rinfo.address, rinfo.port);
+    socket:on('message', function(msg, rinfo) {
+      print(string.format('Received %d bytes from %s:%d', #msg, rinfo.ip, rinfo.port))
+      print(">", msg)
     });
 
 ### Event: 'listening'
@@ -72,11 +72,9 @@ on this socket.
 
 Emitted when an error occurs.
 
-### socket.send(buf, offset, length, port, address[, callback])
+### socket:send(data, port, address[, callback])
 
-* `buf` Buffer object or string.  Message to be sent
-* `offset` Integer. Offset in the buffer where the message starts.
-* `length` Integer. Number of bytes in the message.
+* `data` string.  Message to be sent
 * `port` Integer. Destination port.
 * `address` String. Destination hostname or IP address.
 * `callback` Function. Called when the message has been sent. Optional.
@@ -97,19 +95,14 @@ when it's safe to reuse the `buf` object.  Note that DNS lookups delay the time
 to send for at least one tick.  The only way to know for sure that the datagram
 has been sent is by using a callback.
 
-With consideration for multi-byte characters, `offset` and `length` will
-be calculated with respect to
-[byte length](buffer.html#buffer_class_method_buffer_bytelength_string_encoding)
-and not the character position.
-
 Example of sending a UDP packet to a random port on `localhost`;
 
-    var dgram = require('dgram');
-    var message = new Buffer("Some bytes");
-    var client = dgram.createSocket("udp4");
-    client.send(message, 0, message.length, 41234, "localhost", function(err) {
-      client.close();
-    });
+    dgram = require('dgram')
+    socket = dgram.createSocket("udp4")
+    socket:bind(0,"127.0.0.1")
+    socket:send("Test ".. os.date(), 41234, "localhost", function(err) 
+      socket:close()
+    end)
 
 **A Note about UDP datagram size**
 
@@ -137,7 +130,7 @@ a packet might travel, and that generally sending a datagram greater than
 the (receiver) `MTU` won't work (the packet gets silently dropped, without
 informing the source that the data did not reach its intended recipient).
 
-### socket.bind(port[, address][, callback])
+### socket:bind(port[, address][, callback])
 
 * `port` Integer
 * `address` String, Optional
@@ -145,7 +138,10 @@ informing the source that the data did not reach its intended recipient).
   binding is done.
 
 For UDP sockets, listen for datagrams on a named `port` and optional
-`address`. If `address` is not specified, the OS will try to listen on
+`address`.
+
+If `port` is not specified, the OS will choose a random port. 
+If `address` is not specified, the OS will try to listen on
 all addresses.  After binding is done, a "listening" event is emitted
 and the `callback`(if specified) is called. Specifying both a
 "listening" event listener and `callback` is not harmful but not very
@@ -159,31 +155,29 @@ binding a closed socket), an `Error` may be thrown by this method.
 
 Example of a UDP server listening on port 41234:
 
-    var dgram = require("dgram");
+    dgram = require("dgram");
 
-    var server = dgram.createSocket("udp4");
+    server = dgram.createSocket("udp4");
 
-    server.on("error", function (err) {
-      p("server error:\n" + err.stack);
-      server.close();
-    });
+    server:on("error", function (err)
+      p("server error:\n", err.stack)
+      server:close()
+    end)
 
-    server.on("message", function (msg, rinfo) {
-      p("server got: " + msg + " from " +
-        rinfo.address + ":" + rinfo.port);
-    });
+    server:on("message", function (msg, rinfo)
+      p("server got: " .. msg .. " from " .. rinfo.address .. ":" .. rinfo.port)
+    end)
 
-    server.on("listening", function () {
-      var address = server.address();
-      p("server listening " +
-          address.address + ":" + address.port);
-    });
+    server:on("listening", function ()
+      local addr = server:address()
+      p("server listening " .. addr.address .. ":" .. addr.port);
+    end)
 
-    server.bind(41234);
+    server:bind(41234)
     // server listening 0.0.0.0:41234
 
 
-### socket.bind(options[, callback])
+### socket:bind(options[, callback])
 
 * `options` {Object} - Required. Supports the following properties:
   * `port` {Number} - Required.
@@ -202,30 +196,30 @@ underlying handle, allowing connection handling duties to be shared. When
 results in an error. An example which listens on an exclusive port is
 shown below.
 
-    socket.bind({
-      address: 'localhost',
-      port: 8000,
-      exclusive: true
-    });
+    socket:bind({
+      address = 'localhost',
+      port = 8000,
+      exclusive = true
+    })
 
 
-### socket.close()
+### socket:close()
 
 Close the underlying socket and stop listening for data on it.
 
-### socket.address()
+### socket:address()
 
 Returns an object containing the address information for a socket.  For UDP sockets,
-this object will contain `address` , `family` and `port`.
+this object will contain `address`, `family` and `port`.
 
-### socket.setBroadcast(flag)
+### socket:setBroadcast(flag)
 
 * `flag` Boolean
 
 Sets or clears the `SO_BROADCAST` socket option.  When this option is set, UDP packets
 may be sent to a local interface's broadcast address.
 
-### socket.setTTL(ttl)
+### socket:setTTL(ttl)
 
 * `ttl` Integer
 
@@ -238,7 +232,7 @@ probes or when multicasting.
 The argument to `setTTL()` is a number of hops between 1 and 255.  The default on most
 systems is 64.
 
-### socket.setMulticastTTL(ttl)
+### socket:setMulticastTTL(ttl)
 
 * `ttl` Integer
 
@@ -250,14 +244,14 @@ decrements the TTL. If the TTL is decremented to 0 by a router, it will not be f
 The argument to `setMulticastTTL()` is a number of hops between 0 and 255.  The default on most
 systems is 1.
 
-### socket.setMulticastLoopback(flag)
+### socket:setMulticastLoopback(flag)
 
 * `flag` Boolean
 
 Sets or clears the `IP_MULTICAST_LOOP` socket option.  When this option is set, multicast
 packets will also be received on the local interface.
 
-### socket.addMembership(multicastAddress[, multicastInterface])
+### socket:addMembership(multicastAddress[, multicastInterface])
 
 * `multicastAddress` String
 * `multicastInterface` String, Optional
@@ -267,7 +261,7 @@ Tells the kernel to join a multicast group with `IP_ADD_MEMBERSHIP` socket optio
 If `multicastInterface` is not specified, the OS will try to add membership to all valid
 interfaces.
 
-### socket.dropMembership(multicastAddress[, multicastInterface])
+### socket:dropMembership(multicastAddress[, multicastInterface])
 
 * `multicastAddress` String
 * `multicastInterface` String, Optional
@@ -280,14 +274,47 @@ this.
 If `multicastInterface` is not specified, the OS will try to drop membership to all valid
 interfaces.
 
-### socket.unref()
+### socket:unref()
 
 Calling `unref` on a socket will allow the program to exit if this is the only
 active socket in the event system. If the socket is already `unref`d calling
 `unref` again will have no effect.
 
-### socket.ref()
+### socket:ref()
 
 Opposite of `unref`, calling `ref` on a previously `unref`d socket will *not*
 let the program exit if it's the only socket left (the default behavior). If
 the socket is `ref`d calling `ref` again will have no effect.
+
+## Example code for a simple UDP send/receive
+#### Receiving side
+```
+dgram = require('dgram')
+
+sock = dgram.createSocket("udp4")
+sock:bind(2000,"127.0.0.1")
+
+print(string.format("'Server' Bound to: %s:%d", sock:address().ip, sock:address().port))
+
+for k,v in pairs(sock:address()) do
+	print(k,v)
+end
+
+sock:on("message", function (msg, rinfo) 
+	print(string.format('Received %d bytes from %s:%d', #msg, rinfo.ip, rinfo.port))
+	print(">" .. tostring(msg))
+end
+)
+```
+#### Sending side
+```
+dgram = require('dgram')
+
+sock = dgram.createSocket("udp4")
+sock:bind(0,"127.0.0.1")
+
+print(string.format("'Client' Bound to: %s:%d", sock:address().ip, sock:address().port))
+
+local tstr = "Test ".. os.date()
+sock:send(tstr, 2000, "127.0.0.1")
+```
